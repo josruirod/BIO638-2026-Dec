@@ -1,0 +1,3341 @@
+ 97.50	16939415	16939415	0	0	U	0	unclassified
+  2.50	433828	36122	32862280	906488	R	1	root
+  2.29	397637	297344	31383178	866006	D	3	  Bacteria
+  0.25	43925	494	5499724	203544	P	43	    Bacillota
+  0.15	26712	247	2044831	126847	C	346	      Clostridia
+  0.08	14443	10	845850	45804	O	1262	        Lachnospirales
+  0.08	14425	9	834367	42049	F	4422	          Lachnospiraceae
+  0.08	14148	0	601925	4984	G	16500	            Wujia
+  0.08	14148	14148	600759	4597	S	81489	              Wujia sp900766925
+  0.00	187	0	95345	1174	G	16163	            Blautia_A
+  0.00	186	186	90347	28	S	78228	              Blautia_A sp900551465
+  0.00	1	1	36	13	S	78209	              Blautia_A sp030524715
+  0.00	7	0	4766	143	G	16497	            W0P33-017
+  0.00	7	7	4465	24	S	81439	              W0P33-017 sp945871045
+  0.00	7	0	5526	245	G	16328	            Lachnoclostridium
+  0.00	6	6	4932	25	S	79700	              Lachnoclostridium sp945787565
+  0.00	1	1	47	18	S	79693	              Lachnoclostridium sp023415655
+  0.00	6	0	3461	186	G	16324	            KM106-2
+  0.00	6	6	3035	24	S	79643	              KM106-2 sp945787925
+  0.00	5	0	1144	410	G	16241	            Enterocloster
+  0.00	3	3	59	17	S	79100	              Enterocloster sp001304855
+  0.00	1	1	22	11	S	79101	              Enterocloster sp001517625
+  0.00	1	1	35	12	S	79111	              Enterocloster sp900759225
+  0.00	4	0	6076	1646	G	16141	            Acetatifactor
+  0.00	2	2	53	10	S	77734	              Acetatifactor sp022797535
+  0.00	2	2	1279	15	S	77809	              Acetatifactor sp945485625
+  0.00	4	0	10988	435	G	16423	            Roseburia
+  0.00	4	4	9859	23	S	80673	              Roseburia sp946055175
+  0.00	3	0	2885	997	G	16168	            Butyrivibrio
+  0.00	2	2	69	16	S	78399	              Butyrivibrio sp000420865
+  0.00	1	1	52	15	S	78414	              Butyrivibrio sp000703165
+  0.00	3	0	1204	434	G	16179	            CAG-791
+  0.00	3	3	28	6	S	78625	              CAG-791 sp030524225
+  0.00	2	1	11729	604	G	16375	            Petralouisia
+  0.00	1	1	33	14	S	80359	              Petralouisia sp949292785
+  0.00	2	0	1038	392	G	16165	            Brotaphodocola
+  0.00	1	1	26	12	S	78318	              Brotaphodocola sp030536555
+  0.00	1	1	18	7	S	78335	              Brotaphodocola sp947575275
+  0.00	2	1	466	177	G	16216	            Caccovicinus
+  0.00	1	1	25	10	S	78826	              Caccovicinus sp910589195
+  0.00	2	0	127	40	G	16358	            Mobilisporobacter
+  0.00	2	2	86	23	S	80016	              Mobilisporobacter senegalensis
+  0.00	2	1	2910	1035	G	16472	            UBA3282
+  0.00	1	1	20	8	S	81137	              UBA3282 sp910579395
+  0.00	2	0	558	184	G	16240	            Eisenbergiella
+  0.00	2	2	97	10	S	79078	              Eisenbergiella sp900555195
+  0.00	2	0	1127	409	G	16330	            Lachnospira
+  0.00	1	1	13	4	S	79733	              Lachnospira sp030537195
+  0.00	1	1	24	8	S	79719	              Lachnospira rogosae
+  0.00	1	0	104	43	G	16448	            SZUA-448
+  0.00	1	1	30	12	S	80808	              SZUA-448 sp003249225
+  0.00	1	0	1338	541	G	16219	            Choladousia
+  0.00	1	1	19	10	S	78871	              Choladousia sp021205755
+  0.00	1	0	473	180	G	16377	            Porcincola
+  0.00	1	1	53	17	S	80388	              Porcincola sp902797665
+  0.00	1	1	525	206	G	16455	            Sporofaciens
+  0.00	1	0	566	53	G	16292	            JAGZHZ01
+  0.00	1	1	448	12	S	79554	              JAGZHZ01 sp022788205
+  0.00	1	0	887	306	G	16474	            UBA3402
+  0.00	1	1	15	6	S	81217	              UBA3402 sp910588505
+  0.00	1	0	770	276	G	16174	            CAG-303
+  0.00	1	1	29	11	S	78497	              CAG-303 sp000437755
+  0.00	1	0	43	16	G	16386	            RGIG1934
+  0.00	1	1	43	16	S	80449	              RGIG1934 sp017396555
+  0.00	1	0	2146	734	G	16214	            COE1
+  0.00	1	1	49	17	S	78773	              COE1 sp017622845
+  0.00	1	0	832	104	G	16435	            SIG299
+  0.00	1	1	648	31	S	80761	              SIG299 sp937888895
+  0.00	1	0	128	49	G	16434	            SIG293
+  0.00	1	1	41	14	S	80755	              SIG293 sp024698345
+  0.00	1	0	1893	643	G	16332	            Lacrimispora
+  0.00	1	1	21	11	S	79763	              Lacrimispora amygdalina
+  0.00	1	0	583	225	G	16220	            Chordicoccus
+  0.00	1	1	4	1	S	78933	              Chordicoccus sp902766655
+  0.00	1	0	103	36	G	16433	            SIG292
+  0.00	1	1	42	12	S	80750	              SIG292 sp015057665
+  0.00	1	0	272	80	G	16222	            Clostridium_AI
+  0.00	1	1	87	16	S	78969	              Clostridium_AI polysaccharolyticum
+  0.00	1	0	516	215	G	16227	            Coprococcus
+  0.00	1	1	20	10	S	79023	              Coprococcus sp947626675
+  0.00	1	0	94	45	G	16264	            Hespellia
+  0.00	1	1	21	12	S	79445	              Hespellia stercorisuis
+  0.00	1	1	196	71	G	16400	            RGIG6307
+  0.00	1	0	170	65	G	16258	            Fimousia
+  0.00	1	1	15	6	S	79389	              Fimousia sp024403555
+  0.00	1	0	1482	519	G	16243	            Eubacterium_F
+  0.00	1	1	34	18	S	79175	              Eubacterium_F sp947070915
+  0.00	1	0	1511	540	G	16352	            Mediterraneibacter
+  0.00	1	1	33	12	S	79979	              Mediterraneibacter sp949294665
+  0.00	1	0	60	22	G	16159	            Bacteroides_F
+  0.00	1	1	30	11	S	78081	              Bacteroides_F sp945913015
+  0.00	1	1	684	261	G	16155	            Anaerostipes
+  0.00	1	1	286	104	G	16491	            UMGS1370
+  0.00	1	0	272	77	G	16336	            Limivivens
+  0.00	1	1	33	11	S	79855	              Limivivens intestinipullorum
+  0.00	1	0	1229	487	G	16144	            Agathobacter
+  0.00	1	1	12	5	S	77909	              Agathobacter sp900552085
+  0.00	1	0	202	64	G	16499	            Weimeria
+  0.00	1	1	35	11	S	81449	              Weimeria sp024693455
+  0.00	1	0	162	69	G	16479	            UBA4285
+  0.00	1	1	9	4	S	81297	              UBA4285 sp002394965
+  0.00	3	0	1515	224	F	4427	          WQUN01
+  0.00	2	0	941	42	G	16526	            JAISWZ01
+  0.00	2	2	882	19	S	81573	              JAISWZ01 sp031269465
+  0.00	1	0	33	12	G	16527	            JAISZF01
+  0.00	1	1	14	4	S	81575	              JAISZF01 sp031269415
+  0.00	1	0	407	82	F	4429	          WRAX01
+  0.00	1	0	201	7	G	16550	            WRBJ01
+  0.00	1	1	191	3	S	81619	              WRBJ01 sp009784355
+  0.00	1	0	1700	641	F	4405	          CAG-274
+  0.00	1	0	59	21	G	16091	            CAMTZM01
+  0.00	1	1	59	21	S	77503	              CAMTZM01 sp947086655
+  0.00	1	0	1843	614	F	4409	          Cellulosilyticaceae
+  0.00	1	0	27	11	G	16117	            JAVVPO01
+  0.00	1	1	27	11	S	77596	              JAVVPO01 sp036655715
+  0.00	1	0	2853	1036	F	4402	          Anaerotignaceae
+  0.00	1	0	337	141	G	16059	            Anaerotignum_A
+  0.00	1	1	31	7	S	77383	              Anaerotignum_A sp021768705
+  0.00	1	0	39	19	F	4419	          JAVBJQ01
+  0.00	1	0	39	19	G	16134	            JAVBJQ01
+  0.00	1	1	39	19	S	77622	              JAVBJQ01 sp031546905
+  0.07	11924	0	902307	35679	O	1266	        Oscillospirales
+  0.07	11877	1897	840097	16446	F	4451	          Oscillospiraceae
+  0.03	4932	0	241959	2803	G	16931	            Evtepia
+  0.03	4932	4932	241576	2667	S	84420	              Evtepia sp004551945
+  0.02	2656	0	126278	3055	G	16930	            Enterenecus
+  0.02	2656	2656	125630	2816	S	84350	              Enterenecus sp004560375
+  0.01	2382	0	355515	3978	G	17012	            Vescimonas
+  0.01	2382	2382	354929	3737	S	85647	              Vescimonas sp004557655
+  0.00	4	0	10341	20	G	16981	            RGIG3159
+  0.00	4	4	10304	6	S	85441	              RGIG3159 sp946060825
+  0.00	3	1	2727	1011	G	16933	            Faecousia
+  0.00	1	1	14	6	S	84632	              Faecousia sp030533415
+  0.00	1	1	18	5	S	84496	              Faecousia sp000435995
+  0.00	1	0	53	22	G	16928	            DUPK01
+  0.00	1	1	21	7	S	84339	              DUPK01 sp012838345
+  0.00	1	0	574	200	G	16974	            Pelethomonas
+  0.00	1	1	10	4	S	85390	              Pelethomonas sp910588045
+  0.00	1	0	1777	521	G	16969	            Limivicinus
+  0.00	1	1	17	4	S	85065	              Limivicinus sp029010715
+  0.00	21	0	27633	8066	F	4439	          Acutalibacteraceae
+  0.00	4	1	3731	881	G	16703	            Ruminococcoides
+  0.00	1	1	12	4	S	82601	              Ruminococcoides sp030533225
+  0.00	1	1	17	5	S	82591	              Ruminococcoides sp022510985
+  0.00	1	1	6	2	S	82587	              Ruminococcoides sp021202245
+  0.00	4	0	1302	455	G	16723	            UBA1213
+  0.00	3	3	20	7	S	82833	              UBA1213 sp900319255
+  0.00	1	1	21	8	S	82821	              UBA1213 sp002351795
+  0.00	2	0	389	156	G	16628	            Caproiciproducens
+  0.00	1	1	25	16	S	82027	              Caproiciproducens sp900546895
+  0.00	1	1	22	10	S	82020	              Caproiciproducens sp023397245
+  0.00	2	0	107	48	G	16704	            SFWF01
+  0.00	1	1	10	6	S	82714	              SFWF01 sp017387475
+  0.00	1	1	7	4	S	82715	              SFWF01 sp017521125
+  0.00	2	0	446	168	G	16599	            CAG-964
+  0.00	2	2	22	9	S	81939	              CAG-964 sp902773265
+  0.00	1	0	134	56	G	16734	            UBA8612
+  0.00	1	1	30	12	S	83108	              UBA8612 sp017416765
+  0.00	1	0	2421	867	G	16634	            Eubacterium_R
+  0.00	1	1	38	10	S	82083	              Eubacterium_R sp015065505
+  0.00	1	0	243	81	G	16700	            RUG762
+  0.00	1	1	22	4	S	82481	              RUG762 sp900321515
+  0.00	1	0	937	153	G	16742	            UMGS1491
+  0.00	1	1	519	8	S	83190	              UMGS1491 sp945926705
+  0.00	1	0	21	6	G	16663	            JAUMXZ01
+  0.00	1	1	21	6	S	82342	              JAUMXZ01 sp030528905
+  0.00	1	0	145	55	G	16598	            CAG-557
+  0.00	1	1	7	4	S	81911	              CAG-557 sp000435275
+  0.00	1	0	151	52	G	16753	            WRMQ01
+  0.00	1	1	16	6	S	83248	              WRMQ01 sp031290595
+  0.00	19	0	21319	6889	F	4459	          Ruminococcaceae
+  0.00	4	2	3237	1006	G	17147	            Ruminococcus
+  0.00	1	1	52	13	S	86819	              Ruminococcus sp946612185
+  0.00	1	1	23	10	S	86823	              Ruminococcus sp947176345
+  0.00	3	0	518	191	G	17076	            Gemmiger
+  0.00	2	2	13	4	S	86212	              Gemmiger qucibialis
+  0.00	1	1	19	6	S	86249	              Gemmiger sp963557315
+  0.00	2	0	17	6	G	17045	            CAKSAY01
+  0.00	2	2	17	6	S	85943	              CAKSAY01 sp934438055
+  0.00	2	0	752	241	G	17166	            UBA3855
+  0.00	1	1	6	2	S	86946	              UBA3855 sp014799805
+  0.00	1	1	28	9	S	86967	              UBA3855 sp902796255
+  0.00	1	0	222	79	G	17178	            YE71
+  0.00	1	1	17	7	S	87081	              YE71 sp902766335
+  0.00	1	0	429	155	G	17072	            Firm-04
+  0.00	1	1	22	6	S	86178	              Firm-04 sp946537515
+  0.00	1	0	1936	474	G	17146	            Ruminiclostridium_E
+  0.00	1	1	12	4	S	86599	              Ruminiclostridium_E siraeum
+  0.00	1	0	566	210	G	17148	            Ruminococcus_C
+  0.00	1	1	9	3	S	86866	              Ruminococcus_C sp949283725
+  0.00	1	0	62	29	G	17087	            JAAYCI01
+  0.00	1	1	8	4	S	86357	              JAAYCI01 sp030266915
+  0.00	1	0	11	7	G	17132	            RGIG1955
+  0.00	1	1	8	5	S	86508	              RGIG1955 sp017414435
+  0.00	1	0	673	268	G	17083	            Hominimerdicola
+  0.00	1	1	24	7	S	86295	              Hominimerdicola alba_D
+  0.00	1	0	478	174	G	17134	            RGIG3102
+  0.00	1	1	20	8	S	86529	              RGIG3102 sp934526065
+  0.00	3	0	6848	2435	F	4441	          CAG-272
+  0.00	2	0	89	26	G	16811	            RGIG3994
+  0.00	2	2	59	15	S	83691	              RGIG3994 sp945485605
+  0.00	1	0	363	124	G	16779	            CAG-448
+  0.00	1	1	14	5	S	83474	              CAG-448 sp017629395
+  0.00	2	0	1603	569	F	4440	          Butyricicoccaceae
+  0.00	1	0	222	83	G	16757	            Butyricicoccus_A
+  0.00	1	1	13	6	S	83326	              Butyricicoccus_A sp963601915
+  0.00	1	0	295	107	G	16755	            Agathobaculum
+  0.00	1	1	9	4	S	83256	              Agathobaculum hominis
+  0.00	1	0	1189	76	F	4465	          UBA929
+  0.00	1	0	1037	23	G	17208	            UBA929
+  0.00	1	1	1006	7	S	87162	              UBA929 sp002293625
+  0.00	1	0	49	19	F	4446	          JAAYOS01
+  0.00	1	0	17	6	G	16888	            CANRIN01
+  0.00	1	1	4	1	S	84136	              CANRIN01 sp946566645
+  0.00	34	0	59451	4513	O	1276	        Tissierellales
+  0.00	31	0	52132	1742	F	4508	          Peptoniphilaceae
+  0.00	27	0	47335	69	G	17593	            JAAYQA01
+  0.00	27	27	47330	66	S	89338	              JAAYQA01 sp945910665
+  0.00	2	0	35	14	G	17624	            W5053
+  0.00	2	2	35	14	S	89435	              W5053 sp000467935
+  0.00	1	0	256	89	G	17618	            Parvimonas
+  0.00	1	1	30	8	S	89394	              Parvimonas sp015257355
+  0.00	1	0	393	64	G	17617	            Neofamilia
+  0.00	1	1	297	21	S	89388	              Neofamilia sp945916025
+  0.00	2	0	2137	744	F	4511	          Sedimentibacteraceae
+  0.00	2	0	1677	631	G	17628	            Sedimentibacter
+  0.00	2	2	48	20	S	89479	              Sedimentibacter sp032059885
+  0.00	1	0	207	77	F	4510	          SIT17
+  0.00	1	0	207	77	G	17626	            Anaeromonas
+  0.00	1	1	82	28	S	89442	              Anaeromonas frigoriresistens
+  0.00	20	0	33185	9035	O	1248	        Christensenellales
+  0.00	5	0	4305	1595	F	4346	          Borkfalkiaceae
+  0.00	2	0	1059	388	G	15660	            Coproplasma
+  0.00	1	1	9	5	S	75145	              Coproplasma sp910587825
+  0.00	1	1	18	7	S	75207	              Coproplasma sp949747905
+  0.00	2	0	440	127	G	15656	            Borkfalkia
+  0.00	2	2	16	4	S	75041	              Borkfalkia sp017886895
+  0.00	1	0	724	267	G	15661	            Gallimonas
+  0.00	1	1	22	3	S	75311	              Gallimonas sp947628675
+  0.00	5	0	8096	2308	F	4374	          UBA1242
+  0.00	2	0	1756	67	G	15894	            UMGS687
+  0.00	2	2	1607	11	S	76690	              UMGS687 sp945921365
+  0.00	2	0	1964	725	G	15863	            Caccovivens
+  0.00	2	2	9	4	S	76302	              Caccovivens sp017452445
+  0.00	1	0	517	203	G	15872	            Onthoplasma
+  0.00	1	1	11	5	S	76472	              Onthoplasma sp937900575
+  0.00	4	0	6238	2061	F	4345	          Aristaeellaceae
+  0.00	1	0	514	202	G	15652	            Ventricola
+  0.00	1	1	9	4	S	74983	              Ventricola sp004557905
+  0.00	1	0	97	45	G	15651	            UBA6115
+  0.00	1	1	10	6	S	74967	              UBA6115 sp012728815
+  0.00	1	0	214	78	G	15649	            UBA2943
+  0.00	1	1	34	12	S	74945	              UBA2943 sp017460395
+  0.00	1	0	305	108	G	15646	            UBA11524
+  0.00	1	1	10	5	S	74890	              UBA11524 sp015056085
+  0.00	2	0	897	349	F	4368	          Pumilibacteraceae
+  0.00	1	0	24	10	G	15824	            WRAF01
+  0.00	1	1	13	5	S	76193	              WRAF01 sp009783515
+  0.00	1	0	160	70	G	15821	            UBA10677
+  0.00	1	1	6	1	S	76189	              UBA10677 sp963620055
+  0.00	1	0	32	11	F	4355	          CASEPJ01
+  0.00	1	0	32	11	G	15762	            CASEPJ01
+  0.00	1	1	32	11	S	75957	              CASEPJ01 sp949289715
+  0.00	1	0	516	179	F	4373	          SZUA-584
+  0.00	1	0	327	110	G	15845	            SZUA-584
+  0.00	1	1	53	8	S	76250	              SZUA-584 sp023412005
+  0.00	1	0	674	283	F	4377	          UBA3700
+  0.00	1	0	127	60	G	15916	            MGBC100798
+  0.00	1	1	25	9	S	76737	              MGBC100798 sp910584975
+  0.00	1	0	1633	565	F	4348	          CAG-138
+  0.00	1	0	133	51	G	15714	            UBA3792
+  0.00	1	1	16	6	S	75708	              UBA3792 sp017428025
+  0.00	14	0	20177	7997	O	1249	        Clostridiales
+  0.00	14	0	18972	7589	F	4383	          Clostridiaceae
+  0.00	9	0	5991	2432	G	15945	            Clostridium
+  0.00	3	3	33	12	S	76846	              Clostridium cagae
+  0.00	2	2	38	18	S	76842	              Clostridium botulinum_A
+  0.00	1	1	62	25	S	76925	              Clostridium sp900116755
+  0.00	1	1	38	17	S	76877	              Clostridium sp000435835
+  0.00	1	1	46	21	S	76946	              Clostridium taeniosporum
+  0.00	1	1	48	20	S	76887	              Clostridium sp015058405
+  0.00	1	0	193	83	G	15976	            Clostridium_X
+  0.00	1	1	95	40	S	77115	              Clostridium_X sp022773025
+  0.00	1	0	74	28	G	15972	            Clostridium_K
+  0.00	1	1	74	28	S	77100	              Clostridium_K cellulovorans
+  0.00	1	0	1244	508	G	15971	            Clostridium_J
+  0.00	1	1	72	33	S	77093	              Clostridium_J sp036646415
+  0.00	1	0	154	63	G	15983	            Inconstantimicrobium
+  0.00	1	1	93	34	S	77135	              Inconstantimicrobium sp024345225
+  0.00	1	0	78	31	G	15986	            JACTOJ01
+  0.00	1	1	78	31	S	77138	              JACTOJ01 sp032335695
+  0.00	9	0	5286	1137	O	1274	        Saccharofermentanales
+  0.00	5	0	1685	636	F	4489	          Saccharofermentanaceae
+  0.00	4	0	1287	484	G	17482	            Saccharofermentans
+  0.00	3	3	15	5	S	88121	              Saccharofermentans sp012728275
+  0.00	1	1	15	5	S	88148	              Saccharofermentans sp017649645
+  0.00	1	0	275	107	G	17483	            Scatonaster
+  0.00	1	1	16	2	S	88228	              Scatonaster sp905235455
+  0.00	3	0	2739	217	F	4487	          DTU023
+  0.00	3	0	2265	63	G	17462	            UBA5436
+  0.00	3	3	2144	9	S	88073	              UBA5436 sp012521015
+  0.00	1	0	522	151	F	4490	          UBA5734
+  0.00	1	0	71	24	G	17495	            UBA8949
+  0.00	1	1	18	5	S	88258	              UBA8949 sp003532195
+  0.00	8	0	18197	6586	O	1267	        Peptostreptococcales
+  0.00	3	0	8362	2850	F	4470	          Anaerovoracaceae
+  0.00	2	0	849	333	G	17316	            Lentihominibacter
+  0.00	1	1	14	6	S	87564	              Lentihominibacter sp017459895
+  0.00	1	1	13	6	S	87607	              Lentihominibacter sp949287115
+  0.00	1	0	615	222	G	17266	            Crickella
+  0.00	1	1	13	5	S	87331	              Crickella merdequi
+  0.00	2	0	4094	1569	F	4476	          Peptostreptococcaceae
+  0.00	2	1	461	175	G	17402	            Paraclostridium
+  0.00	1	1	39	21	S	87895	              Paraclostridium hominis
+  0.00	2	0	1135	373	F	4478	          Thermotaleaceae
+  0.00	2	0	247	54	G	17418	            Anaeromicrobium
+  0.00	2	2	61	27	S	87966	              Anaeromicrobium sediminis
+  0.00	1	0	1743	643	F	4469	          Acidaminobacteraceae
+  0.00	1	0	51	23	G	17237	            JAOARG01
+  0.00	1	1	51	23	S	87248	              JAOARG01 sp025210655
+  0.00	8	0	22359	8540	O	1275	        TANB77
+  0.00	8	0	20254	7696	F	4492	          CAG-508
+  0.00	4	2	7600	2896	G	17503	            CAG-269
+  0.00	2	2	32	11	S	88537	              CAG-269 sp946401865
+  0.00	2	0	638	238	G	17543	            UMGS1994
+  0.00	1	1	42	12	S	89149	              UMGS1994 sp947628395
+  0.00	1	1	15	8	S	89147	              UMGS1994 sp947625895
+  0.00	1	0	2018	723	G	17536	            Scatovivens
+  0.00	1	1	47	16	S	88998	              Scatovivens sp017528085
+  0.00	1	1	1015	352	G	17537	            UMGS1663
+  0.00	3	0	6042	2016	O	1245	        Acetivibrionales
+  0.00	1	0	2318	726	F	4322	          DSM-27016
+  0.00	1	0	2318	726	G	15536	            Ruminiclostridium
+  0.00	1	1	74	25	S	74423	              Ruminiclostridium sp023409265
+  0.00	1	0	874	328	F	4325	          DTU013
+  0.00	1	0	54	26	G	15545	            JAEYOM01
+  0.00	1	1	15	6	S	74466	              JAEYOM01 sp023411715
+  0.00	1	0	123	44	F	4332	          JAFADI01
+  0.00	1	0	37	14	G	15559	            JAFADI01
+  0.00	1	1	37	14	S	74491	              JAFADI01 sp023424965
+  0.00	1	0	2706	747	O	1253	        Eubacteriales
+  0.00	1	0	1757	378	F	4391	          Eubacteriaceae
+  0.00	1	0	627	217	G	16031	            Acetobacterium
+  0.00	1	1	14	4	S	77301	              Acetobacterium sp039830195
+  0.00	1	0	2292	830	O	1278	        UBA1381
+  0.00	1	0	1725	634	F	4525	          UBA1381
+  0.00	1	0	290	106	G	17696	            Ornithomonoglobus
+  0.00	1	1	14	5	S	89671	              Ornithomonoglobus sp017415105
+  0.09	15850	110	3025922	63262	C	343	      Bacilli
+  0.09	15030	0	2435347	2459	O	1207	        Bacillales_H
+  0.09	15025	0	2430272	1105	F	4218	          Salisediminibacteriaceae
+  0.09	15025	0	2428940	641	G	14757	            Alteribacter
+  0.09	15024	15024	2428801	599	S	68704	              Alteribacter natronophilus
+  0.00	1	1	17	7	S	68703	              Alteribacter lacisalsi
+  0.00	4	0	3190	689	F	4213	          Bacillaceae_D
+  0.00	3	0	381	125	G	14739	            Shouchella
+  0.00	3	3	49	14	S	68648	              Shouchella patagoniensis
+  0.00	1	0	2064	319	G	14736	            Halalkalibacter
+  0.00	1	1	51	20	S	68631	              Halalkalibacter nanhaiisediminis
+  0.00	1	0	380	135	F	4214	          Bacillaceae_F
+  0.00	1	0	184	83	G	14740	            Alkalihalobacterium
+  0.00	1	1	53	24	S	68658	              Alkalihalobacterium sp017745675
+  0.00	623	0	260883	4219	O	1204	        Bacillales_D
+  0.00	622	0	257735	3197	F	4203	          Amphibacillaceae
+  0.00	617	0	249653	400	G	14688	            Lentibacillus
+  0.00	617	617	246070	203	S	68342	              Lentibacillus lipolyticus
+  0.00	2	0	1621	570	G	14694	            Oceanobacillus
+  0.00	1	1	76	24	S	68378	              Oceanobacillus oncorhynchi
+  0.00	1	1	38	19	S	68388	              Oceanobacillus sp001659985
+  0.00	1	0	165	67	G	14690	            Lentibacillus_C
+  0.00	1	1	40	21	S	68356	              Lentibacillus_C populi
+  0.00	1	0	141	44	G	14696	            Paraliobacillus
+  0.00	1	1	58	15	S	68398	              Paraliobacillus salinarum
+  0.00	1	0	947	338	G	14685	            Gracilibacillus
+  0.00	1	1	34	17	S	68319	              Gracilibacillus massiliensis
+  0.00	1	0	86	19	F	4206	          JAWJLM01
+  0.00	1	0	86	19	G	14721	            JAWJLM01
+  0.00	1	1	86	19	S	68544	              JAWJLM01 sp040191315
+  0.00	21	0	194513	9730	O	1227	        Lactobacillales
+  0.00	9	0	176655	3449	F	4250	          Streptococcaceae
+  0.00	9	0	175530	3030	G	15050	            Streptococcus
+  0.00	2	2	13157	208	S	70660	              Streptococcus mitis_CX
+  0.00	2	2	4	1	S	70817	              Streptococcus parasuis
+  0.00	1	1	95334	237	S	70668	              Streptococcus mitis_DE
+  0.00	1	1	2	1	S	70648	              Streptococcus mitis_CK
+  0.00	1	1	706	51	S	70643	              Streptococcus mitis_CF
+  0.00	1	1	40	11	S	71169	              Streptococcus uberis
+  0.00	1	1	12403	162	S	70706	              Streptococcus oralis_BD
+  0.00	5	0	3620	1274	F	4247	          Enterococcaceae
+  0.00	2	0	241	70	G	14984	            Enterococcus_D
+  0.00	2	2	24	9	S	69776	              Enterococcus_D testudinis
+  0.00	1	0	800	278	G	14981	            Enterococcus_A
+  0.00	1	1	7	2	S	69730	              Enterococcus_A pingfangensis
+  0.00	1	0	498	205	G	14982	            Enterococcus_B
+  0.00	1	1	46	15	S	69751	              Enterococcus_B phoeniculicola
+  0.00	1	0	50	7	G	14992	            JALCOL01
+  0.00	1	1	50	7	S	69801	              JALCOL01 sp022649665
+  0.00	3	0	9176	3136	F	4248	          Lactobacillaceae
+  0.00	1	0	1401	510	G	15014	            Lactobacillus
+  0.00	1	1	25	10	S	70072	              Lactobacillus sp947367125
+  0.00	1	0	1108	403	G	15001	            Companilactobacillus
+  0.00	1	1	38	14	S	69887	              Companilactobacillus zhachilii
+  0.00	1	0	80	44	G	15004	            Dellaglioa
+  0.00	1	1	80	44	S	69892	              Dellaglioa algida
+  0.00	2	0	994	356	F	4251	          Vagococcaceae
+  0.00	2	0	565	196	G	15053	            Vagococcus
+  0.00	2	2	91	10	S	71183	              Vagococcus bubulae
+  0.00	1	0	1477	533	F	4245	          Carnobacteriaceae
+  0.00	1	0	89	40	G	14969	            Carnobacterium
+  0.00	1	1	11	5	S	69660	              Carnobacterium divergens_A
+  0.00	1	0	750	297	F	4249	          Listeriaceae
+  0.00	1	1	523	202	G	15038	            Listeria
+  0.00	12	0	19956	6383	O	1232	        Paenibacillales
+  0.00	7	0	14081	4508	F	4280	          Paenibacillaceae
+  0.00	4	0	6866	2041	G	15186	            Paenibacillus
+  0.00	2	2	7	4	S	71965	              Paenibacillus marchantiae
+  0.00	1	1	323	22	S	72027	              Paenibacillus sp018310695
+  0.00	1	1	20	7	S	72051	              Paenibacillus sp037974355
+  0.00	1	0	1338	459	G	15184	            Fontibacillus
+  0.00	1	1	19	8	S	71910	              Fontibacillus woosongensis_A
+  0.00	1	0	2171	700	G	15197	            Pristimantibacillus
+  0.00	1	1	33	13	S	72231	              Pristimantibacillus sp031157315
+  0.00	1	0	323	131	G	15192	            Paenibacillus_J
+  0.00	1	1	35	11	S	72134	              Paenibacillus_J hunanensis
+  0.00	3	0	4994	1542	F	4279	          NBRC-103111
+  0.00	2	0	709	253	G	15177	            Paenibacillus_G
+  0.00	2	2	57	21	S	71772	              Paenibacillus_G caseinilyticus
+  0.00	1	1	1452	519	G	15175	            Paenibacillus_E
+  0.00	2	0	322	113	F	4283	          SCSIO-06110
+  0.00	2	0	247	89	G	15205	            Chengkuizengella
+  0.00	2	2	93	32	S	72263	              Chengkuizengella axinellae
+  0.00	11	0	24593	9085	O	1233	        RF39
+  0.00	11	0	24593	9085	F	4286	          UBA660
+  0.00	2	0	1285	165	G	15389	            UMGS1613
+  0.00	2	2	20	4	S	73533	              UMGS1613 sp947628725
+  0.00	1	0	979	302	G	15212	            CAG-1000
+  0.00	1	1	26	10	S	72337	              CAG-1000 sp934096235
+  0.00	1	0	679	267	G	15394	            Ventrenecus
+  0.00	1	1	16	6	S	73576	              Ventrenecus sp934085565
+  0.00	1	0	323	138	G	15393	            UMGS995
+  0.00	1	1	12	7	S	73566	              UMGS995 sp947632405
+  0.00	1	0	328	139	G	15355	            RUG13868
+  0.00	1	1	26	10	S	73198	              RUG13868 sp017525035
+  0.00	1	0	25	8	G	15339	            RGIG4822
+  0.00	1	1	14	5	S	73102	              RGIG4822 sp017484065
+  0.00	1	0	723	317	G	15330	            Onthousia
+  0.00	1	1	22	7	S	73056	              Onthousia sp944363755
+  0.00	1	0	721	310	G	15329	            Onthocola_B
+  0.00	1	1	17	9	S	73005	              Onthocola_B sp947588765
+  0.00	1	0	470	175	G	15211	            Aphodocola
+  0.00	1	1	64	15	S	72284	              Aphodocola sp022768045
+  0.00	1	0	312	133	G	15217	            CAG-533
+  0.00	1	1	8	4	S	72405	              CAG-533 sp000434495
+  0.00	7	0	7126	2687	O	1234	        RFN20
+  0.00	3	0	1118	412	F	4287	          CAG-288
+  0.00	2	0	805	286	G	15399	            Enterosoma
+  0.00	2	2	30	14	S	73665	              Enterosoma sp963653505
+  0.00	1	0	145	58	G	15401	            Scatoplasma
+  0.00	1	1	31	10	S	73676	              Scatoplasma sp949287425
+  0.00	3	0	4758	1817	F	4290	          CAG-826
+  0.00	1	0	840	310	G	15447	            UBA4951
+  0.00	1	1	18	5	S	74066	              UBA4951 sp963652335
+  0.00	1	0	69	24	G	15415	            CALVUG01
+  0.00	1	1	22	7	S	73793	              CALVUG01 sp949285455
+  0.00	1	0	394	161	G	15423	            Fiminaster
+  0.00	1	1	18	8	S	73814	              Fiminaster sp022777645
+  0.00	1	0	547	219	F	4288	          CAG-449
+  0.00	1	0	256	109	G	15406	            UBA3210
+  0.00	1	1	28	12	S	73693	              UBA3210 sp002363635
+  0.00	6	0	10950	3965	O	1200	        Bacillales
+  0.00	3	0	3042	1064	F	4174	          Bacillaceae
+  0.00	2	0	1299	409	G	14534	            Bacillus
+  0.00	1	1	24	11	S	67299	              Bacillus swezeyi
+  0.00	1	1	20	8	S	67271	              Bacillus licheniformis
+  0.00	1	0	167	61	G	14537	            Metabacillus_B
+  0.00	1	1	50	16	S	67337	              Metabacillus_B kandeliae
+  0.00	3	0	1166	422	F	4178	          Bacillaceae_L
+  0.00	3	0	201	73	G	14556	            Litchfieldia
+  0.00	3	3	37	12	S	67497	              Litchfieldia sp041640535
+  0.00	6	0	4742	1588	O	1236	        Staphylococcales
+  0.00	2	0	1093	308	F	4297	          Gemellaceae
+  0.00	2	0	531	86	G	15467	            Gemelliphila
+  0.00	2	2	377	25	S	74147	              Gemelliphila sp945929765
+  0.00	2	0	2934	997	F	4299	          Staphylococcaceae
+  0.00	2	0	2137	783	G	15477	            Staphylococcus
+  0.00	2	2	22	10	S	74217	              Staphylococcus aureus
+  0.00	1	0	10	6	F	4296	          Abyssicoccaceae
+  0.00	1	0	10	6	G	15465	            Abyssicoccus
+  0.00	1	1	10	6	S	74107	              Abyssicoccus albus
+  0.00	1	0	705	277	F	4298	          Salinicoccaceae
+  0.00	1	0	267	105	G	15469	            Jeotgalicoccus
+  0.00	1	1	108	55	S	74151	              Jeotgalicoccus aerolatus
+  0.00	5	0	19470	6870	O	1202	        Bacillales_B
+  0.00	4	0	11245	4043	F	4190	          DSM-18226
+  0.00	3	0	4248	1511	G	14629	            Neobacillus
+  0.00	1	1	70	27	S	68100	              Neobacillus niacini_A
+  0.00	1	1	74	26	S	68113	              Neobacillus pocheonensis
+  0.00	1	1	61	23	S	68128	              Neobacillus sp009928415
+  0.00	1	0	1930	693	G	14622	            Cytobacillus
+  0.00	1	1	37	16	S	68007	              Cytobacillus globisporus
+  0.00	1	0	1685	623	F	4186	          Bacillaceae_C
+  0.00	1	0	286	107	G	14595	            Siminovitchia
+  0.00	1	1	70	19	S	67885	              Siminovitchia terrae
+  0.00	4	0	8792	3346	O	1201	        Bacillales_A
+  0.00	4	0	8792	3346	F	4184	          Planococcaceae
+  0.00	2	2	1264	466	G	14573	            Planococcus
+  0.00	1	0	190	77	G	14567	            Kurthia
+  0.00	1	1	14	9	S	67533	              Kurthia senegalensis
+  0.00	1	0	932	357	G	14574	            Psychrobacillus
+  0.00	1	1	48	19	S	67666	              Psychrobacillus sp001278755
+  0.00	4	0	10932	3894	O	1219	        Erysipelotrichales
+  0.00	4	0	8504	2961	F	4234	          Erysipelotrichaceae
+  0.00	1	0	96	38	G	14862	            Holdemania
+  0.00	1	1	26	12	S	69190	              Holdemania massiliensis_A
+  0.00	1	0	2207	771	G	14837	            Bulleidia
+  0.00	1	1	88	6	S	68955	              Bulleidia sp017432325
+  0.00	1	0	20	9	G	14873	            JAXJYR01
+  0.00	1	1	20	9	S	69223	              JAXJYR01 sp036306885
+  0.00	1	0	113	42	G	14857	            Faecalicoccus
+  0.00	1	1	16	5	S	69160	              Faecalicoccus sp900546545
+  0.00	3	0	1972	659	O	1222	        Izemoplasmatales
+  0.00	1	0	1020	294	F	4237	          Hujiaoplasmataceae
+  0.00	1	0	380	61	G	14905	            4572-104
+  0.00	1	1	36	10	S	69378	              4572-104 sp016935815
+  0.00	1	0	793	287	F	4238	          Izemoplasmataceae
+  0.00	1	0	178	67	G	14921	            JAFGXW01
+  0.00	1	1	20	11	S	69445	              JAFGXW01 sp030636545
+  0.00	1	0	157	77	F	4239	          UBA1188
+  0.00	1	0	130	63	G	14933	            UBA1188
+  0.00	1	1	24	12	S	69487	              UBA1188 sp937907585
+  0.00	3	0	1331	470	O	1210	        Brevibacillales
+  0.00	3	0	1331	470	F	4222	          Brevibacillaceae
+  0.00	2	0	760	259	G	14776	            Brevibacillus
+  0.00	1	1	18	10	S	68788	              Brevibacillus reuszeri_A
+  0.00	1	1	95	15	S	68775	              Brevibacillus centrosporus
+  0.00	1	1	305	103	G	14777	            Brevibacillus_B
+  0.00	2	0	784	267	O	1198	        Alicyclobacillales
+  0.00	2	0	588	194	F	4168	          Alicyclobacillaceae
+  0.00	2	0	156	67	G	14489	            Alicyclobacillus
+  0.00	2	2	9	2	S	67136	              Alicyclobacillus aegles
+  0.00	1	0	3112	762	O	1206	        Bacillales_G
+  0.00	1	0	2444	499	F	4209	          Fictibacillaceae
+  0.00	1	0	1789	259	G	14724	            Fictibacillus
+  0.00	1	1	21	10	S	68561	              Fictibacillus phosphorivorans_C
+  0.00	1	0	4703	1495	O	1197	        Acholeplasmatales
+  0.00	1	0	206	85	F	4166	          UBA5453
+  0.00	1	0	119	53	G	14485	            Paracholeplasma
+  0.00	1	1	10	4	S	67118	              Paracholeplasma brassicae
+  0.00	1	0	4684	1877	O	1231	        Mycoplasmatales
+  0.00	1	0	1908	749	F	4263	          Metamycoplasmataceae
+  0.00	1	0	864	357	G	15115	            Mycoplasmopsis
+  0.00	1	1	11	4	S	71428	              Mycoplasmopsis leonicaptivi
+  0.00	861	0	333697	4046	C	392	      Negativicutes
+  0.00	855	0	324645	1291	O	1346	        Acidaminococcales
+  0.00	855	0	324570	1258	F	4667	          Acidaminococcaceae
+  0.00	854	0	323434	809	G	18120	            Acidaminococcus
+  0.00	854	854	323198	735	S	90601	              Acidaminococcus fermentans_A
+  0.00	1	0	429	177	G	18135	            Phascolarctobacterium_A
+  0.00	1	1	17	6	S	90658	              Phascolarctobacterium_A sp024405645
+  0.00	4	0	3531	797	O	1367	        Veillonellales
+  0.00	4	0	2355	364	F	4701	          Veillonellaceae
+  0.00	4	0	1947	201	G	18243	            Veillonella
+  0.00	2	2	6	1	S	91205	              Veillonella parvula_G
+  0.00	1	1	9	4	S	91246	              Veillonella sp934190855
+  0.00	1	1	8	1	S	91199	              Veillonella parvula_A
+  0.00	2	0	3126	1161	O	1362	        Selenomonadales
+  0.00	2	0	3126	1161	F	4686	          Selenomonadaceae
+  0.00	1	1	388	139	G	18170	            Anaerovibrio
+  0.00	1	0	30	11	G	18177	            G963678095
+  0.00	1	1	30	11	S	90827	              G963678095 sp963678095
+  0.00	2	0	1597	594	C	402	      Syntrophomonadia
+  0.00	2	0	1597	594	O	1381	        Syntrophomonadales
+  0.00	2	0	1496	556	F	4739	          Syntrophomonadaceae
+  0.00	1	0	178	52	G	18350	            JAAYJK01
+  0.00	1	1	13	6	S	91491	              JAAYJK01 sp016841425
+  0.00	1	0	222	78	G	18358	            PHAA01
+  0.00	1	1	19	7	S	91513	              PHAA01 sp028709585
+  0.00	2	0	15	6	C	377	      JAIMBG01
+  0.00	2	0	15	6	O	1326	        JAIMBG01
+  0.00	2	0	15	6	F	4629	          JAIMBG01
+  0.00	2	0	15	6	G	18039	            JAIMBG01
+  0.00	2	2	15	6	S	90458	              JAIMBG01 sp023511555
+  0.00	1	0	3640	994	C	365	      Desulfitobacteriia
+  0.00	1	0	3455	926	O	1307	        Desulfitobacteriales
+  0.00	1	0	2898	714	F	4574	          Desulfitobacteriaceae
+  0.00	1	0	2257	497	G	17839	            Desulfosporosinus
+  0.00	1	1	23	9	S	90026	              Desulfosporosinus sp000770645
+  0.00	1	0	1160	395	C	413	      UBA4882
+  0.00	1	0	729	262	O	1397	        UBA8346
+  0.00	1	0	729	262	F	4767	          UBA8346
+  0.00	1	0	47	19	G	18438	            JAKOSX01
+  0.00	1	1	20	7	S	91695	              JAKOSX01 sp029776595
+  0.00	1	0	126	50	C	391	      Natranaerobiia
+  0.00	1	0	126	50	O	1345	        Natranaerobiales
+  0.00	1	0	79	34	F	4665	          Natranaerobiaceae
+  0.00	1	0	29	13	G	18118	            Natranaerobius_A
+  0.00	1	1	29	13	S	90598	              Natranaerobius_A trueperi
+  0.00	1	0	1144	412	C	407	      Thermoanaerobacteria
+  0.00	1	0	648	256	O	1387	        Thermoanaerobacterales
+  0.00	1	0	58	21	F	4750	          Caldanaerobiaceae
+  0.00	1	0	58	21	G	18396	            Caldanaerobius
+  0.00	1	1	37	12	S	91601	              Caldanaerobius polysaccharolyticus
+  0.17	29037	0	4283370	181550	P	44	    Bacteroidota
+  0.17	29037	8	4283370	181550	C	420	      Bacteroidia
+  0.16	28457	3	3798592	54322	O	1415	        Bacteroidales
+  0.13	22880	0	2577843	12801	F	4798	          Bacteroidaceae
+  0.13	22862	1	2550923	5922	G	18588	            Prevotella
+  0.13	22853	22853	2533233	537	S	93047	              Prevotella copri_M
+  0.00	2	2	999	24	S	93367	              Prevotella sp022779305
+  0.00	1	1	10	1	S	93584	              Prevotella sp902780025
+  0.00	1	1	23	7	S	93715	              Prevotella sp945787895
+  0.00	1	1	6	3	S	93834	              Prevotella sp963592505
+  0.00	1	1	14	4	S	93866	              Prevotella sp963635115
+  0.00	1	1	14	5	S	93080	              Prevotella maculosa
+  0.00	1	1	18	8	S	93293	              Prevotella sp017548385
+  0.00	10	0	9558	878	G	18587	            Physcousia
+  0.00	9	9	6563	11	S	92985	              Physcousia sp945787235
+  0.00	1	1	26	10	S	92885	              Physcousia sp017455585
+  0.00	4	1	6626	2185	G	18566	            Bacteroides
+  0.00	2	2	98	10	S	92338	              Bacteroides reticulotermitis
+  0.00	1	1	55	5	S	92439	              Bacteroides sp944320945
+  0.00	1	0	1152	424	G	18582	            Minthosoma
+  0.00	1	1	31	11	S	92658	              Minthosoma sp012729225
+  0.00	1	0	249	92	G	18567	            Bacteroides_E
+  0.00	1	1	31	13	S	92507	              Bacteroides_E sp030151635
+  0.00	1	0	2164	847	G	18585	            Phocaeicola
+  0.00	1	1	119	20	S	92760	              Phocaeicola paurosaccharolyticus
+  0.00	1	0	721	286	G	18575	            HGM04593
+  0.00	1	1	16	8	S	92610	              HGM04593 sp017546505
+  0.03	5234	0	875247	1388	F	4870	          Marinifilaceae
+  0.03	5195	0	842535	402	G	18783	            Labilibaculum
+  0.03	5195	5195	842004	201	S	94907	              Labilibaculum sp030372765
+  0.00	39	0	30443	244	G	18784	            Marinifilum
+  0.00	38	38	30008	72	S	94915	              Marinifilum sp009295825
+  0.00	1	1	58	18	S	94913	              Marinifilum flexuosum
+  0.00	277	0	232307	3305	F	4878	          Paludibacteraceae
+  0.00	272	1	216064	898	G	18879	            Colicola
+  0.00	266	266	213591	82	S	96157	              Colicola sp034090015
+  0.00	1	1	2	1	S	96210	              Colicola sp905233935
+  0.00	1	1	22	7	S	96214	              Colicola sp905235225
+  0.00	1	1	19	4	S	96096	              Colicola sp017444615
+  0.00	1	1	17	6	S	96220	              Colicola sp934725535
+  0.00	1	1	190	4	S	96117	              Colicola sp017483945
+  0.00	2	0	10308	282	G	18901	            UBA1181
+  0.00	1	1	38	13	S	96457	              UBA1181 sp902766045
+  0.00	1	1	9679	58	S	96456	              UBA1181 sp900769555
+  0.00	1	0	2837	980	G	18893	            Paludibacter
+  0.00	1	1	42	17	S	96404	              Paludibacter sp903927945
+  0.00	1	0	332	115	G	18892	            Microbacter
+  0.00	1	1	59	19	S	96331	              Microbacter margulisiae
+  0.00	1	0	183	78	G	18876	            Aphodosoma
+  0.00	1	1	23	9	S	96035	              Aphodosoma sp016292775
+  0.00	10	0	11046	3999	F	4880	          Prolixibacteraceae
+  0.00	8	0	3323	1169	G	18913	            Draconibacterium
+  0.00	3	3	85	22	S	96713	              Draconibacterium sp963662825
+  0.00	2	2	70	23	S	96717	              Draconibacterium sp963675585
+  0.00	2	2	48	21	S	96671	              Draconibacterium sediminis_A
+  0.00	1	1	62	25	S	96675	              Draconibacterium sp013203755
+  0.00	2	0	2058	753	G	18911	            Aquipluma
+  0.00	2	2	29	11	S	96630	              Aquipluma sp945897845
+  0.00	7	0	6227	1830	F	4816	          F082
+  0.00	3	0	416	148	G	18661	            Sulfidibacterium
+  0.00	3	3	24	5	S	94437	              Sulfidibacterium sp913009685
+  0.00	1	0	180	49	G	18662	            UBA4459
+  0.00	1	1	58	10	S	94440	              UBA4459 sp002869465
+  0.00	1	0	389	155	G	18655	            GCA-002708315
+  0.00	1	1	56	21	S	94275	              GCA-002708315 sp016845105
+  0.00	1	0	316	87	G	18656	            JAADID01
+  0.00	1	1	42	16	S	94286	              JAADID01 sp037382165
+  0.00	1	0	2956	685	G	18660	            Limimorpha
+  0.00	1	1	30	6	S	94332	              Limimorpha sp017538795
+  0.00	7	0	10710	3852	F	4910	          UBA932
+  0.00	3	0	851	325	G	19073	            Egerieousia
+  0.00	1	1	13	6	S	98551	              Egerieousia sp963636615
+  0.00	1	1	31	9	S	98529	              Egerieousia sp036639755
+  0.00	1	1	9	5	S	98522	              Egerieousia sp017959005
+  0.00	3	0	6147	2214	G	19071	            Cryptobacteroides
+  0.00	1	1	13	7	S	98378	              Cryptobacteroides sp945939695
+  0.00	1	1	22	10	S	98104	              Cryptobacteroides sp017555965
+  0.00	1	1	12	5	S	98437	              Cryptobacteroides sp963604245
+  0.00	1	0	1242	383	G	19066	            Bact-08
+  0.00	1	1	25	11	S	97822	              Bact-08 sp002842465
+  0.00	5	0	11279	3506	F	4872	          Muribaculaceae
+  0.00	2	0	1804	658	G	18839	            Sodaliphilus
+  0.00	1	1	11	3	S	95702	              Sodaliphilus sp946410185
+  0.00	1	1	21	5	S	95707	              Sodaliphilus sp947166165
+  0.00	1	0	1230	445	G	18814	            CAG-873
+  0.00	1	1	25	13	S	95100	              CAG-873 sp020860515
+  0.00	1	0	239	96	G	18832	            Muribaculum
+  0.00	1	1	18	8	S	95509	              Muribaculum sp947573015
+  0.00	1	0	685	235	G	18819	            Duncaniella
+  0.00	1	1	16	6	S	95223	              Duncaniella sp023663525
+  0.00	4	0	4159	1497	F	4871	          Marinilabiliaceae
+  0.00	2	0	1312	465	G	18807	            Saccharicrinis
+  0.00	1	1	73	24	S	94999	              Saccharicrinis marinus
+  0.00	1	1	38	17	S	95003	              Saccharicrinis sp024635555
+  0.00	1	0	126	55	G	18795	            Geofilum
+  0.00	1	1	14	8	S	94970	              Geofilum sp002412555
+  0.00	1	0	253	95	G	18804	            Marinilabilia
+  0.00	1	1	48	21	S	94987	              Marinilabilia rubra
+  0.00	3	0	4170	1172	F	4881	          Rikenellaceae
+  0.00	1	0	233	66	G	18937	            Alistipes_A
+  0.00	1	1	5	2	S	97094	              Alistipes_A pullicola
+  0.00	1	0	892	35	G	18956	            Mucinivorans
+  0.00	1	1	818	8	S	97147	              Mucinivorans sp036654415
+  0.00	1	0	24	11	G	18951	            JAJQAW01
+  0.00	1	1	12	6	S	97133	              JAJQAW01 sp021203585
+  0.00	3	0	1231	473	F	4893	          UBA10428
+  0.00	2	0	427	171	G	19017	            UBA10428
+  0.00	2	2	43	18	S	97511	              UBA10428 sp035913795
+  0.00	1	0	107	38	G	19015	            JAFGPL01
+  0.00	1	1	34	14	S	97498	              JAFGPL01 sp016933335
+  0.00	3	0	4114	1408	F	4815	          Dysgonomonadaceae
+  0.00	2	1	2144	698	G	18631	            Dysgonomonas
+  0.00	1	1	14	6	S	94134	              Dysgonomonas sp010501075
+  0.00	1	1	28	15	G	18643	            Seramator
+  0.00	3	0	8342	2068	F	4911	          VadinHA17
+  0.00	1	0	290	118	G	19102	            JANTGF01
+  0.00	1	1	35	14	S	98694	              JANTGF01 sp034659155
+  0.00	1	0	3778	1362	G	19105	            LD21
+  0.00	1	1	38	14	S	98772	              LD21 sp035390825
+  0.00	1	0	768	211	G	19107	            SR-FBR-E99
+  0.00	1	1	20	6	S	98830	              SR-FBR-E99 sp034002785
+  0.00	2	0	523	156	F	4811	          DTU049
+  0.00	2	0	85	31	G	18622	            BM518
+  0.00	2	2	76	25	S	94098	              BM518 sp016937255
+  0.00	2	0	5823	1559	F	4891	          Tannerellaceae
+  0.00	1	0	1138	303	G	18998	            Tannerella
+  0.00	1	1	8	4	S	97428	              Tannerella sp031272455
+  0.00	1	0	2371	685	G	18995	            Parabacteroides
+  0.00	1	1	10	5	S	97368	              Parabacteroides sp902493135
+  0.00	2	0	3757	1369	F	4874	          P3
+  0.00	2	0	22	9	G	18863	            RGIG10147
+  0.00	2	2	16	6	S	95954	              RGIG10147 sp017454015
+  0.00	2	0	1312	467	F	4904	          UBA4417
+  0.00	2	0	1312	467	G	19044	            UBA4417
+  0.00	2	2	20	7	S	97735	              UBA4417 sp903917425
+  0.00	1	0	555	215	F	4902	          UBA3824
+  0.00	1	0	555	215	G	19040	            UBA3824
+  0.00	1	1	24	11	S	97666	              UBA3824 sp002393195
+  0.00	1	0	1729	525	F	4909	          UBA7960
+  0.00	1	0	530	206	G	19061	            SKVR01
+  0.00	1	1	58	17	S	97796	              SKVR01 sp007693555
+  0.00	1	0	483	91	F	4890	          TTA-H9
+  0.00	1	0	60	23	G	18979	            GWE2-42-24
+  0.00	1	1	38	16	S	97274	              GWE2-42-24 sp001768515
+  0.00	1	0	667	204	F	4790	          4484-276
+  0.00	1	0	33	12	G	18523	            4484-276
+  0.00	1	1	20	6	S	92044	              4484-276 sp002254335
+  0.00	1	0	2524	951	F	4912	          WCHB1-69
+  0.00	1	0	190	71	G	19114	            JAGVVH01
+  0.00	1	1	60	22	S	98908	              JAGVVH01 sp019135895
+  0.00	1	0	290	124	F	4795	          B39-G9
+  0.00	1	0	128	51	G	18556	            B39-G9
+  0.00	1	1	61	25	S	92143	              B39-G9 sp030592465
+  0.00	1	0	599	146	F	4794	          B18-G4
+  0.00	1	0	455	105	G	18553	            B18-G4
+  0.00	1	1	10	5	S	92131	              B18-G4 sp030635045
+  0.00	1	0	127	56	F	4818	          G3-4614
+  0.00	1	0	127	56	G	18680	            Caccoplasma_A
+  0.00	1	1	10	5	S	94532	              Caccoplasma_A sp017546805
+  0.00	1	0	1395	545	F	4895	          UBA12077
+  0.00	1	1	1395	545	G	19020	            UBA12077
+  0.00	1	0	206	72	F	4914	          WRLA01
+  0.00	1	0	40	18	G	19131	            WRLA01
+  0.00	1	1	16	6	S	98987	              WRLA01 sp028710155
+  0.00	466	0	260248	54151	O	1424	        Flavobacteriales
+  0.00	442	0	215510	38051	F	4978	          Flavobacteriaceae
+  0.00	387	2	133648	10516	G	19882	            Flavobacterium
+  0.00	371	371	103370	33	S	104664	              Flavobacterium sp903920835
+  0.00	2	2	37	16	S	104339	              Flavobacterium sp004368785
+  0.00	1	1	20	10	S	104317	              Flavobacterium sp002862755
+  0.00	1	1	46	21	S	104016	              Flavobacterium araucananum
+  0.00	1	1	25	12	S	104430	              Flavobacterium sp023259675
+  0.00	1	1	31	12	S	104060	              Flavobacterium cupreum
+  0.00	1	1	45	13	S	104415	              Flavobacterium sp020991415
+  0.00	1	1	48	24	S	104211	              Flavobacterium potami
+  0.00	1	1	25	14	S	104180	              Flavobacterium odoriferum
+  0.00	1	1	20	9	S	104701	              Flavobacterium sp947379965
+  0.00	1	1	25	12	S	104489	              Flavobacterium sp029946065
+  0.00	1	1	74	28	S	104493	              Flavobacterium sp030053945
+  0.00	1	1	40	17	S	104538	              Flavobacterium sp033657265
+  0.00	1	1	35	16	S	104089	              Flavobacterium fluviatile
+  0.00	5	1	4928	1789	G	19817	            Aquimarina
+  0.00	1	1	114	35	S	103457	              Aquimarina sediminis
+  0.00	1	1	75	24	S	103495	              Aquimarina sp947496855
+  0.00	1	1	72	32	S	103439	              Aquimarina aggregata
+  0.00	1	1	36	14	S	103473	              Aquimarina sp900299505
+  0.00	4	0	5085	1195	G	20050	            Winogradskyella
+  0.00	1	1	31	11	S	106211	              Winogradskyella sp030149175
+  0.00	1	1	38	14	S	106160	              Winogradskyella aurantiaca
+  0.00	1	1	43	18	S	106164	              Winogradskyella echinorum
+  0.00	1	1	34	15	S	106167	              Winogradskyella epiphytica
+  0.00	2	2	258	98	G	20057	            Zunongwangia
+  0.00	2	0	125	53	G	20033	            Tamlana_C
+  0.00	2	2	59	24	S	105947	              Tamlana_C sp035818475
+  0.00	2	0	709	255	G	19950	            Leeuwenhoekiella
+  0.00	2	2	40	14	S	105112	              Leeuwenhoekiella sp041689735
+  0.00	2	0	238	89	G	20031	            Tamlana_A
+  0.00	1	1	15	9	S	105938	              Tamlana_A haliotis
+  0.00	1	1	31	13	S	105939	              Tamlana_A sp015355625
+  0.00	2	0	470	185	G	19959	            MAG-121220-bin8
+  0.00	1	1	29	11	S	105233	              MAG-121220-bin8 sp004214185
+  0.00	1	1	37	12	S	105245	              MAG-121220-bin8 sp905181625
+  0.00	2	0	753	281	G	19947	            Kordia
+  0.00	2	2	67	20	S	105078	              Kordia sp947489565
+  0.00	2	0	1415	49	G	20042	            UM-FILTER-40-17
+  0.00	2	2	1320	10	S	106114	              UM-FILTER-40-17 sp018829465
+  0.00	2	0	1559	378	G	19851	            Cellulophaga
+  0.00	2	2	57	26	S	103719	              Cellulophaga sp009797025
+  0.00	2	0	1189	451	G	19804	            Aequorivita
+  0.00	1	1	20	10	S	103346	              Aequorivita sediminis
+  0.00	1	1	25	10	S	103347	              Aequorivita sinensis
+  0.00	2	0	2878	1009	G	19876	            Flagellimonas
+  0.00	1	1	30	10	S	103938	              Flagellimonas sp039820925
+  0.00	1	1	28	8	S	103927	              Flagellimonas sp030148305
+  0.00	2	2	338	136	G	19874	            Eutrophosalina
+  0.00	1	0	244	112	G	19960	            MED-G13
+  0.00	1	1	12	5	S	105268	              MED-G13 sp902602415
+  0.00	1	0	745	251	G	19881	            Flavivirga
+  0.00	1	1	158	19	S	103975	              Flavivirga amylovorans
+  0.00	1	0	211	59	G	20032	            Tamlana_B
+  0.00	1	1	35	14	S	105944	              Tamlana_B sedimentorum
+  0.00	1	0	2153	822	G	19955	            Lutibacter
+  0.00	1	1	87	27	S	105124	              Lutibacter agarilyticus
+  0.00	1	0	1163	416	G	19956	            Lutimonas
+  0.00	1	1	22	9	S	105207	              Lutimonas sp041554895
+  0.00	1	0	602	257	G	19887	            GCA-002733185
+  0.00	1	1	5	3	S	104818	              GCA-002733185 sp018669795
+  0.00	1	0	1167	380	G	20004	            Psychroflexus
+  0.00	1	1	40	11	S	105747	              Psychroflexus maritimus
+  0.00	1	0	3650	1468	G	19996	            Polaribacter
+  0.00	1	1	47	17	S	105668	              Polaribacter sp036846425
+  0.00	1	1	710	252	G	20016	            Salegentibacter
+  0.00	1	0	129	53	G	20001	            Pricia
+  0.00	1	1	33	15	S	105731	              Pricia antarctica_A
+  0.00	1	0	75	21	G	19862	            Croceivirga_A
+  0.00	1	1	55	13	S	103788	              Croceivirga_A lutea
+  0.00	1	0	1017	381	G	19853	            Christiangramia
+  0.00	1	1	44	16	S	103751	              Christiangramia sp023718305
+  0.00	1	0	1010	366	G	19900	            Gillisia
+  0.00	1	1	31	14	S	104901	              Gillisia flava
+  0.00	1	0	1344	509	G	20005	            Psychroserpens
+  0.00	1	1	30	10	S	105794	              Psychroserpens sp947488655
+  0.00	1	0	148	57	G	19920	            JAHDHI01
+  0.00	1	1	63	22	S	105001	              JAHDHI01 sp947494205
+  0.00	1	0	737	291	G	19825	            Aureibaculum
+  0.00	1	1	40	14	S	103604	              Aureibaculum sp024280815
+  0.00	1	0	531	222	G	20046	            Urechidicola
+  0.00	1	1	42	16	S	106133	              Urechidicola sp016744415
+  0.00	1	0	28	15	G	19934	            JAOEIQ01
+  0.00	1	1	28	15	S	105038	              JAOEIQ01 sp026162565
+  0.00	1	0	104	41	G	19948	            Kriegella
+  0.00	1	1	51	22	S	105081	              Kriegella aquimaris
+  0.00	1	0	85	26	G	19939	            JAYEEQ01
+  0.00	1	1	28	7	S	105046	              JAYEEQ01 sp041749595
+  0.00	1	0	592	222	G	19822	            Asprobacillus
+  0.00	1	1	18	9	S	103580	              Asprobacillus sp913061465
+  0.00	1	0	998	194	G	20041	            UBA8316
+  0.00	1	1	37	14	S	106094	              UBA8316 sp018647605
+  0.00	1	0	85	39	G	20054	            Zeaxanthinibacter
+  0.00	1	1	27	14	S	106261	              Zeaxanthinibacter sp001683825
+  0.00	1	0	384	143	G	20053	            Yeosuana
+  0.00	1	1	50	21	S	106259	              Yeosuana sp963976005
+  0.00	11	0	16740	5981	F	5009	          Weeksellaceae
+  0.00	6	1	9550	3434	G	20207	            Chryseobacterium
+  0.00	1	1	27	11	S	107059	              Chryseobacterium kwangjuense
+  0.00	1	1	42	15	S	107189	              Chryseobacterium taeanense
+  0.00	1	1	25	13	S	107186	              Chryseobacterium sp918698085
+  0.00	1	1	41	16	S	107200	              Chryseobacterium viscerum
+  0.00	1	1	57	17	S	107050	              Chryseobacterium indologenes_A
+  0.00	2	0	160	58	G	20246	            Riemerella
+  0.00	2	2	19	4	S	107410	              Riemerella columbina
+  0.00	2	0	34	12	G	20241	            PTET01
+  0.00	2	2	34	12	S	107393	              PTET01 sp004359435
+  0.00	1	0	14	6	G	20229	            JAGOJI01
+  0.00	1	1	14	6	S	107312	              JAGOJI01 sp017995195
+  0.00	5	0	10829	3695	F	4974	          Crocinitomicaceae
+  0.00	1	0	1565	496	G	19790	            UBA4466
+  0.00	1	1	38	17	S	103191	              UBA4466 sp964219255
+  0.00	1	0	1108	332	G	19783	            M0103
+  0.00	1	1	24	8	S	103087	              M0103 sp021740745
+  0.00	1	0	1253	394	G	19769	            Fluviicola
+  0.00	1	1	36	10	S	103046	              Fluviicola sp946478775
+  0.00	1	0	333	118	G	19785	            Paracrocinitomix
+  0.00	1	1	67	26	S	103131	              Paracrocinitomix sp913054135
+  0.00	1	1	122	46	G	19772	            JAGQYP01
+  0.00	3	0	2612	975	F	5008	          Vicingaceae
+  0.00	2	0	871	304	G	20188	            GCA-002793235
+  0.00	2	2	26	11	S	106934	              GCA-002793235 sp037624665
+  0.00	1	0	304	151	G	20191	            NORP294
+  0.00	1	1	44	18	S	106942	              NORP294 sp016763995
+  0.00	2	0	1759	580	F	5001	          Schleiferiaceae
+  0.00	2	0	30	9	G	20143	            CAJXNI01
+  0.00	2	2	30	9	S	106725	              CAJXNI01 sp913057235
+  0.00	1	0	77	30	F	4992	          Luteibaculaceae
+  0.00	1	0	14	5	G	20083	            Luteibaculum
+  0.00	1	1	14	5	S	106351	              Luteibaculum oceani
+  0.00	1	0	498	182	F	4979	          GCA-002722245
+  0.00	1	0	24	12	G	20061	            JBEEPA01
+  0.00	1	1	24	12	S	106296	              JBEEPA01 sp041191385
+  0.00	1	0	321	93	F	5006	          UBA7430
+  0.00	1	1	162	33	G	20179	            UBA6772
+  0.00	54	0	99543	32849	O	1419	        Chitinophagales
+  0.00	35	0	62211	19838	F	4928	          Chitinophagaceae
+  0.00	14	0	10376	3048	G	19200	            Ferruginibacter
+  0.00	2	2	30	9	S	99436	              Ferruginibacter sp037720515
+  0.00	2	2	59	12	S	99483	              Ferruginibacter sp040110925
+  0.00	2	2	59	25	S	99359	              Ferruginibacter sp025352625
+  0.00	1	1	31	12	S	99353	              Ferruginibacter sp024343615
+  0.00	1	1	41	15	S	99442	              Ferruginibacter sp038207305
+  0.00	1	1	50	20	S	99476	              Ferruginibacter sp040002495
+  0.00	1	1	44	21	S	99362	              Ferruginibacter sp025357775
+  0.00	1	1	63	23	S	99470	              Ferruginibacter sp039921685
+  0.00	1	1	9	5	S	99358	              Ferruginibacter sp025352525
+  0.00	1	1	69	23	S	99355	              Ferruginibacter sp025350645
+  0.00	1	1	50	17	S	99402	              Ferruginibacter sp031408295
+  0.00	2	0	2609	1014	G	19208	            Ginsengibacter
+  0.00	1	1	50	19	S	99632	              Ginsengibacter sp038199105
+  0.00	1	1	46	19	S	99643	              Ginsengibacter sp039811325
+  0.00	2	1	3821	1333	G	19250	            Nemorincola
+  0.00	1	1	21	10	S	99951	              Nemorincola sp013815385
+  0.00	2	0	2423	909	G	19265	            Puia
+  0.00	2	2	46	16	S	100270	              Puia sp035317445
+  0.00	2	0	4975	1865	G	19268	            Sediminibacterium
+  0.00	1	1	6	3	S	100329	              Sediminibacterium ginsengisoli_C
+  0.00	1	1	59	18	S	100333	              Sediminibacterium goheungense
+  0.00	2	0	5885	1582	G	19182	            Chitinophaga
+  0.00	1	1	14	7	S	99198	              Chitinophaga sedimenti
+  0.00	1	1	34	15	S	99165	              Chitinophaga filiformis
+  0.00	1	0	310	115	G	19267	            Rurimicrobium
+  0.00	1	1	35	13	S	100315	              Rurimicrobium sp002307135
+  0.00	1	0	492	153	G	19206	            Flavitalea
+  0.00	1	1	31	10	S	99600	              Flavitalea sp946885665
+  0.00	1	0	1207	429	G	19204	            Flavisolibacter
+  0.00	1	1	24	12	S	99559	              Flavisolibacter sp017745135
+  0.00	1	0	657	255	G	19257	            Parafilimonas
+  0.00	1	1	30	11	S	100118	              Parafilimonas sp013285855
+  0.00	1	0	517	32	G	19197	            Dinghuibacter
+  0.00	1	1	459	15	S	99264	              Dinghuibacter silviterrae
+  0.00	1	0	2984	1004	G	19246	            JJ008
+  0.00	1	1	51	18	S	99824	              JJ008 sp016720825
+  0.00	1	1	1509	501	G	19263	            Pollutibacter
+  0.00	1	0	148	40	G	19266	            Rhizosphaericola
+  0.00	1	1	71	16	S	100311	              Rhizosphaericola mali
+  0.00	1	0	582	205	G	19217	            JADGPY01
+  0.00	1	1	106	28	S	99737	              JADGPY01 sp039919615
+  0.00	1	0	626	158	G	19272	            Terrimonas_A
+  0.00	1	1	192	12	S	100589	              Terrimonas_A sp036262095
+  0.00	1	0	51	18	G	19224	            JAFKHH01
+  0.00	1	1	51	18	S	99761	              JAFKHH01 sp017306865
+  0.00	16	0	30486	10501	F	4942	          Saprospiraceae
+  0.00	3	0	634	233	G	19350	            JAAFJT01
+  0.00	3	3	56	27	S	100884	              JAAFJT01 sp031411275
+  0.00	2	0	260	88	G	19353	            JABDLO01
+  0.00	1	1	79	27	S	100905	              JABDLO01 sp013002995
+  0.00	1	1	80	32	S	100907	              JABDLO01 sp041749255
+  0.00	2	0	2137	735	G	19430	            M3007
+  0.00	2	2	29	10	S	101162	              M3007 sp017303475
+  0.00	1	0	312	112	G	19374	            JAGQWW01
+  0.00	1	1	63	21	S	101005	              JAGQWW01 sp937930815
+  0.00	1	0	2197	618	G	19433	            OLB9
+  0.00	1	1	52	26	S	101287	              OLB9 sp035326365
+  0.00	1	0	895	271	G	19434	            Opimibacter
+  0.00	1	1	21	10	S	101313	              Opimibacter sp038252065
+  0.00	1	1	805	448	G	19341	            DT-111
+  0.00	1	0	127	48	G	19324	            CALDGQ01
+  0.00	1	1	67	21	S	100819	              CALDGQ01 sp937928575
+  0.00	1	0	706	258	G	19439	            RFSX01
+  0.00	1	1	43	16	S	101347	              RFSX01 sp020628095
+  0.00	1	1	474	161	G	19358	            JACJXW01
+  0.00	1	0	554	261	G	19318	            CAJXUU01
+  0.00	1	1	96	34	S	100804	              CAJXUU01 sp029212405
+  0.00	1	0	104	45	G	19346	            HyVt-613
+  0.00	1	1	22	9	S	100871	              HyVt-613 sp024280135
+  0.00	1	0	1422	537	F	4944	          UBA2359
+  0.00	1	0	208	78	G	19471	            JAHDGP01
+  0.00	1	1	58	20	S	101473	              JAHDGP01 sp020627525
+  0.00	1	0	798	277	F	4943	          UBA10324
+  0.00	1	0	46	19	G	19451	            BJGO01
+  0.00	1	1	22	8	S	101436	              BJGO01 sp014190535
+  0.00	1	0	1229	423	F	4931	          JADIYW01
+  0.00	1	0	246	81	G	19290	            JAMLHH01
+  0.00	1	1	66	23	S	100704	              JAMLHH01 sp023957235
+  0.00	26	0	58968	19047	O	1420	        Cytophagales
+  0.00	11	0	14734	4190	F	4960	          Spirosomataceae
+  0.00	2	0	131	46	G	19659	            Arcticibacterium
+  0.00	2	2	74	25	S	102563	              Arcticibacterium sp964021845
+  0.00	2	0	1162	433	G	19696	            Spirosoma
+  0.00	1	1	9	4	S	102785	              Spirosoma sp038248175
+  0.00	1	1	28	10	S	102763	              Spirosoma montaniterrae
+  0.00	2	2	370	151	G	19667	            Flectobacillus
+  0.00	1	0	6206	989	G	19663	            Dyadobacter
+  0.00	1	1	64	19	S	102620	              Dyadobacter sp946482605
+  0.00	1	0	954	361	G	19664	            Emticicia
+  0.00	1	1	97	32	S	102637	              Emticicia sp031378345
+  0.00	1	0	242	85	G	19665	            Fibrella
+  0.00	1	1	27	10	S	102649	              Fibrella sp041321105
+  0.00	1	0	679	271	G	19657	            Aquirufa
+  0.00	1	1	5	4	S	102497	              Aquirufa fluvialis_A
+  0.00	1	0	103	19	G	19671	            JAHEBN01
+  0.00	1	1	103	19	S	102661	              JAHEBN01 sp024645245
+  0.00	6	0	28066	9513	F	4949	          Cyclobacteriaceae
+  0.00	3	0	3864	1265	G	19521	            ELB16-189
+  0.00	1	1	50	11	S	101802	              ELB16-189 sp025350305
+  0.00	1	1	23	11	S	101837	              ELB16-189 sp037200305
+  0.00	1	1	70	17	S	101761	              ELB16-189 sp016178785
+  0.00	1	0	679	277	G	19571	            Marivirga
+  0.00	1	1	53	22	S	102021	              Marivirga tractuosa
+  0.00	1	0	4079	1341	G	19494	            Algoriphagus
+  0.00	1	1	12	5	S	101600	              Algoriphagus sp037975655
+  0.00	1	0	1074	383	G	19508	            Chryseolinea
+  0.00	1	1	41	12	S	101669	              Chryseolinea sp023412765
+  0.00	4	0	7445	2146	F	4954	          Hymenobacteraceae
+  0.00	2	0	2912	953	G	19632	            Hymenobacter
+  0.00	1	1	14	8	S	102283	              Hymenobacter negativus
+  0.00	1	1	6	3	S	102244	              Hymenobacter armeniacus
+  0.00	1	0	511	134	G	19630	            Adhaeribacter
+  0.00	1	1	33	11	S	102228	              Adhaeribacter arboris
+  0.00	1	0	92	24	G	19631	            Adhaeribacter_A
+  0.00	1	1	76	19	S	102234	              Adhaeribacter_A soli
+  0.00	1	0	775	271	F	4947	          Bernardetiaceae
+  0.00	1	0	595	208	G	19484	            Bernardetia
+  0.00	1	1	76	26	S	101511	              Bernardetia sp020630935
+  0.00	1	0	579	231	F	4946	          172606-1
+  0.00	1	0	157	70	G	19482	            Rhodocytophaga
+  0.00	1	1	98	42	S	101502	              Rhodocytophaga rosea
+  0.00	1	0	56	25	F	4951	          ES-bin-26
+  0.00	1	0	56	25	G	19610	            ES-bin-26
+  0.00	1	1	23	12	S	102186	              ES-bin-26 sp014379925
+  0.00	1	0	609	244	F	4963	          UBA9547
+  0.00	1	0	65	20	G	19716	            JANRJY01
+  0.00	1	1	65	20	S	102830	              JANRJY01 sp033763735
+  0.00	1	0	1140	463	F	4959	          Microscillaceae
+  0.00	1	0	126	55	G	19646	            JAABSX01
+  0.00	1	1	43	18	S	102473	              JAABSX01 sp011390205
+  0.00	9	0	26669	9415	O	1450	        Sphingobacteriales
+  0.00	9	0	26669	9415	F	5051	          Sphingobacteriaceae
+  0.00	4	1	4387	1498	G	20405	            Sphingobacterium
+  0.00	1	1	43	12	S	108521	              Sphingobacterium kyonggiense
+  0.00	1	1	30	11	S	108524	              Sphingobacterium lumbrici
+  0.00	1	1	80	10	S	108542	              Sphingobacterium siyangense
+  0.00	3	0	6725	2404	G	20396	            Mucilaginibacter
+  0.00	1	1	50	19	S	108115	              Mucilaginibacter sp025362475
+  0.00	1	1	64	23	S	108018	              Mucilaginibacter aquaedulcis
+  0.00	1	1	64	12	S	108145	              Mucilaginibacter sp035489035
+  0.00	2	0	10282	3574	G	20402	            Pedobacter
+  0.00	1	1	43	15	S	108431	              Pedobacter sp040544395
+  0.00	1	1	33	18	S	108289	              Pedobacter gandavensis_B
+  0.00	4	0	5711	1995	O	1413	        B-17B0
+  0.00	4	0	5711	1995	F	4788	          B-17BO
+  0.00	1	0	2264	833	G	18511	            Aurantibacillus
+  0.00	1	1	85	23	S	91911	              Aurantibacillus sp002319075
+  0.00	1	0	202	75	G	18513	            JADJDM01
+  0.00	1	1	46	15	S	91973	              JADJDM01 sp021156365
+  0.00	1	0	435	147	G	18516	            JAHEYG01
+  0.00	1	1	49	15	S	91979	              JAHEYG01 sp016709575
+  0.00	1	0	1818	552	G	18521	            UBA4416
+  0.00	1	1	45	20	S	92017	              UBA4416 sp021155905
+  0.00	3	0	4194	954	O	1427	        J057
+  0.00	2	0	2981	758	F	5015	          J057
+  0.00	2	0	247	100	G	20269	            JALEFZ01
+  0.00	2	2	35	13	S	107517	              JALEFZ01 sp038527485
+  0.00	1	0	889	90	F	5016	          JADKCL01
+  0.00	1	0	159	44	G	20283	            JADKCL01
+  0.00	1	1	80	16	S	107548	              JADKCL01 sp031415375
+  0.00	3	0	3505	1306	O	1412	        AKYH767-A
+  0.00	2	0	1284	451	F	4783	          2013-40CM-41-45
+  0.00	1	0	532	190	G	18477	            JADKIH01
+  0.00	1	1	61	25	S	91822	              JADKIH01 sp031417555
+  0.00	1	0	220	61	G	18481	            JAPLDB01
+  0.00	1	1	81	21	S	91830	              JAPLDB01 sp026391975
+  0.00	1	0	2045	780	F	4787	          OLB10
+  0.00	1	0	232	70	G	18491	            CAINEC01
+  0.00	1	1	15	5	S	91852	              CAINEC01 sp903881665
+  0.00	2	0	441	167	O	1444	        M30B66
+  0.00	2	0	441	167	F	5039	          M30B66
+  0.00	1	0	114	43	G	20319	            CALQRR01
+  0.00	1	1	41	13	S	107615	              CALQRR01 sp040402915
+  0.00	1	0	135	49	G	20320	            CAMCXT01
+  0.00	1	1	18	6	S	107619	              CAMCXT01 sp027483445
+  0.00	2	0	580	122	O	1451	        UBA10329
+  0.00	2	0	580	122	F	5052	          UBA10329
+  0.00	2	0	580	122	G	20407	            UBA10329
+  0.00	1	1	19	9	S	108610	              UBA10329 sp021741075
+  0.00	1	1	11	6	S	108614	              UBA10329 sp041687875
+  0.00	1	0	628	213	O	1417	        CAILMK01
+  0.00	1	0	349	107	F	4918	          CAILMK01
+  0.00	1	0	147	16	G	19142	            JABDEJ01
+  0.00	1	1	147	16	S	99017	              JABDEJ01 sp013288555
+  0.00	1	0	85	24	O	1423	        DATLTG01
+  0.00	1	0	85	24	F	4968	          DATLTG01
+  0.00	1	0	85	24	G	19739	            DATLTG01
+  0.00	1	1	39	11	S	102894	              DATLTG01 sp035533735
+  0.00	1	0	9510	2221	O	1445	        NS11-12g
+  0.00	1	0	5857	820	F	5045	          UKL13-3
+  0.00	1	0	133	44	G	20360	            JAGPCK01
+  0.00	1	1	39	16	S	107840	              JAGPCK01 sp041675505
+  0.09	15188	3069	2960535	153769	P	164	    Pseudomonadota
+  0.04	6378	5	1361925	93550	C	754	      Gammaproteobacteria
+  0.04	6244	0	1122549	27563	O	2554	        Burkholderiales
+  0.04	6162	0	994635	2297	F	7963	          Rhodocyclaceae
+  0.04	6154	0	977643	276	G	34484	            Thauera
+  0.04	6154	6154	977420	185	S	162303	              Thauera sp009469595
+  0.00	3	0	12801	422	G	34409	            Azonexus
+  0.00	2	2	11	4	S	161832	              Azonexus sp013363835
+  0.00	1	1	12013	152	S	161834	              Azonexus sp016617495
+  0.00	3	0	174	72	G	34411	            Azovibrio
+  0.00	3	3	12	4	S	161901	              Azovibrio restrictus_A
+  0.00	1	0	76	29	G	34471	            Proximibacter
+  0.00	1	1	4	2	S	162167	              Proximibacter sp023150275
+  0.00	1	0	58	29	G	34475	            Rugosibacter
+  0.00	1	1	7	2	S	162191	              Rugosibacter sp002424865
+  0.00	71	1	82045	17690	F	7925	          Burkholderiaceae
+  0.00	39	0	29407	187	G	34133	            Noviherbaspirillum
+  0.00	39	39	28998	30	S	157931	              Noviherbaspirillum sp021821365
+  0.00	5	0	825	272	G	33934	            Caballeronia
+  0.00	2	2	25	7	S	156528	              Caballeronia glathei
+  0.00	1	1	16	5	S	156518	              Caballeronia arvi
+  0.00	1	1	30	10	S	156579	              Caballeronia udeis
+  0.00	1	1	6	3	S	156531	              Caballeronia humi
+  0.00	3	2	1087	407	G	33941	            Comamonas
+  0.00	1	1	16	8	S	156651	              Comamonas denitrificans
+  0.00	3	1	1994	759	G	34147	            Paraburkholderia
+  0.00	1	1	6	3	S	158200	              Paraburkholderia phenoliruptrix
+  0.00	1	1	16	3	S	158230	              Paraburkholderia sp002870125
+  0.00	3	2	1374	246	G	33894	            Aquabacterium
+  0.00	1	1	46	22	S	156161	              Aquabacterium sp003963115
+  0.00	2	0	894	237	G	33907	            Burkholderia
+  0.00	1	1	295	3	S	156383	              Burkholderia sp017104645
+  0.00	1	1	11	5	S	156401	              Burkholderia sp905232215
+  0.00	2	0	1103	362	G	34120	            Limnohabitans_A
+  0.00	1	1	8	3	S	157753	              Limnohabitans_A sp001269365
+  0.00	1	1	13	5	S	157819	              Limnohabitans_A sp903961095
+  0.00	1	0	76	27	G	34126	            Melaminivora
+  0.00	1	1	34	7	S	157870	              Melaminivora sp032059585
+  0.00	1	0	378	5	G	33994	            JAAFIY01
+  0.00	1	1	378	5	S	157215	              JAAFIY01 sp013297985
+  0.00	1	0	323	104	G	34211	            Sphaerotilus
+  0.00	1	1	13	5	S	159746	              Sphaerotilus sp963924895
+  0.00	1	0	260	92	G	33992	            JAAFIP01
+  0.00	1	1	11	6	S	157205	              JAAFIP01 sp031386655
+  0.00	1	0	1161	425	G	34233	            Undibacterium
+  0.00	1	1	29	9	S	160121	              Undibacterium sp019752975
+  0.00	1	0	1812	540	G	34163	            Polaromonas
+  0.00	1	1	13	7	S	158492	              Polaromonas sp027486755
+  0.00	1	0	94	26	G	34132	            Neopusillimonas
+  0.00	1	1	20	3	S	157908	              Neopusillimonas aromaticivorans
+  0.00	1	0	849	315	G	33946	            Cupriavidus
+  0.00	1	1	13	5	S	156782	              Cupriavidus sp018729255
+  0.00	1	0	363	139	G	34146	            Pandoraea
+  0.00	1	1	18	5	S	158126	              Pandoraea sputorum
+  0.00	1	0	982	345	G	33982	            Hydrogenophaga
+  0.00	1	1	9	4	S	157025	              Hydrogenophaga pseudoflava
+  0.00	1	0	2961	264	G	33882	            Acidovorax
+  0.00	1	1	8	4	S	156018	              Acidovorax sp002176815
+  0.00	1	0	211	88	G	34181	            Ralstonia
+  0.00	1	1	9	5	S	158947	              Ralstonia mannitolilytica
+  0.00	1	0	1331	525	G	34194	            Rubrivivax
+  0.00	1	1	20	5	S	159477	              Rubrivivax sp031359905
+  0.00	3	0	2444	737	F	7940	          Gallionellaceae
+  0.00	1	1	20	9	G	34302	            CAITJF01
+  0.00	1	0	1053	331	G	34305	            Gallionella
+  0.00	1	1	18	6	S	160852	              Gallionella sp024641025
+  0.00	1	0	467	55	G	34300	            39-52-133
+  0.00	1	1	387	19	S	160791	              39-52-133 sp036523795
+  0.00	1	0	822	287	F	7978	          Usitatibacteraceae
+  0.00	1	0	87	38	G	34576	            FEB-7
+  0.00	1	1	6	3	S	163058	              FEB-7 sp016708825
+  0.00	1	0	114	50	F	7939	          Ga0077523
+  0.00	1	0	114	50	G	34299	            Ga0077523
+  0.00	1	1	8	4	S	160783	              Ga0077523 sp040373665
+  0.00	1	0	3677	1165	F	7958	          Methylophilaceae
+  0.00	1	0	636	175	G	34367	            Methylotenera_A
+  0.00	1	1	15	4	S	161338	              Methylotenera_A sp011391175
+  0.00	1	0	22816	885	F	7959	          Neisseriaceae
+  0.00	1	1	21757	538	G	34386	            Neisseria
+  0.00	1	0	1293	437	F	7972	          Thiobacillaceae
+  0.00	1	1	559	189	G	34562	            Thiobacillus
+  0.00	1	0	211	88	F	7971	          Sulfuriferulaceae
+  0.00	1	0	21	10	G	34547	            JAJYPN01
+  0.00	1	1	8	3	S	162806	              JAJYPN01 sp035713285
+  0.00	1	0	2601	825	F	7960	          Nitrosomonadaceae
+  0.00	1	0	1998	600	G	34398	            Nitrosomonas
+  0.00	1	1	36	8	S	161665	              Nitrosomonas sp949281375
+  0.00	1	0	1480	360	F	7967	          SG8-41
+  0.00	1	0	218	90	G	34534	            Ga0077527
+  0.00	1	1	21	7	S	162680	              Ga0077527 sp945862135
+  0.00	34	0	63259	20063	O	2718	        Pseudomonadales
+  0.00	13	0	9817	3188	F	8242	          Moraxellaceae
+  0.00	10	6	5698	1897	G	35829	            Acinetobacter
+  0.00	1	1	68	34	S	169986	              Acinetobacter lwoffii_D
+  0.00	1	1	25	12	S	170051	              Acinetobacter sp001626925
+  0.00	1	1	26	11	S	170050	              Acinetobacter sp001612555
+  0.00	1	1	46	23	S	170128	              Acinetobacter sp947493735
+  0.00	3	3	2454	724	G	35852	            Psychrobacter
+  0.00	9	3	14611	4673	F	8248	          Pseudomonadaceae
+  0.00	5	0	11087	3615	G	35924	            Pseudomonas_E
+  0.00	1	1	17	5	S	171346	              Pseudomonas_E fluorescens_BX
+  0.00	1	1	3	2	S	171461	              Pseudomonas_E lutea
+  0.00	1	1	609	3	S	171903	              Pseudomonas_E sp036387035
+  0.00	1	1	12	3	S	171442	              Pseudomonas_E koreensis_H
+  0.00	1	1	14	7	S	171388	              Pseudomonas_E gingeri_D
+  0.00	1	1	1072	224	G	35930	            Stutzerimonas
+  0.00	3	0	4713	1546	F	8208	          Cellvibrionaceae
+  0.00	2	0	1249	415	G	35684	            Cellvibrio
+  0.00	1	1	51	20	S	168937	              Cellvibrio sp005801205
+  0.00	1	1	17	5	S	168959	              Cellvibrio sp937958105
+  0.00	1	0	178	61	G	35703	            Pseudomaricurvus
+  0.00	1	1	27	8	S	169071	              Pseudomaricurvus sp009857815
+  0.00	2	0	5009	1134	F	8203	          Balneatricaceae
+  0.00	2	0	453	144	G	35670	            Rs1
+  0.00	1	1	54	13	S	168884	              Rs1 sp029027825
+  0.00	1	1	57	15	S	168887	              Rs1 sp038900335
+  0.00	1	0	569	230	F	8200	          Alcanivoracaceae
+  0.00	1	0	230	98	G	35601	            Alcanivorax
+  0.00	1	1	9	4	S	168397	              Alcanivorax profundi
+  0.00	1	0	4128	1133	F	8218	          Halomonadaceae
+  0.00	1	0	9	3	G	35788	            TA22
+  0.00	1	1	9	3	S	169680	              TA22 sp013009075
+  0.00	1	0	2701	965	F	8217	          Halieaceae
+  0.00	1	0	156	58	G	35748	            Congregibacter
+  0.00	1	1	20	6	S	169274	              Congregibacter sp039111155
+  0.00	1	0	3011	1108	F	8244	          Oleiphilaceae
+  0.00	1	0	9	4	G	35876	            Mangrovitalea
+  0.00	1	1	9	4	S	170476	              Mangrovitalea sediminis
+  0.00	1	0	1909	675	F	8246	          Porticoccaceae
+  0.00	1	0	112	40	G	35890	            HB2-32-21
+  0.00	1	1	12	4	S	170686	              HB2-32-21 sp002431545
+  0.00	1	0	1273	452	F	8213	          DSM-6294
+  0.00	1	0	480	167	G	35721	            Bermanella
+  0.00	1	1	37	9	S	169140	              Bermanella sp034112345
+  0.00	1	0	2567	982	F	8247	          Pseudohongiellaceae
+  0.00	1	0	347	112	G	35910	            UBA5078
+  0.00	1	1	79	5	S	170897	              UBA5078 sp024234325
+  0.00	32	0	64231	19283	O	2593	        Enterobacterales
+  0.00	14	0	17912	4918	F	8034	          Enterobacteriaceae
+  0.00	3	2	1312	359	G	34987	            Xenorhabdus
+  0.00	1	1	14	7	S	165366	              Xenorhabdus lircayensis
+  0.00	2	0	1644	43	G	34938	            Lelliottia
+  0.00	2	2	1549	2	S	164990	              Lelliottia chinensis
+  0.00	2	0	104	36	G	34966	            Rosenbergiella
+  0.00	2	2	23	7	S	165243	              Rosenbergiella metrosideri
+  0.00	2	1	2115	148	G	34933	            Klebsiella
+  0.00	1	1	55	33	S	164928	              Klebsiella michiganensis
+  0.00	2	0	634	220	G	34914	            Erwinia
+  0.00	1	1	16	7	S	164811	              Erwinia pyrifoliae
+  0.00	1	1	18	7	S	164806	              Erwinia persicina_A
+  0.00	1	1	41	22	G	34941	            Lonsdalea
+  0.00	1	0	159	56	G	34893	            Cedecea
+  0.00	1	1	33	4	S	164639	              Cedecea michiganensis_A
+  0.00	1	0	374	116	G	34972	            Serratia
+  0.00	1	1	17	6	S	165299	              Serratia sp033447275
+  0.00	12	0	22101	6013	F	8031	          Alteromonadaceae
+  0.00	2	0	3115	451	G	34855	            Paraglaciecola
+  0.00	2	2	1679	4	S	164264	              Paraglaciecola atlantica_A
+  0.00	2	1	3426	1240	G	34860	            Pseudoalteromonas
+  0.00	1	1	93	32	S	164377	              Pseudoalteromonas denitrificans
+  0.00	2	0	392	135	G	34818	            Aliiglaciecola
+  0.00	1	1	38	13	S	163975	              Aliiglaciecola litoralis
+  0.00	1	1	29	7	S	163981	              Aliiglaciecola sp041538045
+  0.00	1	0	221	76	G	34817	            Aliidiomarina
+  0.00	1	1	13	6	S	163961	              Aliidiomarina sanyensis
+  0.00	1	0	392	148	G	34863	            Rheinheimera
+  0.00	1	1	33	11	S	164502	              Rheinheimera aquimaris
+  0.00	1	0	2813	777	G	34830	            Colwellia
+  0.00	1	1	21	10	S	164147	              Colwellia sp018860585
+  0.00	1	0	555	214	G	34829	            Cognaticolwellia
+  0.00	1	1	39	14	S	164105	              Cognaticolwellia mytili
+  0.00	1	0	225	90	G	34839	            Idiomarina
+  0.00	1	1	8	3	S	164213	              Idiomarina sp002729675
+  0.00	1	0	112	39	G	34856	            Paraneptunicella
+  0.00	1	1	36	13	S	164292	              Paraneptunicella aestuarii
+  0.00	2	0	10037	3390	F	8049	          Vibrionaceae
+  0.00	2	0	6994	2303	G	35095	            Vibrio
+  0.00	1	1	66	25	S	166240	              Vibrio nigripulchritudo
+  0.00	1	1	37	23	S	166188	              Vibrio galatheae
+  0.00	2	0	4149	1487	F	8046	          Shewanellaceae
+  0.00	1	0	28	14	G	35063	            Paraferrimonas
+  0.00	1	1	18	10	S	165783	              Paraferrimonas sedimenticola
+  0.00	1	1	3615	1293	G	35066	            Shewanella
+  0.00	2	0	1317	448	F	8039	          Kangiellaceae
+  0.00	2	0	392	130	G	34998	            Aliikangiella
+  0.00	2	2	28	11	S	165431	              Aliikangiella sp030432465
+  0.00	21	0	16290	2343	O	2705	        Methylococcales
+  0.00	19	0	10078	280	F	8168	          Methylococcaceae
+  0.00	19	0	9612	99	G	35481	            UBA6136
+  0.00	19	19	9499	69	S	167677	              UBA6136 sp005792805
+  0.00	2	0	5590	1831	F	8169	          Methylomonadaceae
+  0.00	1	0	37	14	G	35511	            WM-3-3
+  0.00	1	1	10	4	S	167951	              WM-3-3 sp002928495
+  0.00	1	0	370	149	G	35500	            Methyloprofundus
+  0.00	1	1	8	3	S	167862	              Methyloprofundus sp030619185
+  0.00	7	0	12830	4155	O	2776	        Xanthomonadales
+  0.00	4	0	6836	1945	F	8330	          Xanthomonadaceae
+  0.00	1	0	452	122	G	36424	            Xanthomonas
+  0.00	1	1	7	3	S	175257	              Xanthomonas oryzae
+  0.00	1	0	5	2	G	36393	            JAWLBY01
+  0.00	1	1	5	2	S	174718	              JAWLBY01 sp041687455
+  0.00	1	0	17	9	G	36390	            JALZKJ01
+  0.00	1	1	5	2	S	174708	              JALZKJ01 sp030857025
+  0.00	1	0	2410	441	G	36417	            Stenotrophomonas
+  0.00	1	1	1400	38	S	175102	              Stenotrophomonas rhizophila_C
+  0.00	1	0	963	382	F	8322	          Marinicellaceae
+  0.00	1	0	470	176	G	36294	            Marinicella
+  0.00	1	1	18	9	S	173968	              Marinicella sp938008005
+  0.00	1	0	2907	1097	F	8323	          Rhodanobacteraceae
+  0.00	1	0	196	62	G	36322	            Tahibacter
+  0.00	1	1	13	5	S	174379	              Tahibacter soli
+  0.00	1	0	626	175	F	8329	          Wenzhouxiangellaceae
+  0.00	1	0	89	30	G	36359	            GCA-2722315
+  0.00	1	1	7	4	S	174509	              GCA-2722315 sp040904965
+  0.00	4	0	1650	456	O	2713	        PS1
+  0.00	4	0	1650	456	F	8192	          Pseudothioglobaceae
+  0.00	2	0	495	146	G	35582	            Pseudothioglobus
+  0.00	2	2	18	6	S	168307	              Pseudothioglobus sp913047325
+  0.00	2	0	266	76	G	35587	            Thioglobus_A
+  0.00	2	2	18	5	S	168352	              Thioglobus_A sp937896195
+  0.00	4	0	1589	603	O	2751	        Thiotrichales
+  0.00	4	0	1589	603	F	8294	          Thiotrichaceae
+  0.00	2	0	129	46	G	36154	            HyVt-477
+  0.00	2	2	19	8	S	173441	              HyVt-477 sp902727985
+  0.00	1	0	410	152	G	36153	            Cocleimonas
+  0.00	1	1	21	9	S	173433	              Cocleimonas sp938041705
+  0.00	1	0	222	81	G	36159	            Thiolinea
+  0.00	1	1	34	11	S	173472	              Thiolinea sp041395485
+  0.00	3	0	102	29	O	2648	        JAGOUN01
+  0.00	3	0	102	29	F	8107	          JAGOUN01
+  0.00	3	0	102	29	G	35356	            JAGOUN01
+  0.00	3	3	16	5	S	167333	              JAGOUN01 sp040389005
+  0.00	3	0	4261	1451	O	2742	        Steroidobacterales
+  0.00	3	0	4261	1451	F	8283	          Steroidobacteraceae
+  0.00	2	0	110	23	G	36081	            JAAYXG01
+  0.00	2	2	14	6	S	173084	              JAAYXG01 sp023417315
+  0.00	1	0	109	42	G	36101	            RPQJ01
+  0.00	1	1	8	3	S	173153	              RPQJ01 sp016705325
+  0.00	2	0	2862	1019	O	2731	        SAR86
+  0.00	1	0	1318	501	F	8270	          D2472
+  0.00	1	0	445	174	G	36005	            SAR86A
+  0.00	1	1	21	9	S	172458	              SAR86A sp902520495
+  0.00	1	0	593	221	F	8271	          SAR86
+  0.00	1	0	65	28	G	36008	            AEGEAN-183
+  0.00	1	1	15	8	S	172509	              AEGEAN-183 sp001628005
+  0.00	2	0	437	132	O	2592	        Ectothiorhodospirales
+  0.00	2	0	437	132	F	8029	          Ectothiorhodospiraceae
+  0.00	2	0	173	66	G	34804	            Thioalkalivibrio
+  0.00	2	2	7	1	S	163843	              Thioalkalivibrio sp000420165
+  0.00	2	0	1329	481	O	2708	        Nevskiales
+  0.00	1	0	916	335	F	8180	          Nevskiaceae
+  0.00	1	0	106	34	G	35529	            Fontimonas
+  0.00	1	1	7	3	S	168013	              Fontimonas sp040327995
+  0.00	1	0	174	64	F	8183	          Salinisphaeraceae
+  0.00	1	0	16	7	G	35551	            Spectribacter
+  0.00	1	1	2	1	S	168131	              Spectribacter acetivorans
+  0.00	2	0	21193	1532	O	2703	        Legionellales
+  0.00	2	0	21193	1532	F	8162	          Legionellaceae
+  0.00	1	0	753	275	G	35457	            Tatlockia
+  0.00	1	1	29	14	S	167598	              Tatlockia sp013697725
+  0.00	1	0	18770	661	G	35452	            Legionella
+  0.00	1	1	29	14	S	167504	              Legionella anisa
+  0.00	1	0	535	207	O	2545	        Acidiferrobacterales
+  0.00	1	0	221	79	F	7900	          Sulfurifustaceae
+  0.00	1	0	145	47	G	33781	            Sulfuricaulis
+  0.00	1	1	6	2	S	155623	              Sulfuricaulis sp001785195
+  0.00	1	0	604	217	O	2574	        Coxiellales
+  0.00	1	0	604	217	F	8011	          Coxiellaceae
+  0.00	1	0	135	44	G	34741	            2-02-FULL-42-43
+  0.00	1	1	19	7	S	163628	              2-02-FULL-42-43 sp001801425
+  0.00	1	0	16	9	O	2712	        PIWD01
+  0.00	1	0	16	9	F	8191	          PIWD01
+  0.00	1	0	16	9	G	35577	            PIWD01
+  0.00	1	1	16	9	S	168270	              PIWD01 sp003354005
+  0.00	1	0	389	150	O	2747	        Thiohalomonadales
+  0.00	1	0	389	150	F	8289	          Thiohalomonadaceae
+  0.00	1	0	80	25	G	36131	            JAPHSX01
+  0.00	1	1	19	7	S	173310	              JAPHSX01 sp026196575
+  0.00	1	0	1245	441	O	2595	        Eutrophobiales
+  0.00	1	0	1233	435	F	8051	          Eutrophobiaceae
+  0.00	1	0	388	137	G	35190	            UBA7359
+  0.00	1	1	25	8	S	166756	              UBA7359 sp002292815
+  0.00	1	0	658	167	O	2611	        Ga0077536
+  0.00	1	0	658	167	F	8070	          Ga0077536
+  0.00	1	0	251	20	G	35262	            UBA11873
+  0.00	1	1	217	7	S	167087	              UBA11873 sp021773835
+  0.00	1	0	323	136	O	2761	        UBA6186
+  0.00	1	0	323	136	F	8304	          UBA6186
+  0.00	1	0	22	8	G	36203	            JAGOUJ01
+  0.00	1	1	22	8	S	173599	              JAGOUJ01 sp945878715
+  0.00	1	0	91	32	O	2638	        JABHGC01
+  0.00	1	0	91	32	F	8097	          JABHGC01
+  0.00	1	0	37	10	G	35343	            JALWTS01
+  0.00	1	1	37	10	S	167308	              JALWTS01 sp027077805
+  0.00	1	0	1208	475	O	2710	        Nitrosococcales
+  0.00	1	0	1074	434	F	8188	          Methylophagaceae
+  0.00	1	0	558	247	G	35570	            GCA-002733105
+  0.00	1	1	31	10	S	168222	              GCA-002733105 sp034110895
+  0.00	1	0	68	30	O	2618	        HTCC5015
+  0.00	1	0	68	30	F	8077	          HTCC5015
+  0.00	1	0	8	2	G	35293	            DASUFE01
+  0.00	1	1	8	2	S	167196	              DASUFE01 sp036274675
+  0.00	1	0	1600	583	O	2547	        Arenicellales
+  0.00	1	0	403	153	F	7913	          Poriferihabitantaceae
+  0.00	1	0	18	7	G	33817	            JBCCGE01
+  0.00	1	1	18	7	S	155772	              JBCCGE01 sp039029455
+  0.00	1	0	538	201	O	2607	        GCA-2729495
+  0.00	1	0	538	201	F	8066	          GCA-2729495
+  0.00	1	0	72	25	G	35235	            GCA-2729495
+  0.00	1	1	13	3	S	166961	              GCA-2729495 sp002729495
+  0.00	1	0	49	18	O	2606	        GCA-2400775
+  0.00	1	0	49	18	F	8065	          GCA-2400775
+  0.00	1	0	49	18	G	35234	            GCA-2400775
+  0.00	1	1	10	4	S	166957	              GCA-2400775 sp002400905
+  0.03	5740	93	1387701	58536	C	753	      Alphaproteobacteria
+  0.03	4655	2	793659	5076	O	2409	        Caulobacterales
+  0.03	4646	0	782756	1775	F	7538	          Parvularculaceae
+  0.03	4646	0	781993	1513	G	31636	            Parvularcula
+  0.03	4646	4646	781858	1452	S	141738	              Parvularcula marina
+  0.00	4	0	7057	1807	F	7535	          Caulobacteraceae
+  0.00	2	2	923	345	G	31574	            Caulobacter
+  0.00	1	1	3393	439	G	31566	            Brevundimonas
+  0.00	1	0	1377	503	G	31585	            Phenylobacterium
+  0.00	1	1	10	3	S	141262	              Phenylobacterium sp947475415
+  0.00	2	0	1370	573	F	7536	          Hyphomonadaceae
+  0.00	2	0	84	36	G	31600	            UBA5336
+  0.00	2	2	21	7	S	141446	              UBA5336 sp039034035
+  0.00	1	0	686	282	F	7539	          TH1-2
+  0.00	1	0	345	136	G	31655	            Vitreimonas
+  0.00	1	1	2	1	S	141839	              Vitreimonas sp035546515
+  0.00	840	0	358847	15399	O	2490	        Rhizobiales
+  0.00	808	0	305164	2913	F	7722	          Xanthobacteraceae
+  0.00	803	0	295840	152	G	32574	            Xanthobacter
+  0.00	803	803	295603	59	S	148921	              Xanthobacter autotrophicus_D
+  0.00	3	0	4205	1370	G	32523	            Bradyrhizobium
+  0.00	1	1	555	12	S	148435	              Bradyrhizobium sp022835695
+  0.00	1	1	25	14	S	148273	              Bradyrhizobium denitrificans
+  0.00	1	1	5	3	S	148258	              Bradyrhizobium betae_A
+  0.00	1	0	271	96	G	32517	            Afipia
+  0.00	1	1	4	2	S	148125	              Afipia sp001425835
+  0.00	1	0	51	17	G	32557	            P52-10
+  0.00	1	1	32	11	S	148681	              P52-10 sp031157255
+  0.00	11	0	28496	5799	F	7712	          Rhizobiaceae
+  0.00	2	0	541	184	G	32360	            Agrobacterium
+  0.00	1	1	49	3	S	146613	              Agrobacterium fabrum_A
+  0.00	1	1	9	2	S	146643	              Agrobacterium sp943908365
+  0.00	2	0	9690	375	G	32363	            Allorhizobium
+  0.00	2	2	114	3	S	146685	              Allorhizobium sp000247475
+  0.00	2	0	2334	431	G	32373	            Bartonella
+  0.00	2	2	37	5	S	146845	              Bartonella gabonensis
+  0.00	2	0	279	113	G	32401	            Hoeflea
+  0.00	2	2	14	6	S	147065	              Hoeflea sp000759435
+  0.00	1	0	4409	783	G	32468	            Rhizobium
+  0.00	1	1	21	7	S	147807	              Rhizobium sp041355235
+  0.00	1	0	274	96	G	32404	            JAALLB01
+  0.00	1	1	11	5	S	147104	              JAALLB01 sp030065115
+  0.00	1	0	353	136	G	32459	            Phyllobacterium
+  0.00	1	1	15	6	S	147597	              Phyllobacterium sp037994425
+  0.00	9	0	8798	2316	F	7675	          Beijerinckiaceae
+  0.00	4	1	1902	536	G	32202	            Methylobacterium
+  0.00	2	2	85	1	S	145572	              Methylobacterium sp030700285
+  0.00	1	1	3	2	S	145509	              Methylobacterium populi_B
+  0.00	3	1	1508	367	G	32176	            Bosea
+  0.00	1	1	10	5	S	145328	              Bosea sp040546595
+  0.00	1	1	26	14	S	145271	              Bosea sp001556125
+  0.00	1	0	505	197	G	32172	            28-YEA-48
+  0.00	1	1	38	7	S	145210	              28-YEA-48 sp903847605
+  0.00	1	0	167	39	G	32212	            Rhabdaerophilum
+  0.00	1	1	3	2	S	145786	              Rhabdaerophilum sp035440785
+  0.00	4	0	2224	854	F	7684	          Hyphomicrobiaceae
+  0.00	1	0	147	60	G	32256	            Filomicrobium
+  0.00	1	1	11	3	S	146139	              Filomicrobium sp963669235
+  0.00	1	0	113	47	G	32257	            Ga0077530
+  0.00	1	1	22	10	S	146149	              Ga0077530 sp900117415
+  0.00	1	0	34	12	G	32277	            JANYHF01
+  0.00	1	1	19	6	S	146312	              JANYHF01 sp031393505
+  0.00	1	0	361	149	G	32260	            Hyphomicrobium_B
+  0.00	1	1	7	4	S	146206	              Hyphomicrobium_B sp031373745
+  0.00	3	0	34	13	F	7677	          CALHAX01
+  0.00	3	0	34	13	G	32222	            CALHAX01
+  0.00	3	3	15	4	S	145854	              CALHAX01 sp937931785
+  0.00	2	0	2721	643	F	7718	          Stappiaceae
+  0.00	1	0	117	34	G	32494	            Breoghania
+  0.00	1	1	2	1	S	147970	              Breoghania sp003432385
+  0.00	1	0	506	149	G	32499	            Pseudovibrio
+  0.00	1	1	52	7	S	147991	              Pseudovibrio exalbescens
+  0.00	1	0	5324	726	F	7681	          Devosiaceae
+  0.00	1	0	936	343	G	32233	            Devosia
+  0.00	1	1	6	4	S	145959	              Devosia sp029256605
+  0.00	1	0	129	52	F	7714	          Rhodomicrobiaceae
+  0.00	1	0	37	17	G	32490	            Rhodomicrobium
+  0.00	1	1	10	6	S	147961	              Rhodomicrobium lacus
+  0.00	1	0	99	29	F	7706	          NORP267
+  0.00	1	0	66	15	G	32342	            NORP267
+  0.00	1	1	53	8	S	146541	              NORP267 sp016764455
+  0.00	98	0	100609	5805	O	2509	        Sphingomonadales
+  0.00	98	0	98883	5203	F	7830	          Sphingomonadaceae
+  0.00	91	0	83283	946	G	33529	            Sphingomonas
+  0.00	91	91	80551	35	S	154538	              Sphingomonas sp005773165
+  0.00	2	0	1894	754	G	33501	            Novosphingobium
+  0.00	1	1	10	4	S	153513	              Novosphingobium sp004341845
+  0.00	1	1	19	4	S	153619	              Novosphingobium sp031424035
+  0.00	1	0	5138	418	G	33526	            Sphingobium
+  0.00	1	1	9	4	S	154059	              Sphingobium sp002312805
+  0.00	1	0	53	19	G	33505	            Parasphingopyxis
+  0.00	1	1	6	3	S	153728	              Parasphingopyxis lamellibrachiae
+  0.00	1	0	1052	397	G	33483	            Erythrobacter
+  0.00	1	1	18	3	S	153348	              Erythrobacter sp039027955
+  0.00	1	0	109	40	G	33523	            Sandaracinobacteroides
+  0.00	1	1	11	3	S	153952	              Sandaracinobacteroides sp020693225
+  0.00	1	0	552	185	G	33545	            Sphingorhabdus_B
+  0.00	1	1	18	8	S	155019	              Sphingorhabdus_B sp947492905
+  0.00	13	0	7493	2613	O	2391	        Acetobacterales
+  0.00	13	0	7493	2613	F	7513	          Acetobacteraceae
+  0.00	3	0	269	118	G	31474	            Pseudoroseomonas
+  0.00	3	3	23	7	S	140266	              Pseudoroseomonas haemaphysalidis
+  0.00	2	0	743	289	G	31362	            Acetobacter
+  0.00	1	1	10	6	S	139788	              Acetobacter sp937875265
+  0.00	1	1	94	56	S	139778	              Acetobacter sacchari
+  0.00	1	0	21	7	G	31425	            Granulibacter
+  0.00	1	1	5	2	S	140076	              Granulibacter bethesdensis_C
+  0.00	1	0	229	75	G	31459	            Komagataeibacter
+  0.00	1	1	4	2	S	140159	              Komagataeibacter europaeus
+  0.00	1	0	104	36	G	31446	            JAMXLO01
+  0.00	1	1	21	7	S	140132	              JAMXLO01 sp036494925
+  0.00	1	0	51	15	G	31377	            CAHJXG01
+  0.00	1	1	17	5	S	139913	              CAHJXG01 sp937873175
+  0.00	1	0	81	37	G	31375	            Bombella
+  0.00	1	1	9	4	S	139900	              Bombella dulcis
+  0.00	1	1	58	34	G	31477	            Rhodovarius
+  0.00	1	0	116	46	G	31478	            Rhodovastum
+  0.00	1	1	7	3	S	140339	              Rhodovastum sp903839965
+  0.00	1	0	6	2	G	31369	            Acidomonas
+  0.00	1	1	6	2	S	139872	              Acidomonas methanolica
+  0.00	11	0	39491	9511	O	2491	        Rhodobacterales
+  0.00	11	0	39491	9511	F	7723	          Rhodobacteraceae
+  0.00	2	0	1168	396	G	32960	            Roseovarius
+  0.00	1	1	14	2	S	150802	              Roseovarius sp947503145
+  0.00	1	1	14	2	S	150709	              Roseovarius mucosus_A
+  0.00	1	0	105	46	G	32961	            Rubellimicrobium
+  0.00	1	1	13	7	S	150814	              Rubellimicrobium sp902805995
+  0.00	1	0	198	74	G	32593	            Aliiroseovarius
+  0.00	1	1	28	5	S	149025	              Aliiroseovarius crassostreae
+  0.00	1	0	75	30	G	32916	            Profundibacter
+  0.00	1	1	14	5	S	150398	              Profundibacter sp033851955
+  0.00	1	0	151	45	G	32872	            Marivivens
+  0.00	1	1	46	4	S	150029	              Marivivens sp038133925
+  0.00	1	1	299	115	G	32855	            Leisingera
+  0.00	1	0	766	11	G	32831	            JBCBCP01
+  0.00	1	1	740	2	S	149809	              JBCBCP01 sp039178165
+  0.00	1	0	61	28	G	32857	            Limimaricola
+  0.00	1	1	9	4	S	149917	              Limimaricola sp964022235
+  0.00	1	0	654	243	G	32600	            Amylibacter
+  0.00	1	1	11	5	S	149091	              Amylibacter sp003447515
+  0.00	1	0	23	5	G	32757	            JAKVCP01
+  0.00	1	1	22	4	S	149692	              JAKVCP01 sp030424865
+  0.00	5	0	9057	3630	O	2484	        Pelagibacterales
+  0.00	5	0	8606	3468	F	7651	          Pelagibacteraceae
+  0.00	3	2	6078	2439	G	32026	            Pelagibacter
+  0.00	1	1	8	5	S	143904	              Pelagibacter sp902595535
+  0.00	2	0	202	78	G	32014	            Fonsibacter
+  0.00	2	2	7	3	S	143214	              Fonsibacter sp963978385
+  0.00	4	0	4125	1565	O	2492	        Rhodospirillales
+  0.00	2	0	846	331	F	7748	          Magnetospirillaceae
+  0.00	2	0	310	134	G	33111	            Paramagnetospirillum
+  0.00	2	2	153	67	S	151685	              Paramagnetospirillum magnetica_A
+  0.00	1	0	780	266	F	7729	          Casp-alpha2
+  0.00	1	0	64	19	G	33048	            JABJGO01
+  0.00	1	1	16	7	S	151534	              JABJGO01 sp021775325
+  0.00	1	0	36	19	F	7751	          Shumkoniaceae
+  0.00	1	0	7	4	G	33146	            JANQJG01
+  0.00	1	1	7	4	S	151816	              JANQJG01 sp028281785
+  0.00	4	0	421	153	O	2483	        Parvibaculales
+  0.00	4	0	421	153	F	7649	          Parvibaculaceae
+  0.00	4	0	151	53	G	31993	            Mf105b01
+  0.00	4	4	29	9	S	143040	              Mf105b01 sp002695905
+  0.00	3	0	1183	383	O	2390	        ATCC43930
+  0.00	3	0	1122	356	F	7511	          CGMCC-115725
+  0.00	2	0	55	21	G	31343	            CAIKMD01
+  0.00	2	2	9	4	S	139667	              CAIKMD01 sp035533255
+  0.00	1	0	29	15	G	31352	            DATJLY01
+  0.00	1	1	15	7	S	139710	              DATJLY01 sp035604615
+  0.00	3	0	1799	657	O	2494	        Rs-D84
+  0.00	3	0	1516	553	F	7805	          Rs-D84
+  0.00	3	0	1314	481	G	33364	            Enterousia
+  0.00	2	2	38	11	S	152575	              Enterousia sp945483255
+  0.00	1	1	4	1	S	152511	              Enterousia sp900549365
+  0.00	2	0	1576	547	O	2479	        Micropepsales
+  0.00	2	0	1576	547	F	7636	          Micropepsaceae
+  0.00	2	0	1311	433	G	31965	            Rhizomicrobium
+  0.00	1	1	8	4	S	142880	              Rhizomicrobium sp036266955
+  0.00	1	1	9	4	S	142802	              Rhizomicrobium sp018971835
+  0.00	2	0	1937	722	O	2485	        Puniceispirillales
+  0.00	1	0	1034	390	F	7653	          Marisalimonadaceae
+  0.00	1	0	774	282	G	32032	            Marisalimonas
+  0.00	1	1	13	6	S	144362	              Marisalimonas sp003284565
+  0.00	1	0	704	246	F	7654	          Puniceispirillaceae
+  0.00	1	0	146	53	G	32041	            UBA5951
+  0.00	1	1	14	3	S	144455	              UBA5951 sp016779005
+  0.00	1	0	367	127	O	2476	        MED-G09
+  0.00	1	0	367	127	F	7622	          MED-G09
+  0.00	1	0	192	59	G	31873	            MED-G09
+  0.00	1	1	53	8	S	142480	              MED-G09 sp905182015
+  0.00	1	0	1373	579	O	2392	        Azospirillales
+  0.00	1	0	1362	574	F	7514	          Azospirillaceae
+  0.00	1	0	60	10	G	31496	            DASPKT01
+  0.00	1	1	33	2	S	140471	              DASPKT01 sp035626475
+  0.00	1	0	6329	2343	O	2493	        Rickettsiales
+  0.00	1	0	1442	533	F	7790	          Rickettsiaceae
+  0.00	1	0	220	113	G	33283	            Rickettsia
+  0.00	1	1	9	4	S	152188	              Rickettsia sp020404465
+  0.00	1	0	1642	667	O	2429	        HIMB59
+  0.00	1	0	1095	468	F	7560	          GCA-002718135
+  0.00	1	0	904	385	G	31747	            AG-337-I02
+  0.00	1	1	10	5	S	142131	              AG-337-I02 sp902589095
+  0.00	1	0	200	74	O	2398	        CACIAM-22H2
+  0.00	1	0	200	74	F	7521	          CACIAM-22H2
+  0.00	1	0	9	5	G	31537	            JACQDQ01
+  0.00	1	1	9	5	S	140584	              JACQDQ01 sp016201015
+  0.00	1	0	3859	1448	O	2486	        RF32
+  0.00	1	0	2840	1069	F	7657	          CAG-239
+  0.00	1	0	476	189	G	32060	            CAZU01
+  0.00	1	1	25	9	S	144575	              CAZU01 sp015062435
+  0.00	1	0	2734	492	O	2473	        Kiloniellales
+  0.00	1	0	154	66	F	7613	          DSM-21159
+  0.00	1	0	30	12	G	31830	            Aquibaculum
+  0.00	1	1	8	2	S	142364	              Aquibaculum sp040712085
+  0.00	1	0	913	349	C	755	      Magnetococcia
+  0.00	1	0	913	349	O	2777	        Magnetococcales
+  0.00	1	0	328	115	F	8343	          UBA8363
+  0.00	1	0	184	59	G	36446	            GCA-2753565
+  0.00	1	1	40	14	S	175334	              GCA-2753565 sp015231305
+  0.03	5462	2	2069769	58727	P	32	    Actinomycetota
+  0.03	5424	8	1980117	44853	C	298	      Actinomycetes
+  0.03	4469	1172	1649355	10443	O	1098	        Actinomycetales
+  0.01	1864	0	532066	357	F	3889	          Demequinaceae
+  0.01	1864	0	532016	340	G	12577	            Demequina
+  0.01	1864	1864	531783	238	S	52189	              Demequina sp028823635
+  0.00	868	0	447017	2685	F	3901	          Micrococcaceae
+  0.00	847	0	436097	330	G	12783	            Nesterenkonia
+  0.00	847	847	435820	206	S	54655	              Nesterenkonia natronophila
+  0.00	12	0	4788	193	G	12787	            Rothia
+  0.00	11	11	4046	20	S	54744	              Rothia sp034179845
+  0.00	1	1	5	2	S	54718	              Rothia nasimurium_B
+  0.00	5	0	3015	1024	G	12760	            Arthrobacter
+  0.00	1	1	10	3	S	54414	              Arthrobacter ulcerisalmonis
+  0.00	1	1	69	9	S	54189	              Arthrobacter liuii
+  0.00	1	1	54	7	S	54351	              Arthrobacter sp031179985
+  0.00	1	1	12	5	S	54320	              Arthrobacter sp024758005
+  0.00	1	1	19	5	S	54370	              Arthrobacter sp039636785
+  0.00	1	0	270	79	G	12776	            Glutamicibacter
+  0.00	1	1	6	3	S	54583	              Glutamicibacter sp035257265
+  0.00	1	0	95	30	G	12781	            Micrococcus
+  0.00	1	1	15	6	S	54626	              Micrococcus endophyticus
+  0.00	1	0	4	2	G	12773	            DKR-5
+  0.00	1	1	4	2	S	54556	              DKR-5 sp018531425
+  0.00	1	0	16	7	G	12782	            Neomicrococcus
+  0.00	1	1	9	3	S	54638	              Neomicrococcus lactis
+  0.00	562	0	231587	3312	F	3900	          Microbacteriaceae
+  0.00	558	0	225476	1058	G	12727	            Microbacterium
+  0.00	557	557	218236	39	S	53580	              Microbacterium sp028823665
+  0.00	1	1	3546	2	S	53708	              Microbacterium sp963518515
+  0.00	2	0	460	151	G	12674	            Agromyces
+  0.00	2	2	10	3	S	52706	              Agromyces luteolus
+  0.00	1	0	461	191	G	12687	            Cryobacterium
+  0.00	1	1	8	2	S	52883	              Cryobacterium melibiosiphilum
+  0.00	1	0	576	208	G	12750	            Rhodoluna
+  0.00	1	1	4	2	S	53995	              Rhodoluna sp024641095
+  0.00	2	0	4004	790	F	3887	          Cellulomonadaceae
+  0.00	1	0	80	33	G	12572	            Sanguibacter
+  0.00	1	1	19	7	S	52120	              Sanguibacter gelidistatuariae
+  0.00	1	0	169	73	G	12557	            Isoptericola
+  0.00	1	1	20	11	S	52037	              Isoptericola croceus
+  0.00	1	0	2141	812	F	3881	          Actinomycetaceae
+  0.00	1	0	144	51	G	12478	            Arcanobacterium_A
+  0.00	1	1	29	13	S	51322	              Arcanobacterium_A sp034173665
+  0.00	604	1	92534	12288	O	1114	        Mycobacteriales
+  0.00	588	0	51903	3039	F	3944	          Pseudonocardiaceae
+  0.00	582	0	45193	502	G	13057	            Pseudonocardia
+  0.00	582	582	43902	22	S	57795	              Pseudonocardia sp040648315
+  0.00	1	1	235	110	G	13022	            Actinomycetospora
+  0.00	1	0	128	54	G	13023	            Actinophytocola
+  0.00	1	1	13	6	S	57352	              Actinophytocola xanthii
+  0.00	1	0	602	209	G	13025	            Actinosynnema
+  0.00	1	1	16	5	S	57384	              Actinosynnema sp031180885
+  0.00	1	0	49	22	G	13026	            Allokutzneria
+  0.00	1	1	20	7	S	57403	              Allokutzneria sp024213555
+  0.00	1	0	122	48	G	13070	            Umezawaea
+  0.00	1	1	25	9	S	57875	              Umezawaea tangerina
+  0.00	1	0	764	223	G	13052	            Lentzea
+  0.00	1	1	10	5	S	57671	              Lentzea pudingi
+  0.00	12	0	28286	4834	F	3942	          Mycobacteriaceae
+  0.00	6	0	19937	2075	G	13000	            Mycobacterium
+  0.00	2	2	13498	47	S	56433	              Mycobacterium malmesburyense
+  0.00	1	1	13	2	S	56441	              Mycobacterium minnesotense
+  0.00	1	1	7	2	S	56567	              Mycobacterium sp001668725
+  0.00	1	1	2	1	S	56547	              Mycobacterium sp001666755
+  0.00	1	1	26	8	S	56587	              Mycobacterium sp002723835
+  0.00	3	0	3765	1003	G	13001	            Nocardia
+  0.00	2	2	15	6	S	57060	              Nocardia terrae
+  0.00	1	1	20	10	S	57000	              Nocardia sp030767025
+  0.00	2	0	334	123	G	13006	            Rhodococcus_F
+  0.00	1	1	5	3	S	57167	              Rhodococcus_F koreensis
+  0.00	1	1	14	4	S	57169	              Rhodococcus_F opacus
+  0.00	1	0	128	53	G	13013	            Tsukamurella
+  0.00	1	1	11	6	S	57220	              Tsukamurella pulmonis
+  0.00	2	1	7751	2827	F	3941	          Micromonosporaceae
+  0.00	1	1	214	81	G	12937	            Catellatospora
+  0.00	1	0	666	232	F	3928	          Frankiaceae
+  0.00	1	0	117	51	G	12866	            Parafrankia
+  0.00	1	1	31	6	S	55026	              Parafrankia soli
+  0.00	327	0	194111	12576	O	1120	        Streptomycetales
+  0.00	325	1	193579	12356	F	3971	          Streptomycetaceae
+  0.00	321	2	183118	10793	G	13275	            Streptomyces
+  0.00	284	284	145757	10	S	61308	              Streptomyces sp040656535
+  0.00	22	22	1717	322	S	59919	              Streptomyces beihaiensis
+  0.00	2	2	22	7	S	60220	              Streptomyces lycii
+  0.00	1	1	22	10	S	61216	              Streptomyces sp040645975
+  0.00	1	1	18	6	S	59967	              Streptomyces cellostaticus
+  0.00	1	1	6	3	S	61301	              Streptomyces sp040655445
+  0.00	1	1	5	3	S	60868	              Streptomyces sp035994185
+  0.00	1	1	10	5	S	60370	              Streptomyces rishiriensis_A
+  0.00	1	1	109	4	S	60485	              Streptomyces sp001746295
+  0.00	1	1	11	4	S	61272	              Streptomyces sp040652395
+  0.00	1	1	12	5	S	61152	              Streptomyces sp040636295
+  0.00	1	1	25	6	S	61245	              Streptomyces sp040650855
+  0.00	1	1	13	6	S	60587	              Streptomyces sp008042075
+  0.00	1	1	23	8	S	60761	              Streptomyces sp026343185
+  0.00	2	0	2016	740	G	13269	            Kitasatospora
+  0.00	1	1	17	6	S	59792	              Kitasatospora tateyamensis
+  0.00	1	1	10	4	S	59790	              Kitasatospora sp900105395
+  0.00	1	0	74	25	G	13271	            Peterkaempfera
+  0.00	1	1	20	5	S	59799	              Peterkaempfera sp020991365
+  0.00	2	0	502	206	F	3970	          Catenulisporaceae
+  0.00	1	0	76	41	G	13263	            Actinospica
+  0.00	1	1	14	7	S	59614	              Actinospica sp035712985
+  0.00	1	0	294	110	G	13264	            Catenulispora
+  0.00	1	1	14	8	S	59616	              Catenulispora pinisilvae
+  0.00	7	0	13339	3682	O	1121	        Streptosporangiales
+  0.00	7	0	13319	3671	F	3972	          Streptosporangiaceae
+  0.00	3	0	94	37	G	13330	            PALSA-505
+  0.00	2	2	20	7	S	61900	              PALSA-505 sp003168255
+  0.00	1	1	4	2	S	61905	              PALSA-505 sp036495825
+  0.00	2	0	3663	627	G	13346	            Spirillospora
+  0.00	1	1	12	5	S	62046	              Spirillospora viridis
+  0.00	1	1	23	12	S	61992	              Spirillospora madurae
+  0.00	1	0	129	33	G	13294	            DASUBV01
+  0.00	1	1	27	11	S	61657	              DASUBV01 sp036510065
+  0.00	1	0	2497	797	G	13329	            Nonomuraea
+  0.00	1	1	272	12	S	61822	              Nonomuraea cypriaca
+  0.00	5	0	8648	2996	O	1117	        Propionibacteriales
+  0.00	3	0	2612	871	F	3957	          Propionibacteriaceae
+  0.00	1	0	441	111	G	13208	            Propionicimonas
+  0.00	1	1	10	5	S	59300	              Propionicimonas sp038220215
+  0.00	1	0	51	25	G	13178	            Cutibacterium
+  0.00	1	1	9	5	S	59112	              Cutibacterium acnes
+  0.00	1	0	65	28	G	13182	            Fen-668
+  0.00	1	1	10	3	S	59140	              Fen-668 sp039811945
+  0.00	2	0	4766	1640	F	3956	          Nocardioidaceae
+  0.00	2	0	3003	1079	G	13160	            Nocardioides
+  0.00	1	1	2	1	S	58723	              Nocardioides humi
+  0.00	1	1	91	37	S	58746	              Nocardioides malaquae
+  0.00	2	0	299	132	O	1112	        Jiangellales
+  0.00	2	0	299	132	F	3918	          Jiangellaceae
+  0.00	1	0	2	1	G	12834	            DATCVR01
+  0.00	1	1	2	1	S	54925	              DATCVR01 sp036566745
+  0.00	1	0	106	52	G	12840	            Jiangella
+  0.00	1	1	13	7	S	54944	              Jiangella mangrovi
+  0.00	1	0	1800	590	O	1118	        S36-B12
+  0.00	1	0	242	59	F	3966	          UBA10799
+  0.00	1	0	144	30	G	13245	            JADKAV01
+  0.00	1	1	75	4	S	59502	              JADKAV01 sp016703125
+  0.00	1	0	33	17	O	1113	        Motilibacterales
+  0.00	1	0	33	17	F	3919	          Motilibacteraceae
+  0.00	1	0	6	4	G	12843	            Motilibacter_A
+  0.00	1	1	3	2	S	54958	              Motilibacter_A deserti
+  0.00	15	0	16045	5358	C	297	      Acidimicrobiia
+  0.00	11	0	12521	4109	O	1092	        Acidimicrobiales
+  0.00	2	0	119	54	F	3797	          GCA-2861595
+  0.00	2	0	8	3	G	12024	            DATLFN01
+  0.00	2	2	8	3	S	49408	              DATLFN01 sp035540975
+  0.00	2	0	1433	508	F	3838	          RAAP-2
+  0.00	1	0	42	21	G	12240	            CAIUMH01
+  0.00	1	1	4	2	S	50325	              CAIUMH01 sp903900235
+  0.00	1	0	188	79	G	12234	            Bog-473
+  0.00	1	1	23	7	S	50268	              Bog-473 sp036489775
+  0.00	1	0	835	118	F	3779	          Acidimicrobiaceae
+  0.00	1	0	629	32	G	11959	            SCQM01
+  0.00	1	1	23	6	S	49203	              SCQM01 sp021803345
+  0.00	1	0	91	17	F	3819	          JAKAVM01
+  0.00	1	0	73	11	G	12140	            JAKAVM01
+  0.00	1	1	59	6	S	49993	              JAKAVM01 sp021827485
+  0.00	1	0	2781	811	F	3800	          Ilumatobacteraceae
+  0.00	1	0	5	3	G	12084	            Kalu-18
+  0.00	1	1	5	3	S	49705	              Kalu-18 sp016700055
+  0.00	1	0	163	66	F	3783	          Bin134
+  0.00	1	0	163	66	G	11970	            Poriferisocius
+  0.00	1	1	4	2	S	49274	              Poriferisocius aerobius
+  0.00	1	0	410	153	F	3834	          Microtrichaceae
+  0.00	1	0	4	3	G	12176	            DATEEV01
+  0.00	1	1	4	3	S	50095	              DATEEV01 sp035281005
+  0.00	1	0	128	52	F	3802	          JABEUL01
+  0.00	1	0	18	10	G	12095	            JABEUL01
+  0.00	1	1	9	5	S	49884	              JABEUL01 sp021777355
+  0.00	1	0	744	183	F	3804	          JACDCH01
+  0.00	1	0	46	19	G	12101	            DASUCS01
+  0.00	1	1	10	3	S	49905	              DASUCS01 sp041166745
+  0.00	3	0	2112	683	O	1096	        UBA5794
+  0.00	2	0	27	10	F	3873	          JAOTWH01
+  0.00	2	0	9	3	G	12393	            JBFIQU01
+  0.00	2	2	9	3	S	50961	              JBFIQU01 sp041609395
+  0.00	1	0	486	170	F	3878	          UBA5794
+  0.00	1	0	14	5	G	12431	            JALSQW01
+  0.00	1	1	8	3	S	51083	              JALSQW01 sp026985095
+  0.00	1	0	710	284	O	1094	        IMCC26256
+  0.00	1	0	25	8	F	3861	          JANYLB01
+  0.00	1	0	16	4	G	12349	            DASRPD01
+  0.00	1	1	16	4	S	50858	              DASRPD01 sp035646535
+  0.00	10	0	7499	2902	C	314	      Thermoleophilia
+  0.00	9	0	4887	1820	O	1155	        Solirubrobacterales
+  0.00	6	0	3082	1116	F	4063	          Solirubrobacteraceae
+  0.00	2	0	785	261	G	13965	            Palsa-465
+  0.00	1	1	9	4	S	65518	              Palsa-465 sp035551955
+  0.00	1	1	7	3	S	65468	              Palsa-465 sp019239445
+  0.00	1	0	155	67	G	13933	            Baekduia
+  0.00	1	1	10	4	S	65297	              Baekduia sp036009425
+  0.00	1	0	217	40	G	13969	            Patulibacter
+  0.00	1	1	6	3	S	65737	              Patulibacter sp017916475
+  0.00	1	0	709	262	G	13967	            Palsa-744
+  0.00	1	1	9	4	S	65598	              Palsa-744 sp025964355
+  0.00	1	0	32	12	G	13940	            DASQFQ01
+  0.00	1	1	9	1	S	65366	              DASQFQ01 sp035633075
+  0.00	2	0	1281	480	F	4060	          70-9
+  0.00	1	0	42	16	G	13923	            WHSW01
+  0.00	1	1	9	3	S	65254	              WHSW01 sp021155855
+  0.00	1	0	422	163	G	13920	            VAYN01
+  0.00	1	1	4	2	S	65120	              VAYN01 sp035281725
+  0.00	1	0	472	196	F	4064	          Thermoleophilaceae
+  0.00	1	0	76	39	G	13982	            JAAYBF01
+  0.00	1	1	2	1	S	65795	              JAAYBF01 sp035630335
+  0.00	1	0	318	132	O	1153	        Miltoncostaeales
+  0.00	1	0	318	132	F	4058	          Miltoncostaeaceae
+  0.00	1	1	64	27	G	13877	            SYFI01
+  0.00	9	0	59441	3297	C	304	      Coriobacteriia
+  0.00	9	0	58917	3133	O	1135	        Coriobacteriales
+  0.00	7	3	34234	1000	F	4016	          Eggerthellaceae
+  0.00	1	0	123	35	G	13586	            Phoenicibacter
+  0.00	1	1	50	10	S	63926	              Phoenicibacter sp963588595
+  0.00	1	0	2348	78	G	13601	            Xiamenia
+  0.00	1	1	9	3	S	64028	              Xiamenia xianingshaonis
+  0.00	1	0	21	9	G	13555	            CAJFUR01
+  0.00	1	1	14	5	S	63833	              CAJFUR01 sp904420575
+  0.00	1	0	94	35	G	13593	            Senegalimassilia
+  0.00	1	1	8	4	S	63960	              Senegalimassilia sp963619015
+  0.00	1	0	22504	1409	F	4015	          Coriobacteriaceae
+  0.00	1	0	20	10	G	13542	            Limicola
+  0.00	1	1	11	4	S	63729	              Limicola stercorigallinarum
+  0.00	1	0	258	100	F	4022	          UBA8131
+  0.00	1	0	34	10	G	13620	            JAIRQA01
+  0.00	1	1	34	10	S	64065	              JAIRQA01 sp031256715
+  0.00	1	0	549	194	C	306	      Geothermincolia
+  0.00	1	0	345	117	O	1139	        Geothermincolales
+  0.00	1	0	304	99	F	4034	          RBG-13-55-18
+  0.00	1	0	106	24	G	13671	            SURF-21
+  0.00	1	1	68	10	S	64160	              SURF-21 sp040757835
+  0.00	1	0	722	110	C	299	      Aquicultoria
+  0.00	1	0	549	47	O	1123	        Aquicultorales
+  0.00	1	0	536	42	F	3975	          Aquicultoraceae
+  0.00	1	0	461	8	G	13368	            JASEIR01
+  0.00	1	1	461	8	S	62157	              JASEIR01 sp030017355
+  0.02	3894	0	255232	12846	P	174	    Spirochaetota
+  0.02	3886	0	242465	8760	C	778	      Spirochaetia
+  0.02	3871	0	220535	5151	O	2838	        Treponematales
+  0.02	3869	0	216807	3709	F	8460	          Treponemataceae
+  0.02	3862	0	207548	585	G	36844	            Treponema_F
+  0.02	3862	3862	207364	502	S	176983	              Treponema_F sp946061495
+  0.00	6	1	7035	2462	G	36843	            Treponema_D
+  0.00	2	2	58	4	S	176950	              Treponema_D sp963544675
+  0.00	1	1	43	15	S	176826	              Treponema_D sp024402535
+  0.00	1	1	32	11	S	176849	              Treponema_D sp024696245
+  0.00	1	1	41	12	S	176763	              Treponema_D sp017386165
+  0.00	1	1	163	57	G	36838	            RGIG9060
+  0.00	2	0	2740	1076	F	8457	          Breznakiellaceae
+  0.00	1	0	66	29	G	36805	            WRIV01
+  0.00	1	1	11	4	S	176530	              WRIV01 sp009782495
+  0.00	1	0	64	22	G	36784	            JAISNI01
+  0.00	1	1	36	11	S	176451	              JAISNI01 sp031276295
+  0.00	11	0	12564	178	O	2828	        JAFGXN01
+  0.00	11	0	12564	178	F	8436	          JAFGXN01
+  0.00	11	0	12529	163	G	36685	            CALXOJ01
+  0.00	11	11	12479	147	S	176038	              CALXOJ01 sp034120015
+  0.00	2	0	144	59	O	2831	        JC444
+  0.00	2	0	144	59	F	8439	          Marispirochaetaceae
+  0.00	2	0	111	50	G	36690	            Marispirochaeta
+  0.00	1	1	12	7	S	176046	              Marispirochaeta aestuarii
+  0.00	1	1	21	11	S	176050	              Marispirochaeta sp963676835
+  0.00	1	0	1025	411	O	2837	        Spirochaetales_E
+  0.00	1	0	167	62	F	8456	          UBA2779
+  0.00	1	0	167	62	G	36745	            UBA2779
+  0.00	1	1	22	8	S	176320	              UBA2779 sp002352375
+  0.00	1	0	3872	1421	O	2836	        Sphaerochaetales
+  0.00	1	0	3872	1421	F	8451	          Sphaerochaetaceae
+  0.00	1	0	1434	525	G	36727	            Ornithospirochaeta
+  0.00	1	1	25	12	S	176124	              Ornithospirochaeta sp016302165
+  0.00	5	0	7772	2150	C	777	      Leptospiria
+  0.00	3	0	7265	1951	O	2812	        Leptospirales
+  0.00	2	0	6599	1714	F	8408	          Leptospiraceae
+  0.00	1	0	2715	278	G	36623	            Leptospira
+  0.00	1	1	48	17	S	175765	              Leptospira alstonii
+  0.00	1	0	513	201	G	36626	            UBA2033
+  0.00	1	1	73	29	S	175849	              UBA2033 sp016711485
+  0.00	1	0	666	237	F	8407	          Leptonemataceae
+  0.00	1	0	52	23	G	36603	            JAEUSB01
+  0.00	1	1	28	11	S	175725	              JAEUSB01 sp021413825
+  0.00	2	0	507	199	O	2813	        Turneriellales
+  0.00	2	0	63	28	F	8409	          DYLW01
+  0.00	2	0	63	28	G	36627	            DYLW01
+  0.00	2	2	30	12	S	175855	              DYLW01 sp020721865
+  0.00	2	0	1867	735	C	780	      UBA4802
+  0.00	2	0	1867	735	O	2845	        UBA4802
+  0.00	2	0	263	92	F	8473	          JAFGJZ01
+  0.00	2	0	83	34	G	36881	            JAKJGA01
+  0.00	2	2	34	14	S	177064	              JAKJGA01 sp023396615
+  0.00	1	0	168	70	C	774	      JAAYUW01
+  0.00	1	0	168	70	O	2808	        JAAYUW01
+  0.00	1	0	142	56	F	8400	          JAAYUW01
+  0.00	1	0	142	56	G	36591	            Exilispira
+  0.00	1	1	35	18	S	175707	              Exilispira sp012797605
+  0.01	1241	0	141164	17025	P	203	    Verrucomicrobiota
+  0.01	1205	0	83283	2831	C	823	      Lentisphaeria
+  0.01	1202	0	66673	1183	O	2948	        Oligosphaerales
+  0.01	1200	0	66270	1045	F	8677	          Oligosphaeraceae
+  0.01	1200	0	65485	805	G	37424	            CAAGGB01
+  0.01	1200	1200	65478	801	S	178407	              CAAGGB01 sp945827525
+  0.00	2	0	95	32	F	8673	          JAFGRS01
+  0.00	2	0	47	16	G	37415	            CAILUI01
+  0.00	2	2	25	8	S	178394	              CAILUI01 sp903837355
+  0.00	2	0	15787	1386	O	2950	        Victivallales
+  0.00	1	0	868	303	F	8689	          UBA1829
+  0.00	1	0	118	38	G	37474	            UBA1732
+  0.00	1	1	13	5	S	178520	              UBA1732 sp902778895
+  0.00	1	0	13763	664	F	8690	          Victivallaceae
+  0.00	1	0	12251	102	G	37498	            Zth2
+  0.00	1	1	12219	91	S	178641	              Zth2 sp024225035
+  0.00	1	0	342	118	O	2947	        Lentisphaerales
+  0.00	1	0	342	118	F	8668	          Lentisphaeraceae
+  0.00	1	0	128	43	G	37406	            JAKVBD01
+  0.00	1	1	49	18	S	178381	              JAKVBD01 sp021232515
+  0.00	22	0	17270	1732	C	822	      Kiritimatiellia
+  0.00	19	0	14633	743	O	2939	        RFP12
+  0.00	19	0	14243	596	F	8634	          UBA1067
+  0.00	18	0	12774	74	G	37339	            Spyradenecus
+  0.00	18	18	12589	14	S	178160	              Spyradenecus sp946056345
+  0.00	1	0	131	7	G	37323	            DAOPZC01
+  0.00	1	1	131	7	S	178085	              DAOPZC01 sp035353175
+  0.00	1	0	477	175	O	2945	        UBA8416
+  0.00	1	0	73	13	F	8646	          CAMZLY01
+  0.00	1	0	73	13	G	37373	            CAMZLY01
+  0.00	1	1	56	7	S	178332	              CAMZLY01 sp030632465
+  0.00	1	0	172	66	O	2936	        LD1-PB3_B
+  0.00	1	0	172	66	F	8627	          Lenti-01
+  0.00	1	0	53	19	G	37301	            JAAZFE01
+  0.00	1	1	21	4	S	178035	              JAAZFE01 sp028681135
+  0.00	1	0	647	248	O	2935	        Kiritimatiellales
+  0.00	1	0	468	181	F	8625	          Pontiellaceae
+  0.00	1	0	465	179	G	37298	            Pontiella
+  0.00	1	1	10	5	S	178002	              Pontiella sp041740875
+  0.00	14	0	40496	12446	C	824	      Verrucomicrobiia
+  0.00	6	0	10115	3433	O	2957	        Opitutales
+  0.00	3	0	5143	1591	F	8824	          Opitutaceae
+  0.00	2	0	1672	294	G	37859	            ER46
+  0.00	2	2	842	33	S	180117	              ER46 sp005799525
+  0.00	1	0	171	59	G	37894	            UBA6669
+  0.00	1	1	21	7	S	180413	              UBA6669 sp015075305
+  0.00	2	0	1264	469	F	8822	          MB11C04
+  0.00	2	0	1110	407	G	37828	            MB11C04
+  0.00	1	1	21	12	S	179958	              MB11C04 sp028101545
+  0.00	1	1	20	8	S	179984	              MB11C04 sp902612125
+  0.00	1	0	132	45	F	8814	          JAIRKQ01
+  0.00	1	0	100	34	G	37813	            JAIRKQ01
+  0.00	1	1	3	2	S	179880	              JAIRKQ01 sp031269795
+  0.00	4	0	11087	4002	O	2959	        Verrucomicrobiales
+  0.00	4	0	5460	2108	F	8836	          Akkermansiaceae
+  0.00	2	0	1682	635	G	37943	            Luteolibacter
+  0.00	1	1	21	5	S	180853	              Luteolibacter sp041686775
+  0.00	1	1	28	9	S	180867	              Luteolibacter sp903908495
+  0.00	1	0	646	301	G	37949	            SW10
+  0.00	1	1	10	6	S	180978	              SW10 sp937969125
+  0.00	1	0	1014	370	G	37935	            Akkermansia
+  0.00	1	1	10	5	S	180676	              Akkermansia sp030535875
+  0.00	3	0	12459	2677	O	2955	        Limisphaerales
+  0.00	1	0	859	266	F	8790	          UBA9464
+  0.00	1	0	37	15	G	37745	            CAIWAH01
+  0.00	1	1	21	7	S	179598	              CAIWAH01 sp903910585
+  0.00	1	0	230	83	F	8774	          Palsa-1400
+  0.00	1	0	138	50	G	37689	            Palsa-1400
+  0.00	1	1	20	8	S	179321	              Palsa-1400 sp003138485
+  0.00	1	0	31	13	F	8740	          JACPZS01
+  0.00	1	0	18	6	G	37645	            JACPZS01
+  0.00	1	1	18	6	S	179259	              JACPZS01 sp016195385
+  0.00	1	0	5080	1726	O	2951	        Chthoniobacterales
+  0.00	1	0	314	109	F	8698	          JAFAMB01
+  0.00	1	0	53	15	G	37539	            JAFBAP01
+  0.00	1	1	35	9	S	178804	              JAFBAP01 sp019247695
+  0.01	1217	0	464558	8621	P	151	    Myxococcota
+  0.01	1203	0	444598	2196	C	648	      Myxococcia
+  0.01	1203	0	444562	2182	O	1984	        Myxococcales
+  0.01	1202	0	443339	1684	F	6371	          Myxococcaceae
+  0.01	1162	0	380431	521	G	25964	            Myxococcus
+  0.01	1162	1162	379696	224	S	127146	              Myxococcus llanfairpwllgwyngyllgogerychwyrndrobwllllantysiliogogogochensis
+  0.00	37	0	60550	310	G	25936	            Corallococcus
+  0.00	37	37	59971	81	S	127073	              Corallococcus sicarius
+  0.00	2	0	445	64	G	25934	            Archangium_A
+  0.00	1	1	288	8	S	127053	              Archangium_A sp030681645
+  0.00	1	1	18	5	S	127055	              Archangium_A sp031412555
+  0.00	1	0	393	168	G	25933	            Archangium
+  0.00	1	1	58	23	S	127038	              Archangium lansinium
+  0.00	1	0	636	270	F	6367	          Anaeromyxobacteraceae
+  0.00	1	0	217	95	G	25916	            Anaeromyxobacter
+  0.00	1	1	6	2	S	126973	              Anaeromyxobacter sp023428085
+  0.00	12	0	12668	3813	C	649	      Polyangia
+  0.00	8	0	6388	2042	O	1998	        Polyangiales
+  0.00	3	0	3815	1390	F	6417	          Polyangiaceae
+  0.00	1	0	50	23	G	26157	            JAHFDX01
+  0.00	1	1	9	5	S	127625	              JAHFDX01 sp023248735
+  0.00	1	0	98	27	G	26148	            JADJRH01
+  0.00	1	1	76	16	S	127609	              JADJRH01 sp016712345
+  0.00	1	0	6	3	G	26145	            JACRDA01
+  0.00	1	1	2	1	S	127602	              JACRDA01 sp016212965
+  0.00	2	0	1112	90	F	6420	          Sandaracinaceae
+  0.00	2	0	918	12	G	26207	            JAFLCL01
+  0.00	2	2	900	6	S	127840	              JAFLCL01 sp017303575
+  0.00	2	0	513	220	F	6418	          SG8-38
+  0.00	2	0	194	86	G	26201	            SG8-38
+  0.00	2	2	10	4	S	127826	              SG8-38 sp937998345
+  0.00	1	0	153	76	F	6410	          JAFGIB01
+  0.00	1	0	91	45	G	26108	            JADGRF01
+  0.00	1	1	28	12	S	127532	              JADGRF01 sp035274465
+  0.00	2	0	698	247	O	1987	        Fen-1088
+  0.00	2	0	698	247	F	6379	          Fen-1088
+  0.00	1	0	176	47	G	25994	            Fen-1137
+  0.00	1	1	18	7	S	127240	              Fen-1137 sp003158735
+  0.00	1	0	84	35	G	25995	            JADGRB01
+  0.00	1	1	7	3	S	127243	              JADGRB01 sp017881315
+  0.00	1	0	2949	534	O	1990	        Haliangiales
+  0.00	1	0	89	8	F	6389	          J016
+  0.00	1	0	77	4	G	26031	            J016
+  0.00	1	1	77	4	S	127383	              J016 sp003696105
+  0.00	1	0	998	409	O	1996	        Nannocystales
+  0.00	1	0	998	409	F	6398	          Nannocystaceae
+  0.00	1	0	79	26	G	26061	            JACKDW01
+  0.00	1	1	17	7	S	127432	              JACKDW01 sp020633295
+  0.00	2	0	2418	874	C	655	      UBA796
+  0.00	2	0	2230	799	O	2005	        UBA796
+  0.00	2	0	466	164	F	6439	          SXON01
+  0.00	1	0	56	22	G	26272	            CAITDR01
+  0.00	1	1	38	14	S	127953	              CAITDR01 sp040376425
+  0.00	1	0	159	57	G	26279	            SXON01
+  0.00	1	1	18	7	S	127976	              SXON01 sp903885375
+  0.00	48	0	77802	25886	P	70	    Cyanobacteriota
+  0.00	41	0	57981	18958	C	487	      Cyanobacteriia
+  0.00	27	0	37918	12341	O	1687	        Cyanobacteriales
+  0.00	11	0	17901	5935	F	5692	          Nostocaceae
+  0.00	4	1	4738	1489	G	23279	            Nostoc
+  0.00	2	2	28	14	S	117761	              Nostoc sp036919615
+  0.00	1	1	109	27	S	117710	              Nostoc sp034530875
+  0.00	1	0	905	296	G	23255	            Dulcicalothrix
+  0.00	1	1	68	26	S	117591	              Dulcicalothrix elsteri
+  0.00	1	1	77	29	G	23273	            LEGE-11386
+  0.00	1	0	278	94	G	23287	            Rhizonema
+  0.00	1	1	60	21	S	117802	              Rhizonema sp029379285
+  0.00	1	0	123	38	G	23283	            PCC9605
+  0.00	1	1	64	20	S	117788	              PCC9605 sp026419705
+  0.00	1	0	780	308	G	23243	            Aulosira
+  0.00	1	1	48	17	S	117536	              Aulosira sp002154725
+  0.00	1	0	70	26	G	23282	            PCC-6303
+  0.00	1	1	70	26	S	117786	              PCC-6303 sp000317435
+  0.00	1	0	193	81	G	23245	            Calothrix_A
+  0.00	1	1	46	20	S	117552	              Calothrix_A rhizosoleniae
+  0.00	9	0	6403	1572	F	5690	          Microcoleaceae
+  0.00	4	3	4077	683	G	23214	            Microcoleus
+  0.00	1	1	1038	11	S	117393	              Microcoleus sp036702665
+  0.00	2	0	247	98	G	23212	            Limnoraphis
+  0.00	1	1	44	18	S	117332	              Limnoraphis aestuarii
+  0.00	1	1	53	20	S	117333	              Limnoraphis robusta
+  0.00	1	0	68	24	G	23209	            JASJEE01
+  0.00	1	1	68	24	S	117325	              JASJEE01 sp030064835
+  0.00	1	0	499	210	G	23215	            Okeania
+  0.00	1	1	47	19	S	117413	              Okeania hirsuta
+  0.00	1	0	591	233	G	23217	            Trichodesmium
+  0.00	1	1	59	24	S	117438	              Trichodesmium sp035285525
+  0.00	2	0	2014	727	F	5699	          Xenococcaceae
+  0.00	2	0	1101	399	G	23330	            Waterburya
+  0.00	2	2	86	25	S	117933	              Waterburya sp039030815
+  0.00	2	0	2367	892	F	5691	          Microcystaceae
+  0.00	1	0	119	41	G	23222	            Chroococcus
+  0.00	1	1	51	18	S	117447	              Chroococcus hegewaldii
+  0.00	1	0	665	241	G	23223	            Crocosphaera
+  0.00	1	1	70	22	S	117449	              Crocosphaera chwakensis
+  0.00	1	0	574	191	F	5668	          Aerosakkonemataceae
+  0.00	1	0	145	42	G	23134	            Argonema
+  0.00	1	1	45	9	S	117122	              Argonema antarcticum
+  0.00	1	0	538	205	F	5688	          Laspinemataceae
+  0.00	1	0	228	96	G	23201	            Laspinema
+  0.00	1	1	18	7	S	117307	              Laspinema sp025370755
+  0.00	1	0	884	303	F	5672	          Chroococcidiopsidaceae
+  0.00	1	0	179	75	G	23145	            Chroococcidiopsis
+  0.00	1	1	33	14	S	117177	              Chroococcidiopsis thermalis
+  0.00	3	0	1568	572	O	1689	        Elainellales
+  0.00	3	0	1568	572	F	5701	          Elainellaceae
+  0.00	1	0	28	14	G	23337	            DATNQD01
+  0.00	1	1	28	14	S	117953	              DATNQD01 sp036702865
+  0.00	1	0	242	76	G	23339	            Drouetiella
+  0.00	1	1	68	17	S	117955	              Drouetiella hepatica
+  0.00	1	0	201	72	G	23340	            Elainella
+  0.00	1	1	50	16	S	117964	              Elainella sp012033495
+  0.00	3	0	7011	2656	O	1699	        PCC-6307
+  0.00	3	0	7011	2656	F	5713	          Cyanobiaceae
+  0.00	1	0	8	3	G	23423	            Aphanocapsa_A
+  0.00	1	1	8	3	S	118140	              Aphanocapsa_A feldmannii
+  0.00	1	1	488	152	G	23451	            Synechococcus_C
+  0.00	1	0	615	233	G	23443	            Prochlorococcus_B
+  0.00	1	1	9	4	S	118619	              Prochlorococcus_B sp003216175
+  0.00	3	0	2469	547	O	1697	        Leptolyngbyales
+  0.00	3	0	2469	547	F	5711	          Leptolyngbyaceae
+  0.00	2	0	213	96	G	23387	            Leptolyngbya
+  0.00	2	2	23	11	S	118056	              Leptolyngbya sp001485215
+  0.00	1	0	593	55	G	23384	            JSC-12
+  0.00	1	1	466	8	S	118049	              JSC-12 sp033764685
+  0.00	2	0	4206	1222	O	1702	        Phormidesmidales
+  0.00	2	0	4206	1222	F	5716	          Phormidesmidaceae
+  0.00	2	0	265	22	G	23461	            CAWUKV01
+  0.00	2	2	241	6	S	118800	              CAWUKV01 sp039821475
+  0.00	1	0	1115	314	O	1708	        Thermosynechococcales
+  0.00	1	0	1115	314	F	5723	          Thermosynechococcaceae
+  0.00	1	0	23	8	G	23508	            Lyngbya
+  0.00	1	1	23	8	S	119027	              Lyngbya confervoides
+  0.00	1	0	281	96	O	1686	        CAKZMO01
+  0.00	1	0	281	96	F	5667	          CAKZMO01
+  0.00	1	0	6	2	G	23131	            JBCCAG01
+  0.00	1	1	6	2	S	117117	              JBCCAG01 sp039814955
+  0.00	1	0	44	17	O	1706	        Synechococcales
+  0.00	1	0	44	17	F	5720	          Synechococcaceae
+  0.00	1	0	10	7	G	23492	            CAWUMD01
+  0.00	1	1	10	7	S	118986	              CAWUMD01 sp963923365
+  0.00	7	0	19099	6656	C	489	      Vampirovibrionia
+  0.00	6	0	15067	5261	O	1714	        Gastranaerophilales
+  0.00	6	0	14134	4930	F	5734	          Gastranaerophilaceae
+  0.00	2	0	1018	347	G	23590	            RUG14156
+  0.00	2	2	48	15	S	119372	              RUG14156 sp017560095
+  0.00	1	0	765	232	G	23582	            Limenecus
+  0.00	1	1	31	12	S	119335	              Limenecus sp944325885
+  0.00	1	0	1104	421	G	23607	            Zag111
+  0.00	1	1	6	4	S	119665	              Zag111 sp949035555
+  0.00	1	0	1191	449	G	23598	            Stercorousia
+  0.00	1	1	14	7	S	119501	              Stercorousia sp944323095
+  0.00	1	0	1246	502	G	23557	            Avigastranaerophilus
+  0.00	1	1	30	9	S	119127	              Avigastranaerophilus sp944323955
+  0.00	1	0	692	179	O	1718	        Vampirovibrionales
+  0.00	1	0	509	119	F	5747	          Vampirovibrionaceae
+  0.00	1	0	93	4	G	23676	            JAIEMW01
+  0.00	1	1	93	4	S	119805	              JAIEMW01 sp019751815
+  0.00	41	0	58941	19166	P	31	    Acidobacteriota
+  0.00	21	0	28330	9008	C	290	      Terriglobia
+  0.00	10	0	13054	4464	O	1070	        Terriglobales
+  0.00	6	0	4197	1300	F	3716	          SbA1
+  0.00	2	0	117	46	G	11570	            JAFAGX01
+  0.00	2	2	24	6	S	47912	              JAFAGX01 sp035624215
+  0.00	2	0	61	21	G	11567	            JABCYV01
+  0.00	2	2	27	8	S	47893	              JABCYV01 sp013290025
+  0.00	2	0	386	123	G	11566	            Gp1-AA145
+  0.00	1	1	12	4	S	47875	              Gp1-AA145 sp003224835
+  0.00	1	1	25	10	S	47879	              Gp1-AA145 sp025936825
+  0.00	3	0	5877	2179	F	3695	          Acidobacteriaceae
+  0.00	1	1	684	238	G	11481	            Granulicella
+  0.00	1	0	1392	508	G	11479	            Edaphobacter
+  0.00	1	1	12	5	S	47281	              Edaphobacter sp010093025
+  0.00	1	0	1665	634	G	11493	            Occallatibacter
+  0.00	1	1	13	4	S	47517	              Occallatibacter sp031296215
+  0.00	1	0	112	32	F	3707	          JAIQGF01
+  0.00	1	0	52	20	G	11523	            JAIQGF01
+  0.00	1	1	8	5	S	47773	              JAIQGF01 sp020072845
+  0.00	8	0	9797	2549	O	1067	        Bryobacterales
+  0.00	8	0	9342	2370	F	3689	          Bryobacteraceae
+  0.00	2	0	160	63	G	11348	            Bryobacter
+  0.00	1	1	33	12	S	46823	              Bryobacter sp022843625
+  0.00	1	1	20	9	S	46824	              Bryobacter sp025354885
+  0.00	1	0	2713	5	G	11422	            JBBSEX01
+  0.00	1	1	2713	5	S	47013	              JBBSEX01 sp038239345
+  0.00	1	0	88	34	G	11393	            JAFLBB01
+  0.00	1	1	15	8	S	46946	              JAFLBB01 sp035650295
+  0.00	1	0	56	20	G	11418	            JAWXCM01
+  0.00	1	1	38	12	S	47007	              JAWXCM01 sp034408745
+  0.00	1	0	186	78	G	11442	            Solibacter
+  0.00	1	1	20	5	S	47159	              Solibacter sp903876865
+  0.00	1	0	24	10	G	11377	            G963668605
+  0.00	1	1	24	10	S	46889	              G963668605 sp963668605
+  0.00	1	0	40	17	G	11412	            JANXQZ01
+  0.00	1	1	17	7	S	46991	              JANXQZ01 sp038225555
+  0.00	2	0	3399	1281	O	1066	        Acidiferrales
+  0.00	2	1	3332	1254	F	3688	          UBA7541
+  0.00	1	0	564	209	G	11338	            Palsa-295
+  0.00	1	1	15	7	S	46690	              Palsa-295 sp035602855
+  0.00	1	0	20	8	O	1069	        JAJPHL01
+  0.00	1	0	17	6	F	3694	          JAPKYU01
+  0.00	1	0	17	6	G	11467	            JAPKYU01
+  0.00	1	1	17	6	S	47214	              JAPKYU01 sp026394175
+  0.00	6	0	12975	3917	C	281	      Blastocatellia
+  0.00	3	0	892	247	O	1038	        Chloracidobacteriales
+  0.00	3	0	642	183	F	3647	          JADJPF01
+  0.00	3	0	467	138	G	11112	            JADJPF01
+  0.00	3	3	126	47	S	45548	              JADJPF01 sp039812885
+  0.00	3	0	9957	2949	O	1041	        Pyrinomonadales
+  0.00	3	0	9957	2949	F	3652	          Pyrinomonadaceae
+  0.00	1	0	340	138	G	11171	            QHXN01
+  0.00	1	1	4	2	S	46045	              QHXN01 sp040510435
+  0.00	1	0	2273	742	G	11168	            PSRF01
+  0.00	1	1	12	4	S	45991	              PSRF01 sp041493085
+  0.00	1	0	1909	584	G	11167	            OLB17
+  0.00	1	1	13	5	S	45865	              OLB17 sp902826795
+  0.00	5	0	4472	1834	C	291	      Thermoanaerobaculia
+  0.00	2	0	101	43	O	1077	        UBA2201
+  0.00	2	0	91	37	F	3736	          UBA2201
+  0.00	2	0	57	27	G	11731	            JBBFMJ01
+  0.00	2	2	31	16	S	48509	              JBBFMJ01 sp037441225
+  0.00	1	0	906	368	O	1073	        Gp7-AA8
+  0.00	1	0	901	366	F	3720	          Gp7-AA8
+  0.00	1	0	61	16	G	11639	            JAENWF01
+  0.00	1	1	24	2	S	48223	              JAENWF01 sp937870635
+  0.00	1	0	18	10	O	1074	        JALWYX01
+  0.00	1	0	18	10	F	3722	          JALWYX01
+  0.00	1	0	18	10	G	11652	            JALWYX01
+  0.00	1	1	18	10	S	48273	              JALWYX01 sp027078415
+  0.00	1	0	2290	936	O	1075	        Multivoradales
+  0.00	1	0	354	132	F	3724	          J023
+  0.00	1	0	154	52	G	11659	            JAUIJL01
+  0.00	1	1	64	14	S	48286	              JAUIJL01 sp030431255
+  0.00	4	0	4394	1361	C	295	      Vicinamibacteria
+  0.00	3	0	3450	1078	O	1089	        Vicinamibacterales
+  0.00	2	0	1492	559	F	3768	          UBA2999
+  0.00	2	0	40	20	G	11896	            JAMQPK01
+  0.00	2	2	15	6	S	49017	              JAMQPK01 sp031395755
+  0.00	1	0	82	28	F	3769	          UBA823
+  0.00	1	0	21	7	G	11908	            UBA8106
+  0.00	1	1	9	3	S	49052	              UBA8106 sp913052135
+  0.00	1	0	781	213	O	1087	        Fen-336
+  0.00	1	0	643	159	F	3755	          Fen-336
+  0.00	1	0	18	9	G	11797	            DATBIO01
+  0.00	1	1	18	9	S	48713	              DATBIO01 sp036556965
+  0.00	2	0	1251	419	C	293	      UBA6911
+  0.00	1	0	40	14	O	1080	        CAINFC01
+  0.00	1	0	40	14	F	3742	          CAINFC01
+  0.00	1	0	40	14	G	11758	            CAINFC01
+  0.00	1	1	40	14	S	48624	              CAINFC01 sp903847975
+  0.00	1	0	670	220	O	1084	        RPQK01
+  0.00	1	0	34	14	F	3751	          RPQK01
+  0.00	1	0	34	14	G	11779	            RPQK01
+  0.00	1	1	26	10	S	48666	              RPQK01 sp003819755
+  0.00	2	0	3786	1367	C	279	      Aminicenantia
+  0.00	1	0	2345	828	O	1028	        Aminicenantales
+  0.00	1	0	367	137	F	3632	          Saccharicenantaceae
+  0.00	1	0	367	137	G	11078	            Saccharicenans
+  0.00	1	1	2	1	S	45431	              Saccharicenans sp013178315
+  0.00	1	0	59	23	O	1031	        JdFR-78
+  0.00	1	0	59	23	F	3638	          JdFR-78
+  0.00	1	0	59	23	G	11092	            JdFR-78
+  0.00	1	1	59	23	S	45478	              JdFR-78 sp002010665
+  0.00	1	0	733	54	C	287	      JAAYUB01
+  0.00	1	0	733	54	O	1053	        JAAYUB01
+  0.00	1	0	677	33	F	3665	          JAAYUB01
+  0.00	1	0	615	8	G	11238	            JAGNHB01
+  0.00	1	1	615	8	S	46317	              JAGNHB01 sp018001935
+  0.00	39	0	56358	17584	P	162	    Planctomycetota
+  0.00	22	0	28315	8833	C	742	      Planctomycetia
+  0.00	14	0	18024	5193	O	2362	        Pirellulales
+  0.00	12	0	11897	2984	F	7454	          Pirellulaceae
+  0.00	3	0	2212	365	G	30956	            Pirellula_B
+  0.00	2	2	11	4	S	138394	              Pirellula_B sp903892355
+  0.00	1	1	54	22	S	138386	              Pirellula_B sp040080875
+  0.00	3	0	83	33	G	30917	            JAFLCP01
+  0.00	3	3	27	11	S	138252	              JAFLCP01 sp041178745
+  0.00	2	0	1017	25	G	30931	            JANMGV01
+  0.00	2	2	970	9	S	138278	              JANMGV01 sp037440405
+  0.00	1	0	288	95	G	30953	            Novipirellula
+  0.00	1	1	41	11	S	138353	              Novipirellula sp041583735
+  0.00	1	0	1827	287	G	30891	            Aureliella
+  0.00	1	1	61	4	S	138175	              Aureliella sp934278005
+  0.00	1	0	76	27	G	30959	            Rosistilla
+  0.00	1	1	31	9	S	138426	              Rosistilla oblonga
+  0.00	1	0	988	448	G	30960	            Rubripirellula
+  0.00	1	1	36	5	S	138456	              Rubripirellula sp964012125
+  0.00	1	0	2777	934	F	7456	          Thermoguttaceae
+  0.00	1	0	47	18	G	31014	            JAVBSX01
+  0.00	1	1	11	4	S	138598	              JAVBSX01 sp031549145
+  0.00	1	0	87	41	F	7452	          PNKZ01
+  0.00	1	0	17	10	G	30883	            DATAXP01
+  0.00	1	1	11	6	S	138127	              DATAXP01 sp036272935
+  0.00	8	0	5553	2075	O	2363	        Planctomycetales
+  0.00	8	0	5553	2075	F	7459	          Planctomycetaceae
+  0.00	2	0	125	45	G	31069	            JABMPE01
+  0.00	2	2	27	7	S	138890	              JABMPE01 sp013203845
+  0.00	2	0	479	183	G	31117	            Schlesneria
+  0.00	2	2	30	8	S	139047	              Schlesneria paludicola_C
+  0.00	1	0	114	43	G	31124	            UBA8437
+  0.00	1	1	20	7	S	139094	              UBA8437 sp963582065
+  0.00	1	0	10	4	G	31088	            JANQQW01
+  0.00	1	1	10	4	S	138931	              JANQQW01 sp028284885
+  0.00	1	0	118	42	G	31107	            Planctomicrobium
+  0.00	1	1	35	9	S	138955	              Planctomicrobium piriforme
+  0.00	1	0	167	62	G	31121	            Thalassoglobus
+  0.00	1	1	34	14	S	139078	              Thalassoglobus polymorphus
+  0.00	9	0	14335	4754	C	741	      Phycisphaerae
+  0.00	6	0	4524	1445	O	2353	        Sedimentisphaerales
+  0.00	4	0	2497	807	F	7405	          Anaerobacaceae
+  0.00	1	0	13	6	G	30475	            JAGLSU01
+  0.00	1	1	13	6	S	137309	              JAGLSU01 sp023135935
+  0.00	1	0	47	5	G	30471	            JAFGRL01
+  0.00	1	1	47	5	S	137303	              JAFGRL01 sp016935195
+  0.00	1	0	87	32	G	30469	            JAFGPJ01
+  0.00	1	1	31	12	S	137297	              JAFGPJ01 sp016936275
+  0.00	1	0	65	25	G	30477	            JAIPFM01
+  0.00	1	1	18	7	S	137314	              JAIPFM01 sp022567055
+  0.00	2	0	744	203	F	7409	          SM23-30
+  0.00	1	0	31	12	G	30518	            JAEIOG01
+  0.00	1	1	31	12	S	137418	              JAEIOG01 sp016342495
+  0.00	1	0	136	54	G	30520	            JAFGDI01
+  0.00	1	1	66	24	S	137422	              JAFGDI01 sp963666285
+  0.00	1	0	5611	1847	O	2351	        Phycisphaerales
+  0.00	1	0	1895	736	F	7400	          UBA1924
+  0.00	1	0	80	28	G	30386	            RI-211
+  0.00	1	1	10	4	S	137113	              RI-211 sp021732675
+  0.00	1	0	589	193	O	2352	        SM23-33
+  0.00	1	0	540	174	F	7404	          SM23-33
+  0.00	1	0	10	3	G	30437	            JASLZV01
+  0.00	1	1	10	3	S	137228	              JASLZV01 sp030754715
+  0.00	1	0	1691	605	O	2355	        UBA1845
+  0.00	1	0	295	102	F	7423	          UTPLA1
+  0.00	1	0	34	15	G	30681	            ECT2AJA-110-A
+  0.00	1	1	5	3	S	137665	              ECT2AJA-110-A sp006969385
+  0.00	2	0	582	213	C	748	      UBA8108
+  0.00	2	0	289	111	O	2375	        UBA1146
+  0.00	2	0	267	97	F	7485	          UBA1146
+  0.00	2	0	31	12	G	31280	            JAFMMO01
+  0.00	2	2	26	9	S	139417	              JAFMMO01 sp937876125
+  0.00	2	0	230	78	C	739	      PLA2
+  0.00	2	0	230	78	O	2342	        PLA2
+  0.00	2	0	150	52	F	7385	          JAEUHO01
+  0.00	2	0	14	6	G	30147	            CAXQZU01
+  0.00	2	2	10	4	S	136544	              CAXQZU01 sp964228555
+  0.00	1	0	316	107	C	749	      UBA8742
+  0.00	1	0	297	99	O	2380	        UBA2392
+  0.00	1	0	288	94	F	7494	          UBA2392
+  0.00	1	0	8	2	G	31301	            JADLAK01
+  0.00	1	1	8	2	S	139473	              JADLAK01 sp020848275
+  0.00	1	0	3791	1071	C	747	      UBA1135
+  0.00	1	0	2523	725	O	2373	        UBA1135
+  0.00	1	0	1487	570	F	7476	          GCA-002686595
+  0.00	1	0	34	16	G	31177	            GCA-2686265
+  0.00	1	1	8	4	S	139203	              GCA-2686265 sp002686265
+  0.00	1	0	50	22	C	733	      JAKEIC01
+  0.00	1	0	13	8	O	2334	        JAKEIC01
+  0.00	1	0	13	8	F	7370	          JAKEIC01
+  0.00	1	0	13	8	G	30121	            JAKEIC01
+  0.00	1	1	13	8	S	136501	              JAKEIC01 sp022614695
+  0.00	1	0	284	102	C	723	      GCA-002687715
+  0.00	1	0	284	102	O	2320	        GCA-002687715
+  0.00	1	0	151	52	F	7349	          GCA-002687715
+  0.00	1	0	59	26	G	30083	            SXUL01
+  0.00	1	1	45	21	S	136457	              SXUL01 sp005790545
+  0.00	28	0	50572	17837	P	161	    Patescibacteriota
+  0.00	8	0	7158	2504	C	711	      Patescibacteriia
+  0.00	3	0	1570	595	O	2253	        Patescibacteriales
+  0.00	1	0	21	9	F	7110	          JAGXOH01
+  0.00	1	0	15	6	G	29306	            JAGXOH01
+  0.00	1	1	15	6	S	134355	              JAGXOH01 sp023659985
+  0.00	1	0	21	7	F	7112	          JAKAJF01
+  0.00	1	0	12	4	G	29310	            JAKAJF01
+  0.00	1	1	12	4	S	134359	              JAKAJF01 sp021813875
+  0.00	1	0	584	242	F	7121	          UBA12465
+  0.00	1	0	231	97	G	29349	            UBA12465
+  0.00	1	1	15	6	S	134462	              UBA12465 sp029982795
+  0.00	2	0	302	75	O	2224	        Buchananbacterales
+  0.00	2	0	20	10	F	7064	          GWA2-38-13
+  0.00	2	0	18	8	G	29136	            GWA2-38-13
+  0.00	2	2	18	8	S	134089	              GWA2-38-13 sp000992395
+  0.00	1	0	1118	433	O	2251	        Magasanikbacterales
+  0.00	1	0	404	147	F	7097	          GWA2-37-8
+  0.00	1	0	41	11	G	29234	            JAPLWQ01
+  0.00	1	1	11	4	S	134227	              JAPLWQ01 sp026396515
+  0.00	1	0	430	154	O	2265	        UBA2591
+  0.00	1	0	39	10	F	7153	          CALHIP01
+  0.00	1	0	39	10	G	29466	            CALHIP01
+  0.00	1	1	26	7	S	134647	              CALHIP01 sp938030745
+  0.00	1	0	103	34	O	2258	        SG8-24
+  0.00	1	0	85	27	F	7135	          SG8-24
+  0.00	1	0	15	4	G	29385	            JAKAKZ01
+  0.00	1	1	15	4	S	134536	              JAKAKZ01 sp021824285
+  0.00	5	0	18338	6338	C	710	      Minisyncoccia
+  0.00	3	0	8315	3039	O	2218	        UBA9973
+  0.00	2	0	39	18	F	6986	          DSPV01
+  0.00	2	0	5	1	G	28833	            LCOC01
+  0.00	2	2	5	1	S	132742	              LCOC01 sp001000545
+  0.00	1	0	2134	827	F	7047	          UBA9973
+  0.00	1	0	171	41	G	29040	            UBA4124
+  0.00	1	1	6	2	S	133653	              UBA4124 sp030157745
+  0.00	1	0	1847	710	O	2216	        UBA6257
+  0.00	1	0	199	78	F	6935	          HR35
+  0.00	1	0	28	9	G	28674	            BPJI01
+  0.00	1	1	28	9	S	132460	              BPJI01 sp026004535
+  0.00	1	0	2647	1041	O	2203	        Minisyncoccales
+  0.00	1	0	500	190	F	6873	          Minisyncoccaceae
+  0.00	1	0	81	33	G	28290	            JAAZMU01
+  0.00	1	1	28	7	S	131749	              JAAZMU01 sp028704295
+  0.00	5	0	7813	2802	C	709	      Microgenomatia
+  0.00	2	0	1602	583	O	2169	        Levybacterales
+  0.00	2	0	1360	501	F	6766	          UBA12049
+  0.00	1	0	20	7	G	27809	            2-01-FULL-37-20
+  0.00	1	1	20	7	S	130945	              2-01-FULL-37-20 sp001784115
+  0.00	1	0	33	15	G	27846	            JAHFKE01
+  0.00	1	1	20	8	S	131024	              JAHFKE01 sp023245515
+  0.00	1	0	1398	486	O	2174	        UBA1406
+  0.00	1	0	134	47	F	6795	          HO2-37-13b
+  0.00	1	0	30	9	G	28054	            2-01-FULL-39-24
+  0.00	1	1	8	3	S	131405	              2-01-FULL-39-24 sp038127095
+  0.00	1	0	1027	362	O	2159	        GWA2-44-7
+  0.00	1	0	755	278	F	6754	          UBA8517
+  0.00	1	0	12	4	G	27771	            RBG-13-46-13
+  0.00	1	1	12	4	S	130889	              RBG-13-46-13 sp001791995
+  0.00	1	0	699	255	O	2172	        UBA12405
+  0.00	1	0	604	221	F	6777	          UBA12405
+  0.00	1	0	214	76	G	27922	            UBA12158
+  0.00	1	1	5	3	S	131132	              UBA12158 sp018818185
+  0.00	4	0	3319	1291	C	703	      JAEDAM01
+  0.00	3	0	1181	459	O	2145	        Absconditabacterales
+  0.00	3	0	1181	459	F	6731	          Absconditicoccaceae
+  0.00	2	0	86	32	G	27551	            JAHDCT01
+  0.00	2	2	24	8	S	130514	              JAHDCT01 sp937965925
+  0.00	1	1	199	76	G	27549	            HOT-345
+  0.00	1	0	2138	832	O	2146	        BD1-5
+  0.00	1	0	1406	557	F	6734	          UBA6164
+  0.00	1	0	171	67	G	27597	            JAACSU01
+  0.00	1	1	33	13	S	130636	              JAACSU01 sp024635485
+  0.00	2	0	5931	2005	C	714	      Saccharimonadia
+  0.00	2	0	5683	1905	O	2278	        Saccharimonadales
+  0.00	1	0	68	20	F	7275	          UBA7683
+  0.00	1	0	22	8	G	29854	            JACKGS01
+  0.00	1	1	22	8	S	136120	              JACKGS01 sp020631865
+  0.00	1	0	323	106	F	7270	          UBA1547
+  0.00	1	0	109	35	G	29763	            Microsaccharimonas
+  0.00	1	1	3	2	S	135807	              Microsaccharimonas sp002422915
+  0.00	1	0	578	241	C	715	      UBA1384
+  0.00	1	0	57	16	O	2296	        UBA1384
+  0.00	1	0	25	8	F	7307	          DTJR01
+  0.00	1	0	15	4	G	29931	            JAOUGE01
+  0.00	1	1	15	4	S	136220	              JAOUGE01 sp029865605
+  0.00	1	0	198	77	C	691	      CPR2
+  0.00	1	0	154	60	O	2109	        UBA1875
+  0.00	1	0	64	26	F	6652	          JAJYID01
+  0.00	1	0	32	11	G	27198	            JAKANV01
+  0.00	1	1	9	1	S	129931	              JAKANV01 sp030647205
+  0.00	1	0	1695	640	C	695	      Dojkabacteria
+  0.00	1	0	82	30	O	2115	        GCA-002793355
+  0.00	1	0	82	30	F	6663	          GCA-002793355
+  0.00	1	0	23	6	G	27225	            S139-149
+  0.00	1	1	5	2	S	129964	              S139-149 sp015485585
+  0.00	1	0	3447	1200	C	698	      Gracilibacteria
+  0.00	1	0	271	88	O	2127	        CAIRYL01
+  0.00	1	0	121	35	F	6689	          GCA-016699755
+  0.00	1	0	27	10	G	27335	            GCA-016699755
+  0.00	1	1	27	10	S	130154	              GCA-016699755 sp016699755
+  0.00	23	0	68116	16501	P	78	    Desulfobacterota
+  0.00	5	0	35763	5204	C	507	      Desulfobacteria
+  0.00	5	0	35077	5000	O	1743	        Desulfobacterales
+  0.00	1	1	663	190	F	5815	          ETH-SRB1
+  0.00	1	0	934	309	F	5813	          Desulfosarcinaceae
+  0.00	1	0	466	155	G	23945	            Desulfosarcina
+  0.00	1	1	21	7	S	120695	              Desulfosarcina sp018224455
+  0.00	1	0	355	105	F	5856	          RPRI01
+  0.00	1	0	355	105	G	24006	            RPRI01
+  0.00	1	1	60	19	S	120828	              RPRI01 sp018817425
+  0.00	1	0	295	122	F	5809	          Desulfococcaceae
+  0.00	1	0	115	44	G	23927	            JAABRU01
+  0.00	1	1	83	27	S	120622	              JAABRU01 sp011390755
+  0.00	1	0	22140	1625	F	5808	          Desulfobacteraceae
+  0.00	1	0	281	97	G	23914	            Desulforapulum
+  0.00	1	1	33	13	S	120576	              Desulforapulum sp963676925
+  0.00	4	0	7377	2434	C	508	      Desulfobulbia
+  0.00	4	0	7377	2434	O	1744	        Desulfobulbales
+  0.00	3	0	3250	1088	F	5876	          Desulfocapsaceae
+  0.00	1	0	909	255	G	24073	            Desulfocapsa
+  0.00	1	1	24	10	S	121076	              Desulfocapsa sp034722915
+  0.00	1	0	266	86	G	24076	            Desulfopila
+  0.00	1	1	31	14	S	121095	              Desulfopila ganghwensis
+  0.00	1	0	67	27	G	24071	            CAIUQR01
+  0.00	1	1	34	11	S	121055	              CAIUQR01 sp903901335
+  0.00	1	0	2193	622	F	5875	          Desulfobulbaceae
+  0.00	1	1	622	194	G	24062	            Desulfobulbus
+  0.00	2	0	999	341	C	514	      GWC2-55-46
+  0.00	1	0	93	15	O	1753	        S146-70
+  0.00	1	0	78	8	F	5937	          JAUXIU01
+  0.00	1	0	78	8	G	24314	            JAUXIU01
+  0.00	1	1	78	8	S	121848	              JAUXIU01 sp030620895
+  0.00	1	0	244	96	O	1755	        UBA9637
+  0.00	1	0	173	69	F	5942	          UBA9637
+  0.00	1	0	15	7	G	24323	            UBA9637
+  0.00	1	1	15	7	S	121863	              UBA9637 sp001797665
+  0.00	2	0	5888	2092	C	511	      Desulfuromonadia
+  0.00	1	0	2783	951	O	1748	        Desulfuromonadales
+  0.00	1	0	46	18	F	5912	          UBA2294
+  0.00	1	0	43	16	G	24216	            BM707
+  0.00	1	1	15	4	S	121537	              BM707 sp002868925
+  0.00	1	0	3104	1140	O	1749	        Geobacterales
+  0.00	1	0	1037	419	F	5916	          Geobacteraceae
+  0.00	1	0	262	124	G	24234	            Geomonas
+  0.00	1	1	21	9	S	121604	              Geomonas sp035254065
+  0.00	1	0	127	52	C	498	      B13-G15
+  0.00	1	0	127	52	O	1728	        B13-G15
+  0.00	1	0	108	41	F	5766	          RBG-16-54-18
+  0.00	1	0	18	6	G	23750	            JAFDHG01
+  0.00	1	1	18	6	S	120129	              JAFDHG01 sp019308925
+  0.00	1	0	3692	1302	C	528	      Syntrophia
+  0.00	1	0	3671	1297	O	1770	        Syntrophales
+  0.00	1	0	1488	511	F	5967	          Smithellaceae
+  0.00	1	0	520	169	G	24376	            UBA8904
+  0.00	1	1	32	9	S	121989	              UBA8904 sp002070455
+  0.00	1	0	1890	568	C	529	      Syntrophobacteria
+  0.00	1	0	1498	424	O	1774	        Syntrophobacterales
+  0.00	1	0	1249	334	F	5983	          Syntrophobacteraceae
+  0.00	1	0	130	31	G	24435	            JALOOX01
+  0.00	1	1	67	9	S	122184	              JALOOX01 sp025454175
+  0.00	1	0	1874	536	C	510	      Desulfomonilia
+  0.00	1	0	1328	322	O	1746	        Desulfomonilales
+  0.00	1	0	1328	322	F	5887	          Desulfomonilaceae
+  0.00	1	0	310	36	G	24125	            CAITZA01
+  0.00	1	1	231	11	S	121282	              CAITZA01 sp903896745
+  0.00	1	0	663	259	C	506	      Desulfobaccia
+  0.00	1	0	663	259	O	1741	        Desulfobaccales
+  0.00	1	0	562	218	F	5790	          0-14-0-80-60-11
+  0.00	1	0	175	67	G	23857	            SURF-52
+  0.00	1	1	32	10	S	120389	              SURF-52 sp040757175
+  0.00	1	0	1264	521	C	505	      Desulfarculia
+  0.00	1	0	503	208	O	1739	        Desulfarculales
+  0.00	1	0	490	203	F	5787	          Desulfarculaceae
+  0.00	1	0	50	18	G	23841	            Desulfarculus
+  0.00	1	1	26	6	S	120331	              Desulfarculus baarsii
+  0.00	1	0	88	37	C	503	      DSWW01
+  0.00	1	0	88	37	O	1736	        DSWW01
+  0.00	1	0	88	37	F	5780	          DSWW01
+  0.00	1	0	72	29	G	23822	            S015-6
+  0.00	1	1	44	19	S	120281	              S015-6 sp028277985
+  0.00	1	0	2848	1051	C	502	      DSM-4660
+  0.00	1	0	2819	1042	O	1735	        Desulfatiglandales
+  0.00	1	0	1577	563	F	5774	          Desulfatiglandaceae
+  0.00	1	0	117	42	G	23793	            JAIOSR01
+  0.00	1	1	37	13	S	120230	              JAIOSR01 sp019313765
+  0.00	1	0	541	207	C	532	      WTBG01
+  0.00	1	0	252	99	O	1777	        CAIYCZ01
+  0.00	1	0	203	81	F	5989	          CAIRTM01
+  0.00	1	0	17	7	G	24463	            JANQGV01
+  0.00	1	1	17	7	S	122274	              JANQGV01 sp028282925
+  0.00	1	0	1075	399	C	499	      BSN033
+  0.00	1	0	948	349	O	1729	        BSN033
+  0.00	1	0	948	349	F	5767	          UBA1163
+  0.00	1	0	135	47	G	23755	            CALIBK01
+  0.00	1	1	71	25	S	120135	              CALIBK01 sp041082155
+  0.00	21	0	35336	12061	P	45	    Bacteroidota_A
+  0.00	9	0	15173	5576	C	423	      Ignavibacteria
+  0.00	8	0	11288	4217	O	1458	        Ignavibacteriales
+  0.00	4	0	5714	2119	F	5066	          Ignavibacteriaceae
+  0.00	1	0	153	64	G	20483	            XYD12-FULL-36-8
+  0.00	1	1	54	22	S	108940	              XYD12-FULL-36-8 sp041739035
+  0.00	1	0	547	217	G	20461	            Ignavibacterium
+  0.00	1	1	27	11	S	108887	              Ignavibacterium sp037440165
+  0.00	1	0	788	281	G	20460	            IGN3
+  0.00	1	1	44	14	S	108871	              IGN3 sp034005315
+  0.00	1	0	625	250	G	20453	            FEN-1297
+  0.00	1	1	38	8	S	108827	              FEN-1297 sp021778375
+  0.00	4	0	5120	1921	F	5067	          Melioribacteraceae
+  0.00	1	0	325	122	G	20484	            1-14-2-50-31-20
+  0.00	1	1	71	28	S	108941	              1-14-2-50-31-20 sp002786785
+  0.00	1	0	280	113	G	20504	            JAEXOD01
+  0.00	1	1	57	27	S	109009	              JAEXOD01 sp963667875
+  0.00	1	0	399	153	G	20523	            Stygiobacter
+  0.00	1	1	63	25	S	109042	              Stygiobacter electus
+  0.00	1	0	40	15	G	20500	            JAAYAN01
+  0.00	1	1	40	15	S	109001	              JAAYAN01 sp012719345
+  0.00	1	0	317	121	O	1456	        Ch128b
+  0.00	1	0	317	121	F	5063	          Ch128b
+  0.00	1	0	158	59	G	20438	            Ch128b
+  0.00	1	1	47	16	S	108797	              Ch128b sp937944105
+  0.00	8	0	8643	2550	C	428	      Rhodothermia
+  0.00	7	0	6680	1906	O	1466	        Balneolales
+  0.00	4	0	4600	1575	F	5088	          Balneolaceae
+  0.00	2	0	96	29	G	20650	            JAWVYR01
+  0.00	2	2	96	29	S	109471	              JAWVYR01 sp033722635
+  0.00	1	0	639	166	G	20642	            Fodinibius
+  0.00	1	1	32	11	S	109431	              Fodinibius sp913056455
+  0.00	1	0	983	356	G	20661	            Rhodohalobacter
+  0.00	1	1	39	15	S	109501	              Rhodohalobacter sp007134085
+  0.00	2	0	606	96	F	5089	          Cyclonatronaceae
+  0.00	2	0	456	57	G	20673	            Cyclonatronum
+  0.00	2	2	30	10	S	109559	              Cyclonatronum sp003566395
+  0.00	1	0	822	36	F	5091	          HLUCCA01
+  0.00	1	0	26	10	G	20680	            CAMTWZ01
+  0.00	1	1	13	6	S	109572	              CAMTWZ01 sp947085565
+  0.00	1	0	1949	637	O	1468	        Rhodothermales
+  0.00	1	0	226	94	F	5114	          UBA10348
+  0.00	1	0	20	10	G	20759	            N075bin62
+  0.00	1	1	11	5	S	109752	              N075bin62 sp004356265
+  0.00	2	0	3346	1110	C	431	      UBA10030
+  0.00	2	0	3346	1110	O	1471	        UBA10030
+  0.00	1	0	570	192	F	5125	          SZUA-254
+  0.00	1	0	53	21	G	20795	            JASEHD01
+  0.00	1	1	53	21	S	109834	              JASEHD01 sp030019075
+  0.00	1	0	599	204	F	5127	          UBA6906
+  0.00	1	0	110	27	G	20839	            JAGDMK01
+  0.00	1	1	69	8	S	109927	              JAGDMK01 sp016707525
+  0.00	1	0	2148	564	C	422	      Chlorobiia
+  0.00	1	0	2148	564	O	1455	        Chlorobiales
+  0.00	1	0	1995	508	F	5060	          Chlorobiaceae
+  0.00	1	0	1304	351	G	20427	            Chlorobium
+  0.00	1	1	13	4	S	108686	              Chlorobium antarcticum
+  0.00	1	0	5116	1909	C	426	      Kapaibacteriia
+  0.00	1	0	4520	1689	O	1462	        Kapaibacteriales
+  0.00	1	0	221	96	F	5080	          UBA4661
+  0.00	1	0	170	77	G	20614	            PH2015
+  0.00	1	1	20	9	S	109304	              PH2015 sp013298375
+  0.00	20	0	58671	17949	P	66	    Chloroflexota
+  0.00	12	0	31821	9745	C	468	      Anaerolineae
+  0.00	10	0	14833	4410	O	1536	        Anaerolineales
+  0.00	3	0	6402	1478	F	5348	          Anaerolineaceae
+  0.00	1	0	36	9	G	21795	            JAKQJC01
+  0.00	1	1	36	9	S	113086	              JAKQJC01 sp029561345
+  0.00	1	0	225	86	G	21768	            Bellilinea
+  0.00	1	1	19	5	S	112996	              Bellilinea sp035561555
+  0.00	1	0	389	143	G	21820	            UBA6107
+  0.00	1	1	22	8	S	113192	              UBA6107 sp002840715
+  0.00	2	0	1225	432	F	5359	          UBA4823
+  0.00	1	0	33	14	G	21913	            UTCFX2
+  0.00	1	1	19	7	S	113465	              UTCFX2 sp002050125
+  0.00	1	0	43	15	G	21887	            DATCYX01
+  0.00	1	1	21	9	S	113410	              DATCYX01 sp036526235
+  0.00	2	0	4522	1558	F	5363	          Villigracilaceae
+  0.00	2	0	1701	546	G	21954	            Villigracilis
+  0.00	2	2	38	10	S	113730	              Villigracilis sp030583885
+  0.00	1	0	105	36	F	5349	          DRKV01
+  0.00	1	0	18	7	G	21824	            JAGUYX01
+  0.00	1	1	18	7	S	113235	              JAGUYX01 sp020061145
+  0.00	1	0	634	210	F	5351	          E44-bin32
+  0.00	1	0	31	11	G	21839	            JADFRG01
+  0.00	1	1	12	3	S	113283	              JADFRG01 sp022561385
+  0.00	1	0	205	73	F	5360	          UBA6663
+  0.00	1	0	36	18	G	21918	            SpSt-583
+  0.00	1	1	28	13	S	113476	              SpSt-583 sp034434015
+  0.00	1	0	441	183	O	1550	        J036
+  0.00	1	0	441	183	F	5384	          Brachytrichaceae
+  0.00	1	0	100	46	G	22077	            AQU-03
+  0.00	1	1	47	24	S	114027	              AQU-03 sp018500105
+  0.00	1	0	28	6	O	1564	        S016-19
+  0.00	1	0	28	6	F	5399	          S016-19
+  0.00	1	0	28	6	G	22158	            S016-19
+  0.00	1	1	8	1	S	114234	              S016-19 sp027016315
+  0.00	4	0	14347	3659	C	471	      Dehalococcoidia
+  0.00	1	0	11	4	O	1603	        JACPEP01
+  0.00	1	0	11	4	F	5500	          JACPEP01
+  0.00	1	0	11	4	G	22551	            JACPEP01
+  0.00	1	1	11	4	S	115177	              JACPEP01 sp016183425
+  0.00	1	0	51	17	O	1655	        VFGW01
+  0.00	1	0	51	17	F	5591	          GCA-2719675
+  0.00	1	0	51	17	G	22788	            GCA-2719675
+  0.00	1	1	32	7	S	115818	              GCA-2719675 sp002719675
+  0.00	1	0	302	125	O	1641	        SM23-28-2
+  0.00	1	0	207	80	F	5564	          RBG-16-64-32
+  0.00	1	0	42	15	G	22659	            DATKKM01
+  0.00	1	1	12	3	S	115459	              DATKKM01 sp036741795
+  0.00	1	0	38	16	O	1637	        SHYB01
+  0.00	1	0	24	10	F	5554	          SHYB01
+  0.00	1	0	10	3	G	22637	            JACZVV01
+  0.00	1	1	10	3	S	115418	              JACZVV01 sp022572465
+  0.00	1	0	1812	683	C	472	      Dormibacteria
+  0.00	1	0	911	351	O	1661	        Dormibacterales
+  0.00	1	0	911	351	F	5598	          Dormibacteraceae
+  0.00	1	1	222	98	G	22825	            40CM-4-65-16
+  0.00	1	0	2930	946	C	476	      Ktedonobacteria
+  0.00	1	0	2930	946	O	1665	        Ktedonobacterales
+  0.00	1	0	2400	736	F	5614	          Ktedonobacteraceae
+  0.00	1	0	308	110	G	22909	            Dictyobacter
+  0.00	1	1	43	12	S	116203	              Dictyobacter sp015099395
+  0.00	1	0	1986	812	C	477	      Limnocylindria
+  0.00	1	0	1361	545	O	1666	        Limnocylindrales
+  0.00	1	0	1301	519	F	5615	          CSP1-4
+  0.00	1	0	202	70	G	22960	            SPCO01
+  0.00	1	1	33	3	S	116456	              SPCO01 sp035692005
+  0.00	1	0	459	128	C	482	      UBA6077
+  0.00	1	0	459	128	O	1675	        UBA6077
+  0.00	1	0	219	33	F	5630	          JACCZL01
+  0.00	1	0	29	14	G	23025	            JADZEM01
+  0.00	1	1	19	8	S	116839	              JADZEM01 sp038318015
+  0.00	7	0	12733	4255	P	155	    Nitrospirota
+  0.00	5	0	7195	2384	C	677	      Thermodesulfovibrionia
+  0.00	5	0	5452	1848	O	2052	        Thermodesulfovibrionales
+  0.00	2	0	328	132	F	6541	          JdFR-85
+  0.00	2	0	38	17	G	26609	            BMS3Abin08
+  0.00	2	2	18	8	S	128905	              BMS3Abin08 sp002897935
+  0.00	2	0	907	240	F	6548	          UBA6898
+  0.00	2	0	105	37	G	26677	            Sulfobium
+  0.00	2	2	22	8	S	129064	              Sulfobium sp021811105
+  0.00	1	0	963	357	F	6545	          SM23-35
+  0.00	1	0	137	48	G	26638	            DYFC01
+  0.00	1	1	27	13	S	128970	              DYFC01 sp020725385
+  0.00	2	0	650	164	C	678	      UBA9217
+  0.00	2	0	650	164	O	2054	        UBA9217
+  0.00	2	0	650	164	F	6555	          UBA9217
+  0.00	1	0	132	8	G	26719	            CAKKPG01
+  0.00	1	1	132	8	S	129143	              CAKKPG01 sp919901555
+  0.00	1	0	82	7	G	26728	            JALNZF01
+  0.00	1	1	75	3	S	129168	              JALNZF01 sp041484745
+  0.00	6	0	11918	4043	P	97	    Gemmatimonadota
+  0.00	6	0	11778	3991	C	564	      Gemmatimonadetes
+  0.00	3	0	8018	2531	O	1852	        Gemmatimonadales
+  0.00	3	0	4776	1359	F	6144	          Gemmatimonadaceae
+  0.00	3	0	121	44	G	25153	            Fen-1231
+  0.00	1	1	4	2	S	124855	              Fen-1231 sp035549035
+  0.00	1	1	2	1	S	124847	              Fen-1231 sp026387895
+  0.00	1	1	14	3	S	124838	              Fen-1231 sp003171215
+  0.00	3	0	2932	1164	O	1854	        Longimicrobiales
+  0.00	2	0	915	335	F	6148	          Longimicrobiaceae
+  0.00	1	0	11	4	G	25211	            JAHWJV01
+  0.00	1	1	11	4	S	125306	              JAHWJV01 sp019348265
+  0.00	1	0	14	3	G	25215	            JAUJOM01
+  0.00	1	1	14	3	S	125310	              JAUJOM01 sp030447645
+  0.00	1	0	371	136	F	6149	          RSA9
+  0.00	1	0	39	9	G	25237	            JBBDRO01
+  0.00	1	1	39	9	S	125376	              JBBDRO01 sp040905425
+  0.00	6	0	2767	974	P	207	    Zixibacteria
+  0.00	6	0	2767	974	C	845	      MSB-5A5
+  0.00	5	0	1654	577	O	3003	        GN15
+  0.00	4	0	1044	363	F	8925	          FEB-12
+  0.00	2	0	64	22	G	38275	            JAJRTA01
+  0.00	2	2	17	5	S	181850	              JAJRTA01 sp029860345
+  0.00	1	0	19	9	G	38256	            DAOUUR01
+  0.00	1	1	10	5	S	181813	              DAOUUR01 sp029858555
+  0.00	1	0	22	9	G	38263	            G963664195
+  0.00	1	1	22	9	S	181825	              G963664195 sp963664195
+  0.00	1	0	393	130	F	8928	          PGXB01
+  0.00	1	0	22	10	G	38304	            JAGVEJ01
+  0.00	1	1	22	10	S	181897	              JAGVEJ01 sp020058225
+  0.00	1	0	84	33	O	3009	        WJJR01
+  0.00	1	0	77	30	F	8941	          WJJR01
+  0.00	1	0	13	6	G	38342	            DATKYL01
+  0.00	1	1	8	3	S	181950	              DATKYL01 sp035528515
+  0.00	6	0	27850	10041	P	64	    Campylobacterota
+  0.00	6	0	27277	9826	C	465	      Campylobacteria
+  0.00	6	0	26794	9627	O	1527	        Campylobacterales
+  0.00	5	0	6546	2402	F	5277	          Sulfurimonadaceae
+  0.00	4	2	4288	1609	G	21407	            Sulfurimonas
+  0.00	1	1	24	9	S	111925	              Sulfurimonas sp027858865
+  0.00	1	1	29	8	S	111961	              Sulfurimonas sp034717415
+  0.00	1	0	202	75	G	21390	            CAITKP01
+  0.00	1	1	24	5	S	111689	              CAITKP01 sp018824305
+  0.00	1	0	99	39	F	5262	          BB28
+  0.00	1	0	99	39	G	21336	            BB28
+  0.00	1	1	54	20	S	111137	              BB28 sp016744535
+  0.00	5	0	7124	2503	P	84	    Desulfobacterota_I
+  0.00	5	0	7124	2503	C	539	      Desulfovibrionia
+  0.00	5	0	7093	2496	O	1802	        Desulfovibrionales
+  0.00	5	0	5786	2072	F	6045	          Desulfovibrionaceae
+  0.00	2	0	1030	405	G	24686	            Desulfovibrio
+  0.00	1	1	22	8	S	122901	              Desulfovibrio sp009773975
+  0.00	1	1	28	14	S	122968	              Desulfovibrio sp945871415
+  0.00	1	0	991	224	G	24720	            Pseudodesulfovibrio
+  0.00	1	1	140	4	S	123168	              Pseudodesulfovibrio sp963662885
+  0.00	1	0	285	116	G	24713	            Mailhella
+  0.00	1	1	16	6	S	123089	              Mailhella sp900770205
+  0.00	1	0	176	69	G	24698	            Humidesulfovibrio
+  0.00	1	1	5	3	S	123045	              Humidesulfovibrio sp025350085
+  0.00	5	0	6447	2092	P	36	    Armatimonadota
+  0.00	2	0	85	32	C	331	      SYMT01
+  0.00	2	0	85	32	O	1180	        SYMT01
+  0.00	2	0	25	4	F	4114	          JACQGL01
+  0.00	2	0	25	4	G	14261	            JACQGL01
+  0.00	2	2	25	4	S	66556	              JACQGL01 sp016199525
+  0.00	1	0	428	166	C	320	      Armatimonadia
+  0.00	1	0	428	166	O	1166	        Armatimonadales
+  0.00	1	0	268	104	F	4090	          Armatimonadaceae
+  0.00	1	0	48	14	G	14129	            JACMJB01
+  0.00	1	1	37	9	S	66251	              JACMJB01 sp040387315
+  0.00	1	0	1709	630	C	324	      Fimbriimonadia
+  0.00	1	0	1709	630	O	1171	        Fimbriimonadales
+  0.00	1	0	1412	502	F	4100	          Fimbriimonadaceae
+  0.00	1	0	467	172	G	14189	            Fimbriimonas
+  0.00	1	1	24	9	S	66369	              Fimbriimonas sp037141835
+  0.00	1	0	628	233	C	333	      UBA5829
+  0.00	1	0	192	65	O	1183	        DTJY01
+  0.00	1	0	192	65	F	4119	          DTJY01
+  0.00	1	0	22	8	G	14276	            G963663705
+  0.00	1	1	22	8	S	66574	              G963663705 sp963663705
+  0.00	5	0	18047	5251	P	46	    Bdellovibrionota
+  0.00	4	0	7187	1885	C	433	      Bdellovibrionia
+  0.00	4	0	7019	1839	O	1473	        Bdellovibrionales
+  0.00	3	0	1755	388	F	5142	          UBA1609
+  0.00	1	0	524	27	G	20975	            JABJQG01
+  0.00	1	1	524	27	S	110332	              JABJQG01 sp018663505
+  0.00	1	0	73	25	G	20976	            JABSOQ01
+  0.00	1	1	13	5	S	110334	              JABSOQ01 sp020435085
+  0.00	1	0	316	28	G	20978	            JADJVA01
+  0.00	1	1	134	13	S	110338	              JADJVA01 sp016714165
+  0.00	1	0	188	73	F	5139	          JAMPXM01
+  0.00	1	0	6	3	G	20966	            SXSP01
+  0.00	1	1	6	3	S	110322	              SXSP01 sp005792225
+  0.00	1	0	8876	2592	C	432	      Bacteriovoracia
+  0.00	1	0	8876	2592	O	1472	        Bacteriovoracales
+  0.00	1	0	8876	2592	F	5129	          Bacteriovoracaceae
+  0.00	1	0	207	75	G	20901	            M0603
+  0.00	1	1	64	20	S	110085	              M0603 sp006226755
+  0.00	5	0	2688	906	P	204	    Vulcanimicrobiota
+  0.00	2	0	884	318	C	833	      Vulcanimicrobiia
+  0.00	2	0	787	289	O	2969	        Vulcanimicrobiales
+  0.00	2	0	764	279	F	8853	          Vulcanimicrobiaceae
+  0.00	1	0	54	19	G	38074	            Rubrimentiphilum
+  0.00	1	1	14	3	S	181419	              Rubrimentiphilum sp013036095
+  0.00	1	0	20	6	G	38066	            JBBISR01
+  0.00	1	1	20	6	S	181403	              JBBISR01 sp037441145
+  0.00	2	0	816	239	C	834	      Xenobia
+  0.00	2	0	778	226	O	2971	        Xenobiales
+  0.00	1	0	266	100	F	8856	          JADMJV01
+  0.00	1	0	128	47	G	38085	            JADMJV01
+  0.00	1	1	51	15	S	181479	              JADMJV01 sp018266105
+  0.00	1	0	444	99	F	8858	          Xenobiaceae
+  0.00	1	0	42	16	G	38091	            RGIG3641
+  0.00	1	1	20	9	S	181501	              RGIG3641 sp017458675
+  0.00	1	0	261	93	C	825	      CADAWZ01
+  0.00	1	0	261	93	O	2960	        CADAWZ01
+  0.00	1	0	204	73	F	8842	          CADAWZ01
+  0.00	1	0	111	47	G	38001	            CADAWZ01
+  0.00	1	1	56	22	S	181238	              CADAWZ01 sp902791745
+  0.00	4	0	2631	993	P	185	    Thermotogota
+  0.00	4	0	2631	993	C	796	      Thermotogae
+  0.00	2	0	1055	395	O	2877	        Petrotogales
+  0.00	2	0	650	256	F	8535	          Petrotogaceae
+  0.00	1	0	27	9	G	37092	            AZRK01
+  0.00	1	1	27	9	S	177570	              AZRK01 sp002895485
+  0.00	1	0	244	96	G	37096	            Marinitoga
+  0.00	1	1	32	12	S	177579	              Marinitoga piezophila
+  0.00	2	0	1018	385	O	2878	        Thermotogales
+  0.00	2	0	237	87	F	8536	          DSM-5069
+  0.00	2	0	75	28	G	37103	            Pseudothermotoga_A
+  0.00	2	2	9	4	S	177599	              Pseudothermotoga_A sp011057685
+  0.00	4	0	9083	2332	P	65	    Chlamydiota
+  0.00	4	0	9083	2332	C	467	      Chlamydiia
+  0.00	4	0	9076	2329	O	1532	        Chlamydiales
+  0.00	2	0	1824	472	F	5328	          Rhabdochlamydiaceae
+  0.00	2	0	96	34	G	21604	            VGMB01
+  0.00	2	2	28	11	S	112570	              VGMB01 sp016866585
+  0.00	1	0	873	175	F	5294	          Chlamydiaceae
+  0.00	1	0	508	34	G	21460	            CALGBW01
+  0.00	1	1	508	34	S	112323	              CALGBW01 sp937884635
+  0.00	1	0	1937	11	F	5296	          DAOWHK01
+  0.00	1	0	1937	11	G	21473	            DAOWHK01
+  0.00	1	1	1922	6	S	112360	              DAOWHK01 sp964212665
+  0.00	4	0	5175	1945	P	89	    Elusimicrobiota
+  0.00	4	0	3081	1144	C	549	      Elusimicrobia
+  0.00	3	0	1921	696	O	1822	        Elusimicrobiales
+  0.00	3	0	1072	348	F	6078	          Elusimicrobiaceae
+  0.00	2	0	240	101	G	24845	            UBA1174
+  0.00	1	1	16	6	S	123530	              UBA1174 sp902791965
+  0.00	1	1	10	4	S	123523	              UBA1174 sp031258375
+  0.00	1	0	550	229	G	24842	            Avelusimicrobium
+  0.00	1	1	22	5	S	123504	              Avelusimicrobium sp949296525
+  0.00	1	0	110	43	O	1821	        2-02-FULL-39-32
+  0.00	1	0	110	43	F	6076	          2-02-FULL-39-32
+  0.00	1	0	37	15	G	24836	            2-02-FULL-39-32
+  0.00	1	1	23	9	S	123425	              2-02-FULL-39-32 sp001800135
+  0.00	4	0	4508	1617	P	68	    Cloacimonadota
+  0.00	4	0	4508	1617	C	485	      Cloacimonadia
+  0.00	4	0	3974	1419	O	1679	        Cloacimonadales
+  0.00	3	0	432	166	F	5649	          JAFGVF01
+  0.00	3	0	305	113	G	23075	            JAEKNW01
+  0.00	3	3	57	17	S	116994	              JAEKNW01 sp041672585
+  0.00	1	0	446	137	F	5657	          WRIO01
+  0.00	1	0	171	65	G	23108	            JAGOCT01
+  0.00	1	1	46	18	S	117066	              JAGOCT01 sp029553545
+  0.00	3	0	1807	658	P	150	    Muiribacteriota
+  0.00	3	0	1139	388	C	637	      Ozemobacteria
+  0.00	3	0	1139	388	O	1967	        Ozemobacterales
+  0.00	3	0	1139	388	F	6345	          Ozemobacteraceae
+  0.00	2	0	19	10	G	25832	            JADFYG01
+  0.00	2	2	19	10	S	126796	              JADFYG01 sp015233155
+  0.00	1	0	152	62	G	25831	            JADFXM01
+  0.00	1	1	77	32	S	126794	              JADFXM01 sp015232575
+  0.00	3	0	3380	1308	P	47	    Bdellovibrionota_B
+  0.00	3	0	2245	876	C	441	      Oligoflexia
+  0.00	3	0	1574	597	O	1485	        Oligoflexales
+  0.00	1	0	184	71	F	5168	          CAIYRB01
+  0.00	1	0	121	43	G	21096	            CAIYRB01
+  0.00	1	1	36	9	S	110542	              CAIYRB01 sp903915625
+  0.00	1	0	514	190	F	5173	          Oligoflexaceae
+  0.00	1	0	405	146	G	21109	            Oligoflexus
+  0.00	1	1	50	20	S	110560	              Oligoflexus sp035638955
+  0.00	1	0	210	89	F	5174	          RGVZ01
+  0.00	1	0	96	39	G	21112	            RGVZ01
+  0.00	1	1	28	16	S	110585	              RGVZ01 sp963923405
+  0.00	3	0	5251	1894	P	146	    Marinisomatota
+  0.00	2	0	3417	1227	C	627	      Marinisomatia
+  0.00	2	0	2626	945	O	1955	        Marinisomatales
+  0.00	2	0	862	327	F	6306	          UBA1611
+  0.00	2	2	114	52	G	25724	            TMED80
+  0.00	1	0	543	186	C	630	      UBA8477
+  0.00	1	0	543	186	O	1959	        UBA8477
+  0.00	1	0	507	171	F	6326	          JABMPR01
+  0.00	1	0	490	166	G	25767	            JABMPR01
+  0.00	1	1	62	13	S	126582	              JABMPR01 sp016844945
+  0.00	3	0	3870	1439	P	92	    Fibrobacterota
+  0.00	2	0	1267	496	C	556	      Chitinivibrionia
+  0.00	2	0	1267	496	O	1839	        Chitinivibrionales
+  0.00	1	0	815	328	F	6113	          Chitinispirillaceae
+  0.00	1	0	19	11	G	24975	            JAEZKC01
+  0.00	1	1	19	11	S	123922	              JAEZKC01 sp023436205
+  0.00	1	0	105	39	F	6118	          WJKA01
+  0.00	1	0	22	7	G	24985	            JBBRUX01
+  0.00	1	1	22	7	S	123938	              JBBRUX01 sp038247415
+  0.00	1	0	2524	904	C	557	      Fibrobacteria
+  0.00	1	0	347	115	O	1841	        UBA11236
+  0.00	1	0	63	21	F	6124	          JADFYW01
+  0.00	1	0	63	21	G	25007	            JADFYW01
+  0.00	1	1	63	21	S	124084	              JADFYW01 sp015232855
+  0.00	2	0	2053	752	P	154	    Nitrospinota
+  0.00	1	0	1284	457	C	668	      Nitrospinia
+  0.00	1	0	1284	457	O	2030	        Nitrospinales
+  0.00	1	0	215	59	F	6499	          Nitrospinaceae
+  0.00	1	0	10	5	G	26456	            SMVS01
+  0.00	1	1	10	5	S	128306	              SMVS01 sp004357435
+  0.00	1	0	315	116	C	670	      UBA7883
+  0.00	1	0	199	66	O	2033	        UBA7883
+  0.00	1	0	133	44	F	6507	          UBA7883
+  0.00	1	0	68	23	G	26487	            JAOUMU01
+  0.00	1	1	36	11	S	128394	              JAOUMU01 sp029881335
+  0.00	2	0	8207	3017	P	158	    Omnitrophota
+  0.00	2	0	7465	2747	C	683	      Koll11
+  0.00	1	0	1622	608	O	2096	        Zapsychrales
+  0.00	1	0	698	262	F	6624	          Zapsychraceae
+  0.00	1	0	116	39	G	27112	            Zapsychrus_A
+  0.00	1	1	79	23	S	129809	              Zapsychrus_A sp018812705
+  0.00	1	0	1048	379	O	2066	        Duberdicusellales
+  0.00	1	0	91	37	F	6573	          Duberdicusellaceae
+  0.00	1	0	32	13	G	26861	            JAFGCB01
+  0.00	1	1	32	13	S	129376	              JAFGCB01 sp016932855
+  0.00	2	0	3471	1151	P	76	    Deinococcota
+  0.00	2	0	3471	1151	C	495	      Deinococci
+  0.00	2	0	3457	1149	O	1724	        Deinococcales
+  0.00	2	0	1881	520	F	5755	          Deinococcaceae
+  0.00	2	0	1660	443	G	23693	            Deinococcus
+  0.00	1	1	569	5	S	119859	              Deinococcus deserti
+  0.00	1	1	14	6	S	119874	              Deinococcus marmoris_A
+  0.00	2	0	762	292	P	91	    Fermentibacterota
+  0.00	2	0	736	280	C	554	      Fermentibacteria
+  0.00	2	0	736	280	O	1837	        Fermentibacterales
+  0.00	2	0	734	279	F	6109	          Fermentibacteraceae
+  0.00	1	0	323	119	G	24955	            Aegiribacteria
+  0.00	1	1	16	7	S	123861	              Aegiribacteria sp030609965
+  0.00	1	0	301	119	G	24960	            Sabulitectum
+  0.00	1	1	17	10	S	123885	              Sabulitectum sp029940175
+  0.00	2	0	1441	573	P	152	    Myxococcota_A
+  0.00	2	0	1441	573	C	659	      UBA9160
+  0.00	1	0	164	66	O	2020	        SZUA-336
+  0.00	1	0	164	66	F	6469	          SZUA-336
+  0.00	1	0	6	2	G	26375	            SZUA-336
+  0.00	1	1	6	2	S	128134	              SZUA-336 sp003247575
+  0.00	1	0	1276	506	O	2021	        UBA9160
+  0.00	1	0	5	3	F	6475	          JAFDDA01
+  0.00	1	0	5	3	G	26383	            JAFDDA01
+  0.00	1	1	5	3	S	128150	              JAFDDA01 sp019311105
+  0.00	2	0	4340	1030	P	206	    Zhuqueibacterota
+  0.00	2	0	3726	828	C	844	      Zhuqueibacteria
+  0.00	2	0	482	181	O	2999	        Zhuqueibacterales
+  0.00	1	0	260	95	F	8920	          Geothermadaptataceae
+  0.00	1	0	64	26	G	38239	            CAXHAT01
+  0.00	1	1	64	26	S	181779	              CAXHAT01 sp964014485
+  0.00	1	0	222	86	F	8921	          Zhuqueibacteraceae
+  0.00	1	0	107	41	G	38245	            Zhuqueibacter
+  0.00	1	1	6	2	S	181792	              Zhuqueibacter sp022072515
+  0.00	2	0	5364	1982	P	94	    Fusobacteriota
+  0.00	2	0	5364	1982	C	560	      Fusobacteriia
+  0.00	2	0	5324	1967	O	1847	        Fusobacteriales
+  0.00	1	0	3754	1414	F	6135	          Fusobacteriaceae
+  0.00	1	1	886	349	G	25026	            Fusobacterium_A
+  0.00	1	0	1482	520	F	6138	          Leptotrichiaceae
+  0.00	1	1	407	135	G	25045	            Leptotrichia
+  0.00	2	0	3192	1047	P	163	    Poribacteria
+  0.00	1	0	129	48	C	751	      DTPJ01
+  0.00	1	0	129	48	O	2382	        DTPJ01
+  0.00	1	0	76	30	F	7498	          WJIO01
+  0.00	1	0	76	30	G	31311	            WJIO01
+  0.00	1	1	76	30	S	139487	              WJIO01 sp014730235
+  0.00	1	0	3063	999	C	752	      WGA-4E
+  0.00	1	0	2903	936	O	2387	        WGA-4E
+  0.00	1	0	2154	744	F	7506	          WGA-3G
+  0.00	1	0	916	317	G	31333	            MSPOR6
+  0.00	1	1	52	21	S	139533	              MSPOR6 sp022822085
+  0.00	2	0	228	78	P	49	    Bdellovibrionota_G
+  0.00	2	0	198	69	C	445	      JALEGL01
+  0.00	2	0	179	60	O	1494	        JALEGL01
+  0.00	2	0	53	18	F	5212	          JALEGL01
+  0.00	2	0	53	18	G	21167	            JALEGL01
+  0.00	2	2	46	14	S	110684	              JALEGL01 sp022763185
+  0.00	1	0	199	54	P	173	    Schekmanbacteria
+  0.00	1	0	199	54	C	766	      GWA2-38-11
+  0.00	1	0	199	54	O	2799	        GWA2-38-11
+  0.00	1	0	144	30	F	8382	          GWA2-38-11
+  0.00	1	0	31	15	G	36555	            GWA2-38-11
+  0.00	1	1	31	15	S	175620	              GWA2-38-11 sp001790645
+  0.00	1	0	2881	1129	P	79	    Desulfobacterota_B
+  0.00	1	0	2881	1129	C	534	      Binatia
+  0.00	1	0	987	360	O	1790	        UBA9968
+  0.00	1	0	866	313	F	6015	          UBA9968
+  0.00	1	0	76	26	G	24578	            WHTF01
+  0.00	1	1	23	8	S	122544	              WHTF01 sp036378835
+  0.00	1	0	78	28	P	109	    JACPWU01
+  0.00	1	0	78	28	C	577	      JACPWU01
+  0.00	1	0	42	16	O	1872	        JACPWU01
+  0.00	1	0	42	16	F	6187	          JACPWU01
+  0.00	1	0	21	9	G	25434	            JACOUC01
+  0.00	1	1	21	9	S	125861	              JACOUC01 sp016178055
+  0.00	1	0	369	79	P	80	    Desulfobacterota_C
+  0.00	1	0	369	79	C	535	      Deferrisomatia
+  0.00	1	0	369	79	O	1792	        Deferrisomatales
+  0.00	1	0	201	22	F	6019	          Deferrisomataceae
+  0.00	1	0	192	17	G	24588	            Deferrisoma
+  0.00	1	1	155	6	S	122567	              Deferrisoma sp013152215
+  0.00	1	0	1780	660	P	169	    SAR324
+  0.00	1	0	1780	660	C	762	      SAR324
+  0.00	1	0	565	234	O	2791	        XYD2-FULL-50-16
+  0.00	1	0	466	193	F	8371	          JAHJRI01
+  0.00	1	0	97	39	G	36527	            JAHJRI01
+  0.00	1	1	20	11	S	175555	              JAHJRI01 sp029940215
+  0.00	1	0	329	127	P	171	    SZUA-182
+  0.00	1	0	329	127	C	764	      SZUA-182
+  0.00	1	0	246	96	O	2795	        DTGQ01
+  0.00	1	0	231	87	F	8376	          DTGQ01
+  0.00	1	0	137	49	G	36542	            DTGQ01
+  0.00	1	1	44	18	S	175577	              DTGQ01 sp040755755
+  0.00	1	0	1264	481	P	83	    Desulfobacterota_G
+  0.00	1	0	1264	481	C	538	      Syntrophorhabdia
+  0.00	1	0	1264	481	O	1800	        Syntrophorhabdales
+  0.00	1	0	1076	414	F	6034	          Syntrophorhabdaceae
+  0.00	1	0	164	51	G	24648	            Syntrophorhabdus
+  0.00	1	1	42	11	S	122744	              Syntrophorhabdus sp040767905
+  0.00	1	0	193	68	P	90	    FCPU426
+  0.00	1	0	193	68	C	553	      Palsa-1180
+  0.00	1	0	193	68	O	1836	        Palsa-1180
+  0.00	1	0	193	68	F	6108	          Palsa-1180
+  0.00	1	0	10	3	G	24951	            DATKNU01
+  0.00	1	1	10	3	S	123840	              DATKNU01 sp035541195
+  0.00	1	0	282	98	P	149	    Moduliflexota
+  0.00	1	0	282	98	C	633	      Moduliflexia
+  0.00	1	0	282	98	O	1963	        Moduliflexales
+  0.00	1	0	130	39	F	6340	          JAUQPW01
+  0.00	1	0	130	39	G	25817	            JAUQPW01
+  0.00	1	1	78	20	S	126778	              JAUQPW01 sp035559535
+  0.00	1	0	269	46	P	181	    TA06_A
+  0.00	1	0	174	13	C	791	      DG-26_A
+  0.00	1	0	174	13	O	2867	        SM23-81
+  0.00	1	0	174	13	F	8521	          SM23-81
+  0.00	1	0	165	10	G	37058	            SM23-81
+  0.00	1	1	165	10	S	177498	              SM23-81 sp001304015
+  0.00	1	0	1683	518	P	145	    Margulisbacteria
+  0.00	1	0	507	197	C	623	      WOR-1
+  0.00	1	0	247	90	O	1950	        O2-12-FULL-45-9
+  0.00	1	0	98	37	F	6286	          XYB2-FULL-48-7
+  0.00	1	0	4	1	G	25664	            JALOPZ01
+  0.00	1	1	4	1	S	126284	              JALOPZ01 sp041650855
+  0.00	1	0	136	51	P	166	    RBG-13-66-14
+  0.00	1	0	89	30	C	758	      B26-G2
+  0.00	1	0	33	12	O	2782	        WVWN01
+  0.00	1	0	31	11	F	8354	          WVWN01
+  0.00	1	0	31	11	G	36477	            WVWN01
+  0.00	1	1	8	2	S	175443	              WVWN01 sp035529855
+  0.00	1	0	1718	601	P	141	    Latescibacterota
+  0.00	1	0	1235	449	C	615	      UBA2968
+  0.00	1	0	682	244	O	1925	        UBA8231
+  0.00	1	0	682	244	F	6247	          UBA8231
+  0.00	1	0	158	49	G	25578	            GCA-2693325
+  0.00	1	1	17	6	S	126144	              GCA-2693325 sp038128265
+  0.00	1	0	153	55	P	103	    JAAXVQ01
+  0.00	1	0	153	55	C	571	      JAAXVQ01
+  0.00	1	0	153	55	O	1865	        JAAXVQ01
+  0.00	1	0	153	55	F	6180	          JAAXVQ01
+  0.00	1	0	20	6	G	25425	            JBFLYH01
+  0.00	1	1	20	6	S	125851	              JBFLYH01 sp040756875
+  0.00	1	0	3327	1156	P	34	    Aquificota
+  0.00	1	0	3327	1156	C	317	      Aquificia
+  0.00	1	0	2914	995	O	1159	        Aquificales
+  0.00	1	0	1398	481	F	4078	          Aquificaceae
+  0.00	1	0	109	37	G	14079	            Hydrogenobaculum
+  0.00	1	1	19	9	S	66084	              Hydrogenobaculum sp002878215
+  0.00	1	0	921	288	P	50	    Bipolaricaulota
+  0.00	1	0	921	288	C	447	      Bipolaricaulia
+  0.00	1	0	233	93	O	1496	        Bipolaricaulales
+  0.00	1	0	233	93	F	5214	          Bipolaricaulaceae
+  0.00	1	0	9	3	G	21178	            T3SED10-47
+  0.00	1	1	9	3	S	110718	              T3SED10-47 sp003562845
+  0.00	1	0	1622	593	P	100	    Hydrogenedentota
+  0.00	1	0	1622	593	C	568	      Hydrogenedentia
+  0.00	1	0	1622	593	O	1862	        Hydrogenedentales
+  0.00	1	0	189	74	F	6172	          JAEUWI01
+  0.00	1	0	145	56	G	25382	            JAEUWI01
+  0.00	1	1	17	5	S	125776	              JAEUWI01 sp963977445
+  0.00	1	0	4016	1356	P	205	    WOR-3
+  0.00	1	0	498	172	C	840	      UBA3073
+  0.00	1	0	275	115	O	2986	        JACQXS01
+  0.00	1	0	124	51	F	8880	          JACQXS01
+  0.00	1	0	90	36	G	38134	            JAGMCN01
+  0.00	1	1	28	11	S	181590	              JAGMCN01 sp030605695
+  0.00	69	0	127553	35312	D	2	  Archaea
+  0.00	17	0	19343	6029	P	10	    Halobacteriota
+  0.00	9	0	6675	1568	C	228	      Halobacteria
+  0.00	9	0	6490	1547	O	881	        Halobacteriales
+  0.00	4	0	1329	389	F	3114	          Haloarculaceae
+  0.00	2	0	52	17	G	9246	            Halomarina
+  0.00	2	2	9	2	S	39128	              Halomarina pelagica
+  0.00	1	0	252	15	G	9245	            Haloglomus
+  0.00	1	1	225	5	S	39120	              Haloglomus irregulare
+  0.00	1	0	96	25	G	9250	            Halorientalis
+  0.00	1	1	31	6	S	39151	              Halorientalis pallida
+  0.00	3	0	2943	394	F	3118	          Natrialbaceae
+  0.00	1	0	41	21	G	9303	            Haloarchaeobius
+  0.00	1	1	7	4	S	39483	              Haloarchaeobius salinus
+  0.00	1	0	32	13	G	9320	            Natronobacterium
+  0.00	1	1	11	5	S	39568	              Natronobacterium texcoconense
+  0.00	1	1	10	6	G	9318	            Natribaculum
+  0.00	2	0	1340	424	F	3117	          Haloferacaceae
+  0.00	1	1	80	38	G	9280	            Haloferax
+  0.00	1	0	477	97	G	9293	            Halorubrum
+  0.00	1	1	3	2	S	39433	              Halorubrum sp001261915
+  0.00	4	0	6200	2194	C	234	      Methanosarcinia
+  0.00	3	0	1141	366	O	891	        Methanotrichales
+  0.00	3	0	1141	366	F	3147	          Methanotrichaceae
+  0.00	2	0	729	220	G	9441	            Methanothrix
+  0.00	1	1	12	7	S	40241	              Methanothrix sp002067365
+  0.00	1	1	155	6	S	40273	              Methanothrix sp041305465
+  0.00	1	1	43	20	G	9442	            Methanothrix_B
+  0.00	1	0	5023	1814	O	889	        Methanosarcinales
+  0.00	1	0	3518	1251	F	3145	          Methanosarcinaceae
+  0.00	1	0	820	296	G	9427	            Methanolobus
+  0.00	1	1	34	12	S	40158	              Methanolobus sp963665675
+  0.00	2	0	1175	452	C	226	      Archaeoglobi
+  0.00	2	0	1139	440	O	878	        Archaeoglobales
+  0.00	2	0	1098	428	F	3107	          Archaeoglobaceae
+  0.00	1	1	157	59	G	9222	            Geoglobus
+  0.00	1	0	91	29	G	9228	            WAPX01
+  0.00	1	1	23	7	S	38989	              WAPX01 sp026985525
+  0.00	2	0	3298	1221	C	232	      Methanomicrobia
+  0.00	2	0	3298	1221	O	886	        Methanomicrobiales
+  0.00	1	0	105	41	F	3136	          Methanofollaceae
+  0.00	1	0	105	41	G	9371	            Methanofollis
+  0.00	1	1	16	5	S	39788	              Methanofollis formosanus
+  0.00	1	0	1909	695	F	3138	          Methanospirillaceae
+  0.00	1	0	417	144	G	9394	            Methanospirillum
+  0.00	1	1	12	5	S	39953	              Methanospirillum sp963668475
+  0.00	15	0	24231	8385	P	23	    Thermoproteota
+  0.00	7	0	12379	4170	C	267	      Nitrososphaeria
+  0.00	7	0	11913	3973	O	1006	        Nitrososphaerales
+  0.00	5	0	5304	1761	F	3567	          Nitrosopumilaceae
+  0.00	2	1	557	231	G	10833	            Nitrosotalea
+  0.00	1	1	19	9	S	44514	              Nitrosotalea sp021325595
+  0.00	1	0	146	53	G	10816	            CSP1-1
+  0.00	1	1	11	6	S	44290	              CSP1-1 sp036481835
+  0.00	1	0	95	35	G	10818	            DRGT01
+  0.00	1	1	13	6	S	44301	              DRGT01 sp035685445
+  0.00	1	0	1870	648	G	10832	            Nitrosopumilus
+  0.00	1	1	17	6	S	44498	              Nitrosopumilus sp963662995
+  0.00	1	0	373	152	F	3570	          UBA183
+  0.00	1	0	72	28	G	10858	            BOG-1369
+  0.00	1	1	12	2	S	44781	              BOG-1369 sp021848045
+  0.00	1	0	5131	1708	F	3568	          Nitrososphaeraceae
+  0.00	1	0	273	99	G	10844	            JAFAQB01
+  0.00	1	1	38	16	S	44609	              JAFAQB01 sp036518375
+  0.00	5	0	4017	1382	C	271	      Thermoprotei_A
+  0.00	5	0	3877	1326	O	1016	        Sulfolobales
+  0.00	4	0	1446	467	F	3606	          Sulfolobaceae
+  0.00	2	0	12	5	G	11003	            JAPNVD01
+  0.00	2	2	12	5	S	45270	              JAPNVD01 sp026627305
+  0.00	2	0	262	100	G	11007	            Saccharolobus
+  0.00	2	2	25	8	S	45280	              Saccharolobus islandicus
+  0.00	1	0	350	117	F	3603	          Ignisphaeraceae
+  0.00	1	1	232	92	G	10976	            Ignisphaera
+  0.00	2	0	5123	1835	C	263	      Bathyarchaeia
+  0.00	1	0	136	47	O	990	        B24
+  0.00	1	0	87	25	F	3508	          B24
+  0.00	1	0	79	22	G	10636	            DTBU01
+  0.00	1	1	24	8	S	43817	              DTBU01 sp038870975
+  0.00	1	0	3594	1271	O	991	        Bathyarchaeales
+  0.00	1	0	2472	853	F	3515	          Bathycorpusculaceae
+  0.00	1	0	99	30	G	10669	            DRVP01
+  0.00	1	1	25	7	S	43923	              DRVP01 sp038817995
+  0.00	1	0	606	219	C	266	      Methanomethylicia
+  0.00	1	0	104	39	O	1002	        Nezhaarchaeales
+  0.00	1	0	66	24	F	3547	          WYZ-LMO8
+  0.00	1	0	44	20	G	10779	            WYZ-LMO8
+  0.00	1	1	10	3	S	44193	              WYZ-LMO8 sp004347965
+  0.00	14	0	37279	4844	P	22	    Thermoplasmatota
+  0.00	7	0	5790	2099	C	261	      Thermoplasmata
+  0.00	3	0	1470	527	O	979	        Methanomassiliicoccales
+  0.00	2	0	946	329	F	3478	          Methanomethylophilaceae
+  0.00	1	0	46	15	G	10537	            Methanarcanum
+  0.00	1	1	7	3	S	43218	              Methanarcanum hacksteinii
+  0.00	1	0	381	116	G	10542	            Methanoprimaticola
+  0.00	1	1	9	3	S	43299	              Methanoprimaticola sp017935945
+  0.00	1	0	97	35	F	3475	          JACIVX01
+  0.00	1	0	13	4	G	10523	            DYTM01
+  0.00	1	1	13	4	S	43180	              DYTM01 sp020725985
+  0.00	2	0	1733	585	O	983	        Thermoplasmatales
+  0.00	2	0	293	111	F	3491	          GCA-001856825
+  0.00	1	0	189	68	G	10575	            GCA-001856825
+  0.00	1	1	34	7	S	43470	              GCA-001856825 sp021792255
+  0.00	1	0	44	17	G	10576	            JAFMDN01
+  0.00	1	1	17	7	S	43483	              JAFMDN01 sp023256475
+  0.00	1	0	545	215	O	985	        UBA184
+  0.00	1	0	460	179	F	3497	          UBA184
+  0.00	1	0	336	123	G	10614	            UBA184
+  0.00	1	1	50	1	S	43693	              UBA184 sp030038895
+  0.00	1	0	88	28	O	986	        WALJ01
+  0.00	1	0	88	28	F	3498	          WALJ01
+  0.00	1	0	84	25	G	10616	            WALJ01
+  0.00	1	1	23	8	S	43758	              WALJ01 sp026986305
+  0.00	5	0	28647	1694	C	259	      Poseidoniia
+  0.00	5	0	28412	1609	O	968	        Poseidoniales
+  0.00	5	0	25899	720	F	3458	          Thalassarchaeaceae
+  0.00	1	0	233	73	G	10479	            MGIIb-N2
+  0.00	1	1	17	3	S	42930	              MGIIb-N2 sp002506875
+  0.00	1	0	144	51	G	10480	            MGIIb-O1
+  0.00	1	1	5	3	S	42960	              MGIIb-O1 sp12570u
+  0.00	1	0	237	78	G	10481	            MGIIb-O2
+  0.00	1	1	14	6	S	42982	              MGIIb-O2 sp964003245
+  0.00	1	0	24165	120	G	10483	            MGIIb-O5
+  0.00	1	1	8	2	S	43003	              MGIIb-O5 sp002504435
+  0.00	1	0	220	69	G	10484	            MGIIb-P
+  0.00	1	1	13	5	S	43016	              MGIIb-P sp002505685
+  0.00	1	0	2028	762	C	254	      E2
+  0.00	1	0	1425	522	O	954	        DHVEG-1
+  0.00	1	0	1332	493	F	3435	          DHVEG-1
+  0.00	1	0	137	34	G	10415	            M9B1D
+  0.00	1	1	86	10	S	42553	              M9B1D sp022866015
+  0.00	1	0	427	151	C	255	      EX4484-6
+  0.00	1	0	33	14	O	961	        JANQNL01
+  0.00	1	0	33	14	F	3448	          JANQNL01
+  0.00	1	0	33	14	G	10451	            JANQNL01
+  0.00	1	1	33	14	S	42643	              JANQNL01 sp028279585
+  0.00	7	0	9423	3488	P	6	    Asgardarchaeota
+  0.00	2	0	3148	1196	C	213	      Heimdallarchaeia
+  0.00	1	0	1837	706	O	860	        Heimdallarchaeales
+  0.00	1	0	499	194	F	3060	          Kariarchaeaceae
+  0.00	1	0	60	22	G	9105	            S139-21
+  0.00	1	1	60	22	S	38645	              S139-21 sp027077875
+  0.00	1	0	689	265	O	861	        Hodarchaeales
+  0.00	1	0	617	233	F	3061	          Hodarchaeaceae
+  0.00	1	0	617	233	G	9107	            Hodarchaeum
+  0.00	1	1	64	21	S	38660	              Hodarchaeum sp029856365
+  0.00	2	0	4029	1506	C	216	      Lokiarchaeia
+  0.00	2	0	3794	1408	O	866	        Sigynarchaeales
+  0.00	2	0	3170	1182	F	3073	          SOKP01
+  0.00	1	0	80	36	G	9129	            FT1-020
+  0.00	1	1	34	15	S	38717	              FT1-020 sp019057355
+  0.00	1	0	1261	410	G	9135	            Loki-b32
+  0.00	1	1	41	18	S	38744	              Loki-b32 sp036478875
+  0.00	1	0	93	40	C	212	      Baldrarchaeia
+  0.00	1	0	93	40	O	859	        Baldrarchaeales
+  0.00	1	0	84	35	F	3056	          DXJG01
+  0.00	1	0	84	35	G	9095	            DXJG01
+  0.00	1	1	38	16	S	38606	              DXJG01 sp016840485
+  0.00	1	0	235	72	C	219	      Sifarchaeia
+  0.00	1	0	204	64	O	869	        Borrarchaeales
+  0.00	1	0	204	64	F	3080	          Borrarchaeaceae
+  0.00	1	0	204	64	G	9150	            Borrarchaeum
+  0.00	1	1	84	26	S	38799	              Borrarchaeum weybense
+  0.00	1	0	1065	375	C	220	      Thorarchaeia
+  0.00	1	0	1065	375	O	871	        Thorarchaeales
+  0.00	1	0	1065	375	F	3082	          Thorarchaeaceae
+  0.00	1	0	244	83	G	9162	            SMTZ1-45
+  0.00	1	1	55	20	S	38828	              SMTZ1-45 sp001563335
+  0.00	6	0	15363	5513	P	19	    Nanobdellota
+  0.00	6	0	15363	5513	C	248	      Nanobdellia
+  0.00	4	0	7723	2744	O	944	        Woesearchaeales
+  0.00	1	0	51	21	F	3314	          B29-G15
+  0.00	1	0	51	21	G	10109	            B29-G15
+  0.00	1	1	24	6	S	42020	              B29-G15 sp003650585
+  0.00	1	0	38	10	F	3335	          GCA-2687795
+  0.00	1	0	38	10	G	10147	            GCA-2687795
+  0.00	1	1	38	10	S	42080	              GCA-2687795 sp030753365
+  0.00	1	0	217	80	F	3408	          UBA9642
+  0.00	1	0	137	60	G	10328	            UBA9642
+  0.00	1	1	33	14	S	42414	              UBA9642 sp12459u
+  0.00	1	0	276	110	F	3331	          DSVV01
+  0.00	1	0	55	24	G	10136	            JABHXF01
+  0.00	1	1	26	9	S	42056	              JABHXF01 sp018657385
+  0.00	2	0	4341	1630	O	938	        Pacearchaeales
+  0.00	2	0	4041	1507	F	3269	          GW2011-AR1
+  0.00	1	0	17	8	G	9832	            JAFCDB01
+  0.00	1	1	17	8	S	41532	              JAFCDB01 sp017609885
+  0.00	1	0	179	65	G	9798	            CABMGE01
+  0.00	1	1	40	18	S	41456	              CABMGE01 sp036169915
+  0.00	5	0	8689	2665	P	16	    Methanobacteriota
+  0.00	5	0	7881	2358	C	243	      Methanobacteria
+  0.00	5	0	7881	2358	O	912	        Methanobacteriales
+  0.00	5	0	7710	2299	F	3206	          Methanobacteriaceae
+  0.00	1	0	106	46	G	9567	            Methanarmilla
+  0.00	1	1	30	10	S	40580	              Methanarmilla sp900314605
+  0.00	1	0	1514	217	G	9568	            Methanobacterium
+  0.00	1	1	42	16	S	40603	              Methanobacterium sp963665055
+  0.00	1	0	473	197	G	9581	            Methanosphaera
+  0.00	1	1	42	15	S	40781	              Methanosphaera sp017431845
+  0.00	1	0	110	38	G	9579	            Methanoflexus
+  0.00	1	1	76	24	S	40768	              Methanoflexus mossambicus
+  0.00	1	0	1935	714	G	9578	            Methanocatella
+  0.00	1	1	19	6	S	40715	              Methanocatella sp024413395
+  0.00	2	0	3387	1145	P	18	    Micrarchaeota
+  0.00	2	0	3387	1145	C	247	      Micrarchaeia
+  0.00	1	0	1408	497	O	917	        Anstonellales
+  0.00	1	0	32	14	F	3224	          JAHKLY01
+  0.00	1	0	32	14	G	9655	            JAHKLY01
+  0.00	1	1	20	7	S	41101	              JAHKLY01 sp020854825
+  0.00	1	0	1353	438	O	928	        Micrarchaeales
+  0.00	1	0	786	234	F	3238	          CABMGC01
+  0.00	1	0	10	5	G	9689	            JAJYIA01
+  0.00	1	1	10	5	S	41163	              JAJYIA01 sp021796295
+  0.00	1	0	2335	645	P	13	    Iainarchaeota
+  0.00	1	0	2335	645	C	239	      Iainarchaeia
+  0.00	1	0	2040	525	O	903	        Iainarchaeales
+  0.00	1	0	35	16	F	3172	          0-14-0-20-34-12
+  0.00	1	0	18	9	G	9495	            0-14-0-20-34-12
+  0.00	1	1	12	6	S	40416	              0-14-0-20-34-12 sp038046645
+  0.00	1	0	499	182	P	15	    Korarchaeota
+  0.00	1	0	398	147	C	242	      Korarchaeia
+  0.00	1	0	356	133	O	911	        Korarchaeales
+  0.00	1	0	304	112	F	3203	          Korarchaeaceae
+  0.00	1	0	128	47	G	9560	            WALU01
+  0.00	1	1	14	8	S	40561	              WALU01 sp027491785
+  0.00	1	0	1812	624	P	17	    Methanobacteriota_B
+  0.00	1	0	1812	624	C	246	      Thermococci
+  0.00	1	0	1141	443	O	916	        Thermococcales
+  0.00	1	0	1141	443	F	3216	          Thermococcaceae
+  0.00	1	0	151	58	G	9604	            Pyrococcus
+  0.00	1	1	33	12	S	40893	              Pyrococcus sp000211475

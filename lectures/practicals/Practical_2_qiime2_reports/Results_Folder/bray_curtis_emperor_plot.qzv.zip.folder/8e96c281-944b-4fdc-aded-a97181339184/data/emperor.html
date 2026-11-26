@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Emperor</title>
+    <!-- core dependencies that are otherwise included via the jupyter notebook -->
+<script src="./vendor/js/require-2.1.22.min.js"></script>
+<script src="./vendor/js/jquery-2.1.4.min.js"></script>
+    <meta charset="utf-8">
+
+    <script type="text/javascript">
+
+if ($("#emperor-css").length == 0){{
+    $("head").append([
+
+        '<link id="emperor-css" rel="stylesheet" type="text/css" href="./css/emperor.css">',
+        '<link rel="stylesheet" type="text/css" href="./vendor/css/jquery-ui.min.css">',
+        '<link rel="stylesheet" type="text/css" href="./vendor/css/slick.grid.min.css">',
+        '<link rel="stylesheet" type="text/css" href="./vendor/css/spectrum.min.css">',
+        '<link rel="stylesheet" type="text/css" href="./vendor/css/chosen.min.css">',
+        '<link rel="stylesheet" type="text/css" href="./vendor/css/jquery.contextMenu.min.css">'
+    ]);
+}}
+</script>
+
+
+    <style>
+      #emperor-notebook-0x9f9b3084 {
+        height:100vh !important;
+        padding: 0px !important;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+        border: 0;
+        outline: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id='emperor-notebook-0x9f9b3084' style="position: relative; width:100%; height:500px;">
+  <div class='loading' style="position: absolute;top: 50%;left: 50%;margin-left: -229px; margin-top: -59px; z-index: 10000;height:118px;width:458px;padding:0px"><img src='./img/emperor.png' alt='Emperor resources missing. Expected them to be found in .'></div>
+</div>
+</div>
+    <script type="text/javascript">
+    // When running in the Jupyter notebook we've encountered version conflicts
+// with some dependencies. So instead of polluting the global require context,
+// we define a new context.
+var emperorRequire = require.config({
+'context': 'emperor',
+// the left side is the module name, and the right side is the path
+// relative to the baseUrl attribute, do NOT include the .js extension
+'paths': {
+  /* jQuery */
+  'jquery': './vendor/js/jquery-2.1.4.min',
+  'jqueryui': './vendor/js/jquery-ui.min',
+  'jquery_drag': './vendor/js/jquery.event.drag-2.2.min',
+
+  /* jQuery plugins */
+  'chosen': './vendor/js/chosen.jquery.min',
+  'spectrum': './vendor/js/spectrum.min',
+  'position': './vendor/js/jquery.ui.position.min',
+  'contextmenu': './vendor/js/jquery.contextMenu.min',
+
+  /* other libraries */
+  'underscore': './vendor/js/underscore-min',
+  'chroma': './vendor/js/chroma.min',
+  'filesaver': './vendor/js/FileSaver.min',
+  'blob': './vendor/js/Blob',
+  'canvastoblob': './vendor/js/canvas-toBlob',
+  'd3': './vendor/js/d3.min',
+
+  /* THREE.js and plugins */
+  'three': './vendor/js/three.min',
+  'orbitcontrols': './vendor/js/three.js-plugins/OrbitControls',
+  'projector': './vendor/js/three.js-plugins/Projector',
+  'svgrenderer': './vendor/js/three.js-plugins/SVGRenderer',
+  'canvasrenderer': './vendor/js/three.js-plugins/CanvasRenderer',
+  'selectionbox': './vendor/js/three.js-plugins/SelectionBox',
+  'selectionhelper': './vendor/js/three.js-plugins/SelectionHelper',
+
+  /* SlickGrid */
+  'slickcore': './vendor/js/slick.core.min',
+  'slickgrid': './vendor/js/slick.grid.min',
+  'slickformatters': './vendor/js/slick.editors.min',
+  'slickeditors': './vendor/js/slick.formatters.min',
+  'slickdataview': './vendor/js/slick.dataview.min',
+
+  /* Emperor's objects */
+  'util': './js/util',
+  'model': './js/model',
+  'multi-model': './js/multi-model',
+  'view': './js/view',
+  'controller': './js/controller',
+  'draw': './js/draw',
+  'scene3d': './js/sceneplotview3d',
+  'shapes': './js/shapes',
+  'animationdirector': './js/animate',
+  'trajectory': './js/trajectory',
+  'uistate': './js/ui-state',
+
+  /* controllers */
+  'abcviewcontroller': './js/abc-view-controller',
+  'viewcontroller': './js/view-controller',
+  'colorviewcontroller': './js/color-view-controller',
+  'visibilitycontroller': './js/visibility-controller',
+  'opacityviewcontroller': './js/opacity-view-controller',
+  'scaleviewcontroller': './js/scale-view-controller',
+  'shapecontroller': './js/shape-controller',
+  'axescontroller': './js/axes-controller',
+  'animationscontroller': './js/animations-controller',
+
+  /* editors */
+  'shape-editor': './js/shape-editor',
+  'color-editor': './js/color-editor',
+  'scale-editor': './js/scale-editor'
+
+},
+/*
+   Libraries that are not AMD compatible need shim to declare their
+   dependencies.
+ */
+'shim': {
+  'jquery_drag': {
+    'deps': ['jquery', 'jqueryui']
+  },
+  'chosen': {
+    'deps': ['jquery'],
+    'exports': 'jQuery.fn.chosen'
+  },
+  'contextmenu' : {
+    'deps': ['jquery', 'jqueryui', 'position']
+  },
+  'filesaver' : {
+    'deps': ['blob']
+  },
+  'canvastoblob' : {
+    'deps': ['blob']
+  },
+  'slickcore': ['jqueryui'],
+  'slickgrid': ['slickcore', 'jquery_drag', 'slickformatters', 'slickeditors',
+                'slickdataview']
+}
+});
+
+emperorRequire(
+["jquery", "model", "controller"],
+function($, model, EmperorController) {
+  var DecompositionModel = model.DecompositionModel;
+
+  var div = $('#emperor-notebook-0x9f9b3084');
+
+  var data = {"info": null, "plot": {"decomposition": {"axes_names": [0, 1, 2, 3, 4], "ci": null, "coordinates": [[-0.9543357554236597, 0.1662232608871681, 0.5836413211402499, 0.052450685329886275, -0.03547398344275441], [-1.0, 0.1972137224801216, -0.45737324051365186, 0.013809560458841104, -0.016387048455501863], [-0.9957561270143293, 0.20315015364473887, -0.5629615379398472, 0.018445200289778356, -0.013546607923540874], [-0.9699069253463337, 0.19316698610389996, -0.5344848730911951, 0.011536993949927887, -0.006807210332430479], [-0.9723012469963742, 0.19297973564196083, -0.566382187147911, 0.012621208933501259, -0.004653752698295711], [-0.9210309196947564, 0.1646550718694244, 0.7159386710621836, 0.04708665806386538, -0.026747262895177606], [-0.9373039616120529, 0.168554297532799, 0.7003561016674477, 0.046925222414335485, -0.024430373339801074], [-0.8365360220301999, 0.14515485653117663, 0.763780323699524, 0.026755934391075344, -0.023559934366008048], [0.19798778962799574, -0.697233455934039, 0.0010704136756352215, -0.5556694896158997, -0.41830265998505084], [0.3235227372315469, -0.7006799644194763, -0.013651701120970456, 0.030468194730253514, -0.2996791627589299], [0.051626580961839835, -0.5068763647884713, 0.04582220494450792, -0.2926884425258342, 0.7230662410499996], [0.05223751457942713, -0.49901287267960076, 0.03955896975969984, -0.3465061348531607, 0.5884060206369546], [0.6154171858579411, 0.6339617975436926, -0.0075614763630835425, 0.009840090650131358, 0.10148424176798364], [0.25455489801127323, -0.714985185095387, -0.07446313591231611, 0.27593632998481865, 0.17005177796967907], [0.3317609605830696, -0.6999143029411178, -0.008785039497111196, 0.2726131696564549, 0.16259905473357786], [0.23912238578236192, -0.3588264537202549, -0.017229545419502303, 0.5701008513105372, -0.335433767512216], [0.11269287752986386, -0.6718823960116347, -0.0027033981036955167, -0.6734646551922693, -0.4603556293554096], [0.3031434637445329, -0.7061085854189799, -0.009276139204086282, -0.04277026858547885, -0.29808944979884094], [-0.9508040125098542, 0.19586459116792043, -0.513072291230942, 0.0023491779413674814, -0.016094216303256453], [0.3647690446515034, -0.6735222162931263, -0.02250437960589267, 0.2860907257824045, 0.16442996269456722], [0.35529496267241917, -0.4086797336769498, -0.026799684286733797, 0.6087313730632463, -0.2520994542478887], [0.21030391476566782, -0.7413508834162834, -0.024156675983563147, -0.044122064955229745, 0.3564554560019889], [0.5915669233177739, 0.5157826947382651, 0.009833610208757209, -0.05609636846890485, -0.09809805800654846], [0.5509512624235116, 0.5801552862941675, 0.0032286937056233904, -0.15061446822539437, -0.15731701172146836], [0.5001147669393057, 0.5746132642183354, 0.008914850840719142, -0.18666380389418016, -0.04511901085898683], [0.6172595921539158, 0.5549167896458661, -0.00518305851411627, -0.07691427131702629, -0.1912060677376581], [0.5676764207822099, 0.637366747378941, 0.005850467094234783, -0.19979139960529793, -0.050364882128254185], [0.6091581327612171, 0.6340942299030586, -0.01792900568965526, 0.03119575945769938, 0.1138568811235797], [0.5169194352286486, 0.5998029184839397, 0.001520014417714183, 0.04076402994890028, 0.22872037748008317], [0.6107028803383205, 0.5615555683244524, -0.007762139788366915, 0.11400004594429096, 0.1124591840493755], [0.5611912406832187, 0.45986044200538767, -0.007236132803658694, 0.1535801549373553, 0.0522363463602343]], "edges": [], "percents_explained": [32.57377297733932, 22.30528765504525, 8.890438554427895, 5.478184417286269, 5.305793194304284], "sample_ids": ["L1S105", "L1S140", "L1S208", "L1S257", "L1S281", "L1S57", "L1S76", "L1S8", "L2S155", "L2S175", "L2S204", "L2S222", "L2S240", "L2S309", "L2S357", "L2S382", "L3S294", "L3S313", "L3S378", "L4S112", "L4S137", "L4S63", "L5S104", "L5S155", "L5S174", "L5S203", "L5S222", "L5S240", "L6S20", "L6S68", "L6S93"]}, "metadata": [["L1S105", "gut"], ["L1S140", "gut"], ["L1S208", "gut"], ["L1S257", "gut"], ["L1S281", "gut"], ["L1S57", "gut"], ["L1S76", "gut"], ["L1S8", "gut"], ["L2S155", "left_palm"], ["L2S175", "left_palm"], ["L2S204", "left_palm"], ["L2S222", "left_palm"], ["L2S240", "left_palm"], ["L2S309", "left_palm"], ["L2S357", "left_palm"], ["L2S382", "left_palm"], ["L3S294", "right_palm"], ["L3S313", "right_palm"], ["L3S378", "right_palm"], ["L4S112", "right_palm"], ["L4S137", "right_palm"], ["L4S63", "right_palm"], ["L5S104", "tongue"], ["L5S155", "tongue"], ["L5S174", "tongue"], ["L5S203", "tongue"], ["L5S222", "tongue"], ["L5S240", "tongue"], ["L6S20", "tongue"], ["L6S68", "tongue"], ["L6S93", "tongue"]], "metadata_headers": ["SampleID", "Group"], "settings": {}, "type": "scatter"}};
+
+  var plot, biplot = null, ec;
+
+  function init() {
+    // Initialize the DecompositionModel for the scatter plot, and optionally
+    // add one for the biplot arrows
+    plot = new DecompositionModel(data.plot.decomposition,
+                                  data.plot.metadata_headers,
+                                  data.plot.metadata,
+                                  data.plot.type);
+
+    if (data.biplot) {
+      biplot = new DecompositionModel(data.biplot.decomposition,
+                                      data.biplot.metadata_headers,
+                                      data.biplot.metadata,
+                                      data.biplot.type);
+    }
+
+    ec = new EmperorController(plot, biplot, "emperor-notebook-0x9f9b3084", undefined,
+                               data.info);
+  }
+
+  function animate() {
+    requestAnimationFrame(animate);
+    ec.render();
+  }
+  $(window).resize(function() {
+    ec.resize(div.innerWidth(), div.innerHeight());
+  });
+
+  $(function(){
+    init();
+    animate();
+
+    ec.ready = function () {
+      // any other code that needs to be executed when emperor is loaded should
+      // go here
+      ec.loadConfig(data.plot.settings);
+
+      // sets up generic callbacks for 3rd party consumers
+      var plotView = ec.sceneViews[0];
+      /*__custom_on_ready_code__*/
+      
+    }
+  });
+
+}); // END REQUIRE.JS block
+    </script>
+  </body>
+</html>

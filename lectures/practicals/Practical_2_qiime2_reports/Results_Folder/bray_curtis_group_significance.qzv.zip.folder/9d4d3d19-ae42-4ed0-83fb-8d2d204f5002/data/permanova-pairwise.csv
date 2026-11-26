@@ -1,0 +1,7 @@
+Group 1,Group 2,Sample size,Permutations,pseudo-F,p-value,q-value
+gut,left_palm,16,999,9.31487540125673,0.001,0.002
+gut,right_palm,14,999,6.738136145221801,0.002,0.0024
+gut,tongue,17,999,21.07267641572405,0.001,0.002
+left_palm,right_palm,14,999,0.5600753482802846,0.977,0.977
+left_palm,tongue,17,999,7.135577825298116,0.001,0.002
+right_palm,tongue,15,999,7.979995136118232,0.002,0.0024
