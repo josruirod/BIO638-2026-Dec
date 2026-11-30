@@ -1,0 +1,48 @@
+ 98.46	43561	43561	0	0	U	0	unclassified
+  1.54	682	0	39644	9633	R	1	root
+  1.54	682	0	39644	9633	R1	131567	  cellular organisms
+  1.27	562	0	32611	8095	D	2759	    Eukaryota
+  1.27	562	0	32611	8095	K	33208	      Metazoa
+  1.27	562	0	32611	8095	P	7711	        Chordata
+  1.27	562	0	32611	8095	C	40674	          Mammalia
+  1.27	562	0	32611	8095	O	9443	            Primates
+  1.27	562	0	32611	8095	F	9604	              Hominidae
+  1.27	562	0	32611	8095	G	9605	                Homo
+  1.27	562	562	32611	8095	S	9606	                  Homo sapiens
+  0.27	120	0	7033	1615	D	2	    Bacteria
+  0.17	77	4	3444	627	P	1224	      Pseudomonadota
+  0.10	46	1	2845	462	C	1236	        Gammaproteobacteria
+  0.10	43	0	2824	454	O	72274	          Pseudomonadales
+  0.10	43	0	2824	454	F	135621	            Pseudomonadaceae
+  0.10	43	0	2824	454	G	286	              Pseudomonas
+  0.10	43	43	2824	454	S	287	                Pseudomonas aeruginosa
+  0.00	2	0	16	5	O	91347	          Enterobacterales
+  0.00	2	0	16	5	F	543	            Enterobacteriaceae
+  0.00	2	0	16	5	G	561	              Escherichia
+  0.00	2	2	16	5	S	562	                Escherichia coli
+  0.04	18	0	440	121	C	28216	        Betaproteobacteria
+  0.04	18	0	440	121	O	80840	          Burkholderiales
+  0.04	18	0	440	121	F	119060	            Burkholderiaceae
+  0.04	18	0	440	121	G	48736	              Ralstonia
+  0.04	18	18	440	121	S	329	                Ralstonia pickettii
+  0.02	9	0	125	38	C	28211	        Alphaproteobacteria
+  0.02	9	0	125	38	O	356	          Hyphomicrobiales
+  0.02	9	0	125	38	F	41294	            Nitrobacteraceae
+  0.02	9	0	125	38	G	374	              Bradyrhizobium
+  0.02	9	9	125	38	S	384	                Bradyrhizobium diazoefficiens
+  0.09	40	0	3392	951	P	201174	      Actinomycetota
+  0.09	40	0	3392	951	C	1760	        Actinomycetes
+  0.09	40	0	3392	951	O	85009	          Propionibacteriales
+  0.09	40	0	3392	951	F	31957	            Propionibacteriaceae
+  0.09	40	0	3392	951	G	1912216	              Cutibacterium
+  0.09	40	40	3392	951	S	1747	                Cutibacterium acnes
+  0.01	3	0	159	52	P	1239	      Bacillota
+  0.01	3	0	159	52	C	91061	        Bacilli
+  0.00	2	0	25	7	O	186826	          Lactobacillales
+  0.00	2	0	25	7	F	1300	            Streptococcaceae
+  0.00	2	1	25	7	G	1301	              Streptococcus
+  0.00	1	1	15	4	S	28037	                Streptococcus mitis
+  0.00	1	0	131	44	O	1385	          Bacillales
+  0.00	1	0	131	44	F	90964	            Staphylococcaceae
+  0.00	1	0	131	44	G	1279	              Staphylococcus
+  0.00	1	1	131	44	S	1282	                Staphylococcus epidermidis

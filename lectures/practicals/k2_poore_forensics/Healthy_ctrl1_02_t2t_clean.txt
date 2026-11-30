@@ -1,0 +1,33 @@
+ 97.88	61327	61327	0	0	U	0	unclassified
+  2.12	1329	0	113815	16494	R	1	root
+  2.12	1329	0	113815	16494	R1	131567	  cellular organisms
+  1.96	1225	0	103736	14782	D	2759	    Eukaryota
+  1.96	1225	0	103736	14782	K	33208	      Metazoa
+  1.96	1225	0	103736	14782	P	7711	        Chordata
+  1.96	1225	0	103736	14782	C	40674	          Mammalia
+  1.96	1225	0	103736	14782	O	9443	            Primates
+  1.96	1225	0	103736	14782	F	9604	              Hominidae
+  1.96	1225	0	103736	14782	G	9605	                Homo
+  1.96	1225	1225	103736	14782	S	9606	                  Homo sapiens
+  0.17	104	3	10079	1693	D	2	    Bacteria
+  0.11	69	5	7146	1073	P	1224	      Pseudomonadota
+  0.08	52	0	5395	789	C	1236	        Gammaproteobacteria
+  0.07	44	0	4730	695	O	72274	          Pseudomonadales
+  0.07	44	0	4730	695	F	135621	            Pseudomonadaceae
+  0.07	44	0	4730	695	G	286	              Pseudomonas
+  0.07	44	44	4730	695	S	287	                Pseudomonas aeruginosa
+  0.01	8	0	634	89	O	91347	          Enterobacterales
+  0.01	8	0	634	89	F	543	            Enterobacteriaceae
+  0.01	8	0	634	89	G	561	              Escherichia
+  0.01	8	8	634	89	S	562	                Escherichia coli
+  0.02	12	0	1462	227	C	28216	        Betaproteobacteria
+  0.02	12	0	1462	227	O	80840	          Burkholderiales
+  0.02	12	0	1462	227	F	119060	            Burkholderiaceae
+  0.02	12	0	1462	227	G	48736	              Ralstonia
+  0.02	12	12	1462	227	S	329	                Ralstonia pickettii
+  0.05	32	0	2815	554	P	201174	      Actinomycetota
+  0.05	32	0	2815	554	C	1760	        Actinomycetes
+  0.05	32	0	2815	554	O	85009	          Propionibacteriales
+  0.05	32	0	2815	554	F	31957	            Propionibacteriaceae
+  0.05	32	0	2815	554	G	1912216	              Cutibacterium
+  0.05	32	32	2815	554	S	1747	                Cutibacterium acnes

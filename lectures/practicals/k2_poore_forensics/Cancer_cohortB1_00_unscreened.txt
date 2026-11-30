@@ -1,0 +1,36 @@
+ 99.57	29775	29775	0	0	U	0	unclassified
+  0.43	129	0	6148	1479	R	1	root
+  0.43	129	0	6148	1479	R1	131567	  cellular organisms
+  0.43	129	0	6148	1479	D	2	    Bacteria
+  0.26	78	1	3090	665	P	1224	      Pseudomonadota
+  0.13	39	0	2577	536	C	1236	        Gammaproteobacteria
+  0.12	37	0	2437	516	O	72274	          Pseudomonadales
+  0.12	37	0	2437	516	F	135621	            Pseudomonadaceae
+  0.12	37	0	2437	516	G	286	              Pseudomonas
+  0.12	37	37	2437	516	S	287	                Pseudomonas aeruginosa
+  0.01	2	0	9	4	O	91347	          Enterobacterales
+  0.01	2	0	9	4	F	543	            Enterobacteriaceae
+  0.01	2	0	9	4	G	561	              Escherichia
+  0.01	2	2	9	4	S	562	                Escherichia coli
+  0.08	24	0	286	71	C	28216	        Betaproteobacteria
+  0.08	24	0	286	71	O	80840	          Burkholderiales
+  0.08	24	0	286	71	F	119060	            Burkholderiaceae
+  0.08	24	0	286	71	G	48736	              Ralstonia
+  0.08	24	24	286	71	S	329	                Ralstonia pickettii
+  0.05	14	0	157	41	C	28211	        Alphaproteobacteria
+  0.05	14	0	157	41	O	356	          Hyphomicrobiales
+  0.05	14	0	157	41	F	41294	            Nitrobacteraceae
+  0.05	14	0	157	41	G	374	              Bradyrhizobium
+  0.05	14	14	157	41	S	384	                Bradyrhizobium diazoefficiens
+  0.10	31	0	2646	752	P	201174	      Actinomycetota
+  0.10	31	0	2646	752	C	1760	        Actinomycetes
+  0.10	31	0	2646	752	O	85009	          Propionibacteriales
+  0.10	31	0	2646	752	F	31957	            Propionibacteriaceae
+  0.10	31	0	2646	752	G	1912216	              Cutibacterium
+  0.10	31	31	2646	752	S	1747	                Cutibacterium acnes
+  0.07	20	0	396	90	P	1239	      Bacillota
+  0.07	20	0	396	90	C	91061	        Bacilli
+  0.07	20	0	390	88	O	186826	          Lactobacillales
+  0.07	20	0	390	88	F	1300	            Streptococcaceae
+  0.07	20	0	390	88	G	1301	              Streptococcus
+  0.07	20	20	390	88	S	1313	                Streptococcus pneumoniae

@@ -1,0 +1,38 @@
+ 99.10	29634	29634	0	0	U	0	unclassified
+  0.90	270	0	16452	4123	R	1	root
+  0.90	270	0	16452	4123	R1	131567	  cellular organisms
+  0.54	161	0	10694	2837	D	2759	    Eukaryota
+  0.54	161	0	10694	2837	K	33208	      Metazoa
+  0.54	161	0	10694	2837	P	7711	        Chordata
+  0.54	161	0	10694	2837	C	40674	          Mammalia
+  0.54	161	0	10694	2837	O	9443	            Primates
+  0.54	161	0	10694	2837	F	9604	              Hominidae
+  0.54	161	0	10694	2837	G	9605	                Homo
+  0.54	161	161	10694	2837	S	9606	                  Homo sapiens
+  0.36	109	0	5758	1402	D	2	    Bacteria
+  0.26	78	1	3090	665	P	1224	      Pseudomonadota
+  0.13	39	0	2577	536	C	1236	        Gammaproteobacteria
+  0.12	37	0	2437	516	O	72274	          Pseudomonadales
+  0.12	37	0	2437	516	F	135621	            Pseudomonadaceae
+  0.12	37	0	2437	516	G	286	              Pseudomonas
+  0.12	37	37	2437	516	S	287	                Pseudomonas aeruginosa
+  0.01	2	0	9	4	O	91347	          Enterobacterales
+  0.01	2	0	9	4	F	543	            Enterobacteriaceae
+  0.01	2	0	9	4	G	561	              Escherichia
+  0.01	2	2	9	4	S	562	                Escherichia coli
+  0.08	24	0	286	71	C	28216	        Betaproteobacteria
+  0.08	24	0	286	71	O	80840	          Burkholderiales
+  0.08	24	0	286	71	F	119060	            Burkholderiaceae
+  0.08	24	0	286	71	G	48736	              Ralstonia
+  0.08	24	24	286	71	S	329	                Ralstonia pickettii
+  0.05	14	0	157	41	C	28211	        Alphaproteobacteria
+  0.05	14	0	157	41	O	356	          Hyphomicrobiales
+  0.05	14	0	157	41	F	41294	            Nitrobacteraceae
+  0.05	14	0	157	41	G	374	              Bradyrhizobium
+  0.05	14	14	157	41	S	384	                Bradyrhizobium diazoefficiens
+  0.10	31	0	2646	752	P	201174	      Actinomycetota
+  0.10	31	0	2646	752	C	1760	        Actinomycetes
+  0.10	31	0	2646	752	O	85009	          Propionibacteriales
+  0.10	31	0	2646	752	F	31957	            Propionibacteriaceae
+  0.10	31	0	2646	752	G	1912216	              Cutibacterium
+  0.10	31	31	2646	752	S	1747	                Cutibacterium acnes

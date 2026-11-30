@@ -1,0 +1,41 @@
+ 99.62	44077	44077	0	0	U	0	unclassified
+  0.38	166	0	8139	1803	R	1	root
+  0.38	166	0	8139	1803	R1	131567	  cellular organisms
+  0.38	166	0	8139	1803	D	2	    Bacteria
+  0.17	77	4	3444	627	P	1224	      Pseudomonadota
+  0.10	46	1	2845	462	C	1236	        Gammaproteobacteria
+  0.10	43	0	2824	454	O	72274	          Pseudomonadales
+  0.10	43	0	2824	454	F	135621	            Pseudomonadaceae
+  0.10	43	0	2824	454	G	286	              Pseudomonas
+  0.10	43	43	2824	454	S	287	                Pseudomonas aeruginosa
+  0.00	2	0	16	5	O	91347	          Enterobacterales
+  0.00	2	0	16	5	F	543	            Enterobacteriaceae
+  0.00	2	0	16	5	G	561	              Escherichia
+  0.00	2	2	16	5	S	562	                Escherichia coli
+  0.04	18	0	440	121	C	28216	        Betaproteobacteria
+  0.04	18	0	440	121	O	80840	          Burkholderiales
+  0.04	18	0	440	121	F	119060	            Burkholderiaceae
+  0.04	18	0	440	121	G	48736	              Ralstonia
+  0.04	18	18	440	121	S	329	                Ralstonia pickettii
+  0.02	9	0	125	38	C	28211	        Alphaproteobacteria
+  0.02	9	0	125	38	O	356	          Hyphomicrobiales
+  0.02	9	0	125	38	F	41294	            Nitrobacteraceae
+  0.02	9	0	125	38	G	374	              Bradyrhizobium
+  0.02	9	9	125	38	S	384	                Bradyrhizobium diazoefficiens
+  0.11	49	0	1265	236	P	1239	      Bacillota
+  0.11	49	0	1265	236	C	91061	        Bacilli
+  0.11	48	0	1131	191	O	186826	          Lactobacillales
+  0.11	48	0	1131	191	F	1300	            Streptococcaceae
+  0.11	48	0	1131	191	G	1301	              Streptococcus
+  0.11	47	47	1106	184	S	1313	                Streptococcus pneumoniae
+  0.00	1	1	15	4	S	28037	                Streptococcus mitis
+  0.00	1	0	131	44	O	1385	          Bacillales
+  0.00	1	0	131	44	F	90964	            Staphylococcaceae
+  0.00	1	0	131	44	G	1279	              Staphylococcus
+  0.00	1	1	131	44	S	1282	                Staphylococcus epidermidis
+  0.09	40	0	3392	951	P	201174	      Actinomycetota
+  0.09	40	0	3392	951	C	1760	        Actinomycetes
+  0.09	40	0	3392	951	O	85009	          Propionibacteriales
+  0.09	40	0	3392	951	F	31957	            Propionibacteriaceae
+  0.09	40	0	3392	951	G	1912216	              Cutibacterium
+  0.09	40	40	3392	951	S	1747	                Cutibacterium acnes

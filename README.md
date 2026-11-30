@@ -56,6 +56,17 @@ We analyse human microbiome samples across four body sites (*gut, tongue, left p
 
 ---
 
+### 3. Short-Read (`Illumina V3–V4`) vs. Long-Read (`Oxford Nanopore V1–V9`) 16S Benchmarking (`Practical 2C`)
+
+Directly connecting to your Days 1–2 wet-lab Illumina and Oxford Nanopore sequencing runs, we benchmark partial `V3–V4` (`2×300 bp`) against full-length `V1–V9` (`~1,500 bp`) 16S amplicons sequenced from the **exact same reference standards** (`ZymoBIOMICS D6300` 8-species mock, `ZymoGutStd D6331`, and `HumanFecalRef`) using `vsearch`, `minimap2`, and **[Emu](https://github.com/treangenlab/emu)** (Curry et al., *Nature Methods* 2022):
+
+- **Slides:** **[Practical 2C — Short vs. Long 16S Slides (`.pptx`)](lectures/practicals/Practical_2C_16S_Short_vs_Long.pptx)** | **Worksheet:** **[Practical 2C Worksheet](worksheets/Practical_2C_16S_Short_vs_Long_Worksheet.md)**
+- **Interactive Benchmark in Google Colab:**  
+  [![Open 16S Short vs Long Benchmark in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/josruirod/BIO638-2026-Dec/blob/main/notebooks/04_16S_Short_vs_Long_Reads_Benchmark.ipynb)
+- **Benchmark Data & Pre-Computed `Emu` Tables:** **[`data/16s_short_vs_long/`](data/16s_short_vs_long/)** *(tip: you can also upload `emu_results/*_rel-abundance.tsv` directly into [exploreMetaTax](https://shiny-public.fgcz.uzh.ch/app/exploreMetaTax) under `Emu`!)*
+
+---
+
 ## Day 4 (Dry-Lab Day 2): Assembly-Based Shotgun Metagenomics (`Metagenome-Atlas`)
 
 Follow **[Practical 3 — Metagenome-Atlas Slides](lectures/practicals/Practical_3_MetagenomeAtlas.pdf)**.
@@ -100,7 +111,18 @@ Once connected to your assigned compute node and scratch folder, your prompt wil
 
 ---
 
-### 2. Metatranscriptomics (`SAMSA2` Bacterial Vaginosis Case Study)
+### 2. Forensic Metagenomics Capstone: Re-Analyzing the Retracted Cancer Microbiome Study (`Practical 4C`)
+
+How can subtle host-filtering omissions, contaminated reference genomes, and supervised batch normalization create an illusory "pan-cancer microbiome"? We perform a hands-on forensic re-analysis of **Poore et al. (*Nature* 2020, retracted June 2024)** and **Gihawi, Ge, Lu, ..., Pertea & Salzberg (*mBio* 2023)**:
+
+- **Slides:** **[Practical 4C — Cancer Microbiome Forensics Slides (`.pptx`)](lectures/practicals/Practical_4C_Poore_Forensics.pptx)** | **Worksheet:** **[Practical 4C Worksheet](worksheets/Practical_4C_Poore_Forensics_Worksheet.md)**
+- **Part 1 (15 min — Plasma `cfDNA` Minimizer Forensics in `exploreMetaTax`):** Download the 18 Kraken2 8-column reports in **[`lectures/practicals/k2_poore_forensics/`](lectures/practicals/k2_poore_forensics/)** (6 real Poore et al. `"hg19-filtered"` plasma cfDNA samples classified against `00_unscreened` vs. `00_t2t_clean` & `02_t2t_clean` with Human `T2T-CHM13v2.0`) and inspect them in **[exploreMetaTax](https://shiny-public.fgcz.uzh.ch/app/exploreMetaTax)**.
+- **Part 2 (20 min — Matched TCGA Tumor & `Voom-SNM` Detective Workbook in Colab):**  
+  [![Open Cancer Microbiome Forensics in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/josruirod/BIO638-2026-Dec/blob/main/notebooks/05_Poore_Cancer_Microbiome_Forensics.ipynb)
+
+---
+
+### 3. Metatranscriptomics (`SAMSA2` Bacterial Vaginosis Case Study)
 - Slides: **[Practical 5 — SAMSA2](lectures/practicals/Practical_5_Samsa2.pdf)**
 - Run `PostSamsa2AnalysisApp` on SUSHI and discuss the biological questions below:
   1. Is species and functional diversity (richness & evenness) higher before or after metronidazole therapy, and do responders and non-responders show the same trajectory?

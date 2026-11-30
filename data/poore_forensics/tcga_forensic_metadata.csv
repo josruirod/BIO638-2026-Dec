@@ -1,0 +1,176 @@
+Sample,investigation,disease_type,primary_site,sample_type,experimental_strategy,reference_genome,data_submitting_center_label
+s105,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s107,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s109,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s111,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s112,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s114,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s123,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s124,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s126,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s128,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s131,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s132,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s137,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s138,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s139,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s140,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s142,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s143,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s145,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s153,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s15482,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Solid Tissue Normal,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s15483,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s15484,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s15485,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s15486,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s15487,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s15488,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s15490,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s15491,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s15492,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,GRCh37-lite,Baylor College of Medicine
+s15494,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s15495,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s15496,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s15497,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s15498,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s15499,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,GRCh37-lite,Baylor College of Medicine
+s15500,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,GRCh37-lite,Baylor College of Medicine
+s15501,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s15502,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s15503,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,GRCh37-lite,Baylor College of Medicine
+s15504,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,GRCh37-lite,Baylor College of Medicine
+s15505,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s15506,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s15507,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,GRCh37-lite,Baylor College of Medicine
+s15508,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s15509,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s15510,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Solid Tissue Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s15511,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,GRCh37-lite,Baylor College of Medicine
+s15513,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Solid Tissue Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s15514,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,GRCh37-lite,Baylor College of Medicine
+s15515,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s15516,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s15517,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s15518,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s15519,TCGA-HNSC,Head and Neck Squamous Cell Carcinoma,Head and Neck,Blood Derived Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s156,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s157,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s159,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s160,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s161,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s164,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s165,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s167,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s168,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s172,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s173,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s176,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s177,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s178,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s180,TCGA-ACC,Adrenocortical Carcinoma,Adrenal Gland,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s2674,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s2677,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s2678,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s2687,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s2688,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s2689,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2690,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2691,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2692,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2694,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Solid Tissue Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s2695,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Solid Tissue Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s2696,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2697,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2698,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2699,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2703,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2704,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2707,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2708,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2710,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2711,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2712,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2715,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2716,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2719,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2720,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2721,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2725,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2726,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2731,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2733,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2735,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s2736,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2737,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s2738,TCGA-BLCA,Bladder Urothelial Carcinoma,Bladder,Primary Tumor,WGS,HG19_Broad_variant,MD Anderson - Institute for Applied Cancer Science
+s3579,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s3580,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s3586,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,WGS,HG19_Broad_variant,Broad Institute of MIT and Harvard
+s3593,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s3611,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s3624,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s3634,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3639,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3641,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3645,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3651,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3656,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3657,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3662,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3666,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3679,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3691,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3692,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3695,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3705,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3715,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3718,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3719,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3722,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3728,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3730,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3732,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3733,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3735,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3736,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3742,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3751,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3753,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3755,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s3756,TCGA-PRAD,Prostate Adenocarcinoma,Prostate,Primary Tumor,RNA-Seq,HG19,University of North Carolina
+s5472,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Blood Derived Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5473,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5474,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5475,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Solid Tissue Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5476,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5477,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5478,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Blood Derived Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5480,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5481,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5482,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Blood Derived Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5483,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Solid Tissue Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5484,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Solid Tissue Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5485,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Solid Tissue Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5486,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Solid Tissue Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5487,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Blood Derived Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5488,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5489,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s5490,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5491,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s5492,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Blood Derived Normal,WGS,HG19_Broad_variant,Harvard Medical School
+s5493,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,HG19_Broad_variant,Harvard Medical School
+s5620,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Blood Derived Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5622,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5623,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5624,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Blood Derived Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5625,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Blood Derived Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5626,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Solid Tissue Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5627,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5628,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5630,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Blood Derived Normal,WGS,GRCh37-lite,Washington University School of Medicine
+s5631,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Metastatic,WGS,GRCh37-lite,Washington University School of Medicine
+s5632,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5633,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5634,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine
+s5635,TCGA-BRCA,Breast Invasive Carcinoma,Breast,Primary Tumor,WGS,GRCh37-lite,Washington University School of Medicine

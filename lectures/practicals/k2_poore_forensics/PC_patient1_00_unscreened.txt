@@ -1,0 +1,41 @@
+ 99.38	30590	30590	0	0	U	0	unclassified
+  0.62	192	0	11958	2665	R	1	root
+  0.62	192	0	11958	2665	R1	131567	  cellular organisms
+  0.62	192	2	11958	2665	D	2	    Bacteria
+  0.30	93	0	7795	1827	P	201174	      Actinomycetota
+  0.30	93	0	7795	1827	C	1760	        Actinomycetes
+  0.30	93	0	7795	1827	O	85009	          Propionibacteriales
+  0.30	93	0	7795	1827	F	31957	            Propionibacteriaceae
+  0.30	93	0	7795	1827	G	1912216	              Cutibacterium
+  0.30	93	93	7795	1827	S	1747	                Cutibacterium acnes
+  0.23	70	0	3272	688	P	1224	      Pseudomonadota
+  0.12	36	0	857	189	C	28216	        Betaproteobacteria
+  0.12	36	0	857	189	O	80840	          Burkholderiales
+  0.12	36	0	857	189	F	119060	            Burkholderiaceae
+  0.12	36	0	857	189	G	48736	              Ralstonia
+  0.12	36	36	857	189	S	329	                Ralstonia pickettii
+  0.08	25	0	2210	451	C	1236	        Gammaproteobacteria
+  0.08	24	0	2160	434	O	72274	          Pseudomonadales
+  0.08	24	0	2160	434	F	135621	            Pseudomonadaceae
+  0.08	24	0	2160	434	G	286	              Pseudomonas
+  0.08	24	24	2160	434	S	287	                Pseudomonas aeruginosa
+  0.00	1	0	50	17	O	91347	          Enterobacterales
+  0.00	1	0	50	17	F	543	            Enterobacteriaceae
+  0.00	1	0	50	17	G	561	              Escherichia
+  0.00	1	1	50	17	S	562	                Escherichia coli
+  0.03	9	0	144	32	C	28211	        Alphaproteobacteria
+  0.03	9	0	144	32	O	356	          Hyphomicrobiales
+  0.03	9	0	144	32	F	41294	            Nitrobacteraceae
+  0.03	9	0	144	32	G	374	              Bradyrhizobium
+  0.03	9	9	144	32	S	384	                Bradyrhizobium diazoefficiens
+  0.09	27	0	757	135	P	1239	      Bacillota
+  0.09	27	0	757	135	C	91061	        Bacilli
+  0.08	26	0	679	112	O	186826	          Lactobacillales
+  0.08	26	0	679	112	F	1300	            Streptococcaceae
+  0.08	26	3	679	112	G	1301	              Streptococcus
+  0.07	22	22	581	96	S	1313	                Streptococcus pneumoniae
+  0.00	1	1	15	3	S	28037	                Streptococcus mitis
+  0.00	1	0	78	23	O	1385	          Bacillales
+  0.00	1	0	78	23	F	90964	            Staphylococcaceae
+  0.00	1	0	78	23	G	1279	              Staphylococcus
+  0.00	1	1	78	23	S	1282	                Staphylococcus epidermidis

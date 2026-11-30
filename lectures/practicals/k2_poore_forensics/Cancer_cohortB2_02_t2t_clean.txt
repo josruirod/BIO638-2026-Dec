@@ -1,0 +1,39 @@
+ 99.65	33171	33171	0	0	U	0	unclassified
+  0.35	116	0	10588	2800	R	1	root
+  0.35	116	0	10588	2800	R1	131567	  cellular organisms
+  0.20	67	0	5662	1571	D	2759	    Eukaryota
+  0.20	67	0	5662	1571	K	33208	      Metazoa
+  0.20	67	0	5662	1571	P	7711	        Chordata
+  0.20	67	0	5662	1571	C	40674	          Mammalia
+  0.20	67	0	5662	1571	O	9443	            Primates
+  0.20	67	0	5662	1571	F	9604	              Hominidae
+  0.20	67	0	5662	1571	G	9605	                Homo
+  0.20	67	67	5662	1571	S	9606	                  Homo sapiens
+  0.15	49	5	4926	1227	D	2	    Bacteria
+  0.08	25	0	2441	617	P	201174	      Actinomycetota
+  0.08	25	0	2441	617	C	1760	        Actinomycetes
+  0.08	25	0	2441	617	O	85009	          Propionibacteriales
+  0.08	25	0	2441	617	F	31957	            Propionibacteriaceae
+  0.08	25	0	2441	617	G	1912216	              Cutibacterium
+  0.08	25	25	2441	617	S	1747	                Cutibacterium acnes
+  0.05	17	0	2208	562	P	1224	      Pseudomonadota
+  0.03	9	0	1121	323	C	1236	        Gammaproteobacteria
+  0.02	8	0	1026	293	O	72274	          Pseudomonadales
+  0.02	8	0	1026	293	F	135621	            Pseudomonadaceae
+  0.02	8	0	1026	293	G	286	              Pseudomonas
+  0.02	8	8	1026	293	S	287	                Pseudomonas aeruginosa
+  0.00	1	0	85	29	O	91347	          Enterobacterales
+  0.00	1	0	85	29	F	543	            Enterobacteriaceae
+  0.00	1	0	85	29	G	561	              Escherichia
+  0.00	1	1	85	29	S	562	                Escherichia coli
+  0.02	8	0	933	207	C	28216	        Betaproteobacteria
+  0.02	8	0	933	207	O	80840	          Burkholderiales
+  0.02	8	0	933	207	F	119060	            Burkholderiaceae
+  0.02	8	0	933	207	G	48736	              Ralstonia
+  0.02	8	8	933	207	S	329	                Ralstonia pickettii
+  0.01	2	0	188	50	P	1239	      Bacillota
+  0.01	2	0	188	50	C	91061	        Bacilli
+  0.01	2	0	186	48	O	1385	          Bacillales
+  0.01	2	0	186	48	F	90964	            Staphylococcaceae
+  0.01	2	0	186	48	G	1279	              Staphylococcus
+  0.01	2	2	186	48	S	1282	                Staphylococcus epidermidis
