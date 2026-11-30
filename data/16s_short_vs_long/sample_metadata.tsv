@@ -1,0 +1,4 @@
+sample-id	standard_name	community_complexity	notes
+ZymoD6300	ZymoBIOMICS D6300	8 bacterial species (mock)	Equimolar 12.5% bacterial gDNA
+ZymoGutStd	ZymoBIOMICS D6331 Gut	21 strains (17 species)	Same QIAGEN DNA extraction tube
+HumanFecalRef	TruMatrix Human Fecal	Complex human stool	Same MN DNA extraction tube

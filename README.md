@@ -56,14 +56,14 @@ We analyse human microbiome samples across four body sites (*gut, tongue, left p
 
 ---
 
-### 3. Short-Read (`Illumina V3–V4`) vs. Long-Read (`Oxford Nanopore V1–V9`) 16S Benchmarking (`Practical 2C`)
+### 3. Short-Read (`Illumina`) vs. Long-Read (`Oxford Nanopore V1–V9`) 16S Benchmarking with `QIIME 2` & `Emu` (`Practical 2C`)
 
-Directly connecting to your Days 1–2 wet-lab Illumina and Oxford Nanopore sequencing runs, we benchmark partial `V3–V4` (`2×300 bp`) against full-length `V1–V9` (`~1,500 bp`) 16S amplicons sequenced from the **exact same reference standards** (`ZymoBIOMICS D6300` 8-species mock, `ZymoGutStd D6331`, and `HumanFecalRef`) using `vsearch`, `minimap2`, and **[Emu](https://github.com/treangenlab/emu)** (Curry et al., *Nature Methods* 2022):
+Directly building on Practical 2A (`QIIME 2`) and your Days 1–2 wet-lab sequencing runs, we benchmark partial Illumina short reads (`QIIME 2 DADA2` + `Greengenes2`) against full-length Oxford Nanopore `V1–V9` (`~1,500 bp`) reads (`QIIME 2 DADA2` failure test vs. `QIIME 2 VSEARCH + RESCRIPt` OTUs vs. **[Emu](https://github.com/treangenlab/emu)** Expectation-Maximization) sequenced from the **exact same reference standards** (`ZymoBIOMICS D6300`, `ZymoGutStd D6331`, and `HumanFecalRef`):
 
 - **Slides:** **[Practical 2C — Short vs. Long 16S Slides (`.pptx`)](lectures/practicals/Practical_2C_16S_Short_vs_Long.pptx)** | **Worksheet:** **[Practical 2C Worksheet](worksheets/Practical_2C_16S_Short_vs_Long_Worksheet.md)**
-- **Interactive Benchmark in Google Colab:**  
+- **Interactive Benchmark in Google Colab (`QIIME 2 2026.1` + `Emu`):**  
   [![Open 16S Short vs Long Benchmark in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/josruirod/BIO638-2026-Dec/blob/main/notebooks/04_16S_Short_vs_Long_Reads_Benchmark.ipynb)
-- **Benchmark Data & Pre-Computed `Emu` Tables:** **[`data/16s_short_vs_long/`](data/16s_short_vs_long/)** *(tip: you can also upload `emu_results/*_rel-abundance.tsv` directly into [exploreMetaTax](https://shiny-public.fgcz.uzh.ch/app/exploreMetaTax) under `Emu`!)*
+- **Pre-Computed `QIIME 2` (`.qzv` / `.qza`) & `Emu` Outputs:** **[`data/16s_short_vs_long/qiime2_results/`](data/16s_short_vs_long/qiime2_results/)** *(drag `.qzv` files onto [view.qiime2.org](https://view.qiime2.org))* & **[`data/16s_short_vs_long/emu_results/`](data/16s_short_vs_long/emu_results/)** *(upload directly into [exploreMetaTax](https://shiny-public.fgcz.uzh.ch/app/exploreMetaTax))*
 
 ---
 

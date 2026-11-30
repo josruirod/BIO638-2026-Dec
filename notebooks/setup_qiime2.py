@@ -174,6 +174,8 @@ if __name__ == "__main__":
         con.log(f":mag: QIIME 2 already installed at `{QIIME2_ENV_PATH}`.")
 
     qiime2_bin_dir = os.path.join(QIIME2_ENV_PATH, "bin")
+    os.environ["R_HOME"] = os.path.join(QIIME2_ENV_PATH, "lib", "R")
+    os.environ["R_LIBS_USER"] = ""
     if qiime2_bin_dir not in os.environ.get("PATH", ""):
         os.environ["PATH"] = f"{qiime2_bin_dir}{os.pathsep}{os.environ.get('PATH', '')}"
         con.log(f":wrench: Prepended `{qiime2_bin_dir}` to PATH.")

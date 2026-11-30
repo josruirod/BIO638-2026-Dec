@@ -1,0 +1,5 @@
+sample-id	input	filtered	percentage of input passed filter	denoised	non-chimeric	percentage of input non-chimeric
+#q2:types	numeric	numeric	numeric	numeric	numeric	numeric
+HumanFecalRef	2500	2131	85.24	2045	1981	79.24
+ZymoD6300	2500	1959	78.36	1928	1731	69.24
+ZymoGutStd	2500	2068	82.72	2052	2009	80.36
