@@ -1,14 +1,14 @@
-# Practical 2C Worksheet — Short-Read (Illumina) vs. Long-Read (Oxford Nanopore) 16S Benchmarking (`QIIME 2` & `Emu`)
+# Practical 2b Worksheet — Short-Read vs. Long-Read 16S Analyses (`QIIME 2` & `Emu`)
 
 **Course:** BIO638 — Next Generation Sequencing Applied to Metagenomics (FGCZ, Dec 2026)  
-**Slides:** [`Practical_2C_16S_Short_vs_Long.pptx`](../lectures/practicals/Practical_2C_16S_Short_vs_Long.pptx)  
-**Notebook:** [`notebooks/04_16S_Short_vs_Long_Reads_Benchmark.ipynb`](../notebooks/04_16S_Short_vs_Long_Reads_Benchmark.ipynb)  
+**Slides:** [`Practical_2b_16S_SR_vs_LR.pptx`](../lectures/practicals/Practical_2b_16S_SR_vs_LR.pptx)  
+**Notebook:** [`notebooks/02b_16S_Short_vs_Long_Reads.ipynb`](../notebooks/02b_16S_Short_vs_Long_Reads.ipynb)  
 **QIIME 2 `.qzv` Visualizations:** [`data/16s_short_vs_long/qiime2_results/`](../data/16s_short_vs_long/qiime2_results/) *(drag onto **[https://view.qiime2.org](https://view.qiime2.org)**)*
 
 ---
 
 ## Part 1: Read Length, Effective Phred Quality & Zero-Error Probability (`Part 1` in Colab)
-Open [`notebooks/04_16S_Short_vs_Long_Reads_Benchmark.ipynb`](../notebooks/04_16S_Short_vs_Long_Reads_Benchmark.ipynb) in Google Colab (`File > Save a copy in Drive`), execute **Part 1**, and record your values:
+Open [`notebooks/02b_16S_Short_vs_Long_Reads.ipynb`](../notebooks/02b_16S_Short_vs_Long_Reads.ipynb) in Google Colab (`File > Save a copy in Drive`), execute **Part 1**, and record your values:
 
 | Sequencing Run | Median Length (`bp`) | Median Effective Phred (`Q`) | Median Error Rate ($P_e$) | $P(\text{0 errors across entire read})$ |
 | :--- | :---: | :---: | :---: | :---: |
