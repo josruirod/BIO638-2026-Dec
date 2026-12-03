@@ -7,7 +7,7 @@ Welcome to the **December 2026** edition of **BIO638** at the **Functional Genom
 - **[Practical Slides & Guides](lectures/practicals/)**
 - **[Google Colab Notebooks](notebooks/)**
 - **[Student Practical Worksheets (`worksheets/`)](worksheets/)**
-- **B-Fabric Course Project:** `https://fgcz-bfabric.uzh.ch/bfabric/project/show.html?id=XXXXX` *(update project ID once assigned)*
+- **B-Fabric Course Project (`p44069`):** [https://fgcz-bfabric.uzh.ch/bfabric/project/show.html?id=44069](https://fgcz-bfabric.uzh.ch/bfabric/project/show.html?id=44069)
 
 > **Course Structure:** Days 1–2 cover wet-lab library preparation and sequencing (Illumina NextSeq 2000 16S amplicons & Oxford Nanopore PromethION long reads). Days 3–5 below cover the dry-lab bioinformatics curriculum (`@ FGCZ Y59-G32/34`).
 
