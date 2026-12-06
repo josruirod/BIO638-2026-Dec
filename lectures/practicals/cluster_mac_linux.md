@@ -1,38 +1,34 @@
 # How to Log In to the FGCZ Linux Cluster (macOS & Linux)
 
-Open the **Terminal** application (`Applications > Utilities > Terminal` on macOS) and connect via SSH using your B-Fabric username:
+1. Open the **Terminal** application (`Command + Space` → type `Terminal` on macOS, or `Ctrl + Alt + T` on Linux) and connect to the FGCZ gateway via SSH using your B-Fabric username:
 
 ```bash
 ssh my_bfabric_name@fgcz-genomics.uzh.ch
 ```
 
-Enter your B-Fabric password when prompted (note: characters will not echo on screen while typing).
+2. Enter your B-Fabric password when prompted *(characters will not appear on screen while typing; if asked `Are you sure you want to continue connecting (yes/no)?`, type `yes` and press Enter)*.
 
-Once logged into the gateway node, navigate to your course scratch directory (`p44069`; replace `my_bfabric_name` with your B-Fabric username):
+3. Once logged into `fgcz-h-176`, connect to **your assigned dedicated compute node** from the table below *(if prompted to accept the host key, type `yes` and enter your B-Fabric password again)*:
+
+| B-Fabric Username | Assigned Compute Node | Command to Run |
+| :--- | :--- | :--- |
+| **`currle`** | `fgcz-h-901` | `ssh fgcz-h-901` |
+| **`karindadelacruz`** | `fgcz-h-902` | `ssh fgcz-h-902` |
+| **`ksrisa`** | `fgcz-h-908` | `ssh fgcz-h-908` |
+
+4. Now move into your personal course scratch directory (`p44069`, replacing `my_bfabric_name` with your B-Fabric username) and activate the `Metagenome-Atlas` Conda environment:
 
 ```bash
 cd /scratch/p44069/my_bfabric_name/
-```
-
-Next, check which dedicated compute node is assigned to you from the course roster and connect to it:
-
-```bash
-# Example — replace fgcz-c-XXX with your assigned compute node:
-ssh my_bfabric_name@fgcz-c-XXX
-```
-
-Activate the Metagenome-Atlas Conda environment and move back into your personal scratch folder:
-
-```bash
 eval "$(/usr/local/ngseq/miniforge3/bin/conda shell.bash hook)"
 conda activate gi_metagenome_atlas2.8.1
-cd /scratch/p44069/my_bfabric_name/
 ```
 
-Your shell prompt should now look like:
+5. Your shell prompt should now look like:
 
 ```text
-(gi_metagenome_atlas2.8.1) my_bfabric_name@fgcz-c-XXX:/scratch/p44069/my_bfabric_name$
+(gi_metagenome_atlas2.8.1) currle@fgcz-h-901:/scratch/p44069/currle$
+# or karindadelacruz@fgcz-h-902 / ksrisa@fgcz-h-908
 ```
 
 You are ready to begin **Metagenome-Atlas Part 1** (`https://shiny-public.fgcz.uzh.ch/app/atlas_tutorial`)!

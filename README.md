@@ -40,7 +40,7 @@ Welcome to the **December 2026** edition of **BIO638** at the **Functional Genom
 ### Practical 1: SUSHI & Raw Read Quality Control (`FastQC` / `MultiQC`)
 1. Open the FGCZ course SUSHI instance: **[https://fgcz-course1.bfabric.org/](https://fgcz-course1.bfabric.org/)**
    ![SUSHI entry page](pictures/sushi_entry_page.png)
-2. In the top-right **Project** box, select your assigned tutorial project number (`8001`–`8013`, announced in class).
+2. In the top-right **Project** box, select your assigned tutorial project number (`8001`–`8008`, announced in class).
 3. Follow **[Practical 1 — FastQC Slides](lectures/practicals/Practical_1_FastQC.pdf)** ([Worksheet](worksheets/Practical_1_FastQC_Worksheet.md)).
    - **Discussion questions:** Do read counts and duplication rates vary across samples? Is adapter contamination or 3' quality drop-off detected?
 

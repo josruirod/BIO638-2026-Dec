@@ -6,7 +6,7 @@
 ---
 
 ## Step-by-Step Tasks
-1. Log in to **[https://fgcz-course1.bfabric.org/](https://fgcz-course1.bfabric.org/)** and enter your assigned tutorial **Project ID** (`8001`–`8013`) in the top-right box.
+1. Log in to **[https://fgcz-course1.bfabric.org/](https://fgcz-course1.bfabric.org/)** and enter your assigned tutorial **Project ID** (`8001`–`8008`) in the top-right box.
 2. Click **DataSets**, open the course dataset discussed in class, scroll down to **Quality Control**, and launch **`FastqcApp`**.
 3. Verify parameters before clicking **Next / Submit**:
    - `paired`: check whether the dataset has `R1` + `R2` (`true`) or single-end (`false`)
