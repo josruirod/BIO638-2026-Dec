@@ -3,7 +3,7 @@
 Welcome to the **December 2026** edition of **BIO638** at the **Functional Genomics Center Zurich (FGCZ / UZH / ETHZ)**!
 
 ## Quick Links
-- **[Lecture Slides](lectures/)** (`.pdf` & `.pptx`)
+- **[Lecture Slides](lectures/)** (`.pdf`)
 - **[Practical Slides & Guides](lectures/practicals/)**
 - **[Google Colab Notebooks](notebooks/)**
 - **[Student Practical Worksheets (`worksheets/`)](worksheets/)**
@@ -82,7 +82,7 @@ We analyse human microbiome samples across four body sites (*gut, tongue, left p
 
 Directly building on Practical 2 (`QIIME 2`) and your Days 1–2 wet-lab sequencing runs, we benchmark partial Illumina short reads (`QIIME 2 DADA2` + `Greengenes2`) against full-length Oxford Nanopore `V1–V9` (`~1,500 bp`) reads (`QIIME 2 DADA2` test vs. `QIIME 2 VSEARCH + RESCRIPt` OTUs vs. **[Emu](https://github.com/treangenlab/emu)** Expectation-Maximization) sequenced from the **exact same reference standards** (`ZymoBIOMICS D6300`, `ZymoGutStd D6331`, and `HumanFecalRef`):
 
-- **Slides:** **[Practical 2b — SR vs. LR 16S Slides (`.pptx`)](lectures/practicals/Practical_2b_16S_SR_vs_LR.pptx)** | **Worksheet:** **[Practical 2b Worksheet](worksheets/Practical_2b_16S_SR_vs_LR_Worksheet.md)**
+- **Slides:** **[Practical 2b — SR vs. LR 16S Slides](lectures/practicals/Practical_2b_16S_SR_vs_LR.pdf)** | **Worksheet:** **[Practical 2b Worksheet](worksheets/Practical_2b_16S_SR_vs_LR_Worksheet.md)**
 - **Interactive Benchmark in Google Colab (`QIIME 2 2026.1` + `Emu`):**  
   [![Open 16S Short vs Long Benchmark in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/josruirod/BIO638-2026-Dec/blob/main/notebooks/02b_16S_Short_vs_Long_Reads.ipynb)
 - **Pre-Computed `QIIME 2` (`.qzv` / `.qza`) & `Emu` Outputs:** **[`data/16s_short_vs_long/qiime2_results/`](data/16s_short_vs_long/qiime2_results/)** *(drag `.qzv` files onto [view.qiime2.org](https://view.qiime2.org))* & **[`data/16s_short_vs_long/emu_results/`](data/16s_short_vs_long/emu_results/)** *(upload directly into [exploreMetaTax](https://shiny-public.fgcz.uzh.ch/app/exploreMetaTax))*
@@ -136,7 +136,7 @@ Once connected to your assigned compute node and scratch folder, your prompt wil
 
 How can incomplete host filtering, contaminated reference genomes, and supervised batch normalization create an illusory "pan-cancer microbiome"? We examine real sequencing reads and count matrices from **Poore et al. (*Nature* 2020, retracted June 2024)** and **Gihawi, Ge, Lu, ..., Pertea & Salzberg (*mBio* 2023)**:
 
-- **Slides:** **[Practical 4b — Cancer Microbiome Case Study Slides (`.pptx`)](lectures/practicals/Practical_4b_Cancer_Microbiome_Case_Study.pptx)** | **Worksheet:** **[Practical 4b Worksheet](worksheets/Practical_4b_Cancer_Microbiome_Case_Study_Worksheet.md)**
+- **Slides:** **[Practical 4b — Cancer Microbiome Case Study Slides](lectures/practicals/Practical_4b_Cancer_Microbiome_Case_Study.pdf)** | **Worksheet:** **[Practical 4b Worksheet](worksheets/Practical_4b_Cancer_Microbiome_Case_Study_Worksheet.md)**
 - **Part 1 (15 min — Plasma `cfDNA` Minimizer Analysis in `exploreMetaTax`):** Download the 18 Kraken2 8-column reports in **[`lectures/practicals/k2_cancer_microbiome/`](lectures/practicals/k2_cancer_microbiome/)** (6 real Poore et al. `"hg19-filtered"` plasma cfDNA samples classified against `00_unscreened` vs. `00_t2t_clean` & `02_t2t_clean` with Human `T2T-CHM13v2.0`) and inspect them in **[exploreMetaTax](https://shiny-public.fgcz.uzh.ch/app/exploreMetaTax)**.
 - **Part 2 (20 min — Matched TCGA Tumor & `Voom-SNM` Case Study in Colab):**  
   [![Open Cancer Microbiome Case Study in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/josruirod/BIO638-2026-Dec/blob/main/notebooks/04b_Cancer_Microbiome_Case_Study.ipynb)

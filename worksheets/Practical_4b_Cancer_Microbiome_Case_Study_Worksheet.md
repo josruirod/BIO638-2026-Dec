@@ -1,7 +1,7 @@
 # Practical 4b Worksheet — Cancer Microbiome Case Study
 
 **Course:** BIO638 — Next Generation Sequencing Applied to Metagenomics (FGCZ, Dec 2026)  
-**Slides:** [`Practical_4b_Cancer_Microbiome_Case_Study.pptx`](../lectures/practicals/Practical_4b_Cancer_Microbiome_Case_Study.pptx)  
+**Slides:** [`Practical_4b_Cancer_Microbiome_Case_Study.pdf`](../lectures/practicals/Practical_4b_Cancer_Microbiome_Case_Study.pdf)  
 **Case Study:** Poore et al., *Nature* 2020 (*retracted June 2024*) & Gihawi, Ge, Lu, ..., Pertea & Salzberg, *mBio* 2023 (`10.1128/mbio.01607-23`)  
 **Platforms:** **[exploreMetaTax](https://shiny-public.fgcz.uzh.ch/app/exploreMetaTax)** (Part 1) & **[Google Colab Workbook `04b`](../notebooks/04b_Cancer_Microbiome_Case_Study.ipynb)** (Part 2)
 

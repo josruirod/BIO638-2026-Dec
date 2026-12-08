@@ -1,7 +1,7 @@
 # Practical 2b Worksheet — Short-Read vs. Long-Read 16S Analyses (`QIIME 2` & `Emu`)
 
 **Course:** BIO638 — Next Generation Sequencing Applied to Metagenomics (FGCZ, Dec 2026)  
-**Slides:** [`Practical_2b_16S_SR_vs_LR.pptx`](../lectures/practicals/Practical_2b_16S_SR_vs_LR.pptx)  
+**Slides:** [`Practical_2b_16S_SR_vs_LR.pdf`](../lectures/practicals/Practical_2b_16S_SR_vs_LR.pdf)  
 **Notebook:** [`notebooks/02b_16S_Short_vs_Long_Reads.ipynb`](../notebooks/02b_16S_Short_vs_Long_Reads.ipynb)  
 **QIIME 2 `.qzv` Visualizations:** [`data/16s_short_vs_long/qiime2_results/`](../data/16s_short_vs_long/qiime2_results/) *(drag onto **[https://view.qiime2.org](https://view.qiime2.org)**)*
 
