@@ -27,8 +27,10 @@ ssh my_bfabric_name@fgcz-genomics.uzh.ch
 | :--- | :--- | :--- |
 | **`currle`** | `fgcz-h-901` | `ssh fgcz-h-901` |
 | **`karindadelacruz`** | `fgcz-h-902` | `ssh fgcz-h-902` |
-| **`ksrisa`** | `fgcz-h-908` | `ssh fgcz-h-908` |
-| **`eriped`** | `fgcz-h-176` *(already on gateway)* | *(stay on `fgcz-h-176` — no extra `ssh` needed)* |
+| **`kleinknecht`** | `fgcz-h-903` | `ssh fgcz-h-903` |
+| **`pirminmue`** | `fgcz-h-904` | `ssh fgcz-h-904` |
+| **`eriped`** | `fgcz-h-905` | `ssh fgcz-h-905` |
+| **`ksrisa`** | `fgcz-h-906` | `ssh fgcz-h-906` |
 
 3. Move into your personal course scratch directory (`p44069`, replacing `my_bfabric_name` with your B-Fabric username) and activate the `Metagenome-Atlas` Conda environment:
 
@@ -41,8 +43,7 @@ conda activate gi_metagenome_atlas2.8.1
 4. Your shell prompt should now look like:
 
 ```text
-(gi_metagenome_atlas2.8.1) currle@fgcz-h-901:/scratch/p44069/currle$
-# or karindadelacruz@fgcz-h-902 / ksrisa@fgcz-h-908 / eriped@fgcz-h-176
+(gi_metagenome_atlas2.8.1) my_bfabric_name@fgcz-h-90X:/scratch/p44069/my_bfabric_name$
 ```
 
 You are ready to begin **Metagenome-Atlas Part 1** (`https://shiny-public.fgcz.uzh.ch/app/atlas_tutorial`)!
