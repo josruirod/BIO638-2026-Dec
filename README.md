@@ -3,6 +3,7 @@
 Welcome to the **December 2026** edition of **BIO638** at the **Functional Genomics Center Zurich (FGCZ / UZH / ETHZ)**!
 
 ## Quick Links
+- **[Course Schedule (`.pdf`)](Schedule_Bio638_Dec_2026.pdf)**
 - **[Lecture Slides](lectures/)** (`.pdf`)
 - **[Practical Slides & Guides](lectures/practicals/)**
 - **[Google Colab Notebooks](notebooks/)**
