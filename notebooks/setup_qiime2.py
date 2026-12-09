@@ -190,13 +190,57 @@ if __name__ == "__main__":
         if chk.returncode != 0:
             pip_exe = os.path.join(QIIME2_ENV_PATH, "bin", "pip")
             if os.path.exists(pip_exe):
-                Popen([pip_exe, "uninstall", "-y", "empress"], stdout=PIPE, stderr=PIPE).communicate()
+                Popen(
+                    [pip_exe, "uninstall", "-y", "empress", "iow", "scikit-bio"],
+                    stdout=PIPE,
+                    stderr=PIPE,
+                ).communicate()
             run_and_check(
-                [mamba_exe, "install", "-y", "--prefix", QIIME2_ENV_PATH, "-c", "conda-forge", "scikit-bio=0.6.2"],
+                [
+                    mamba_exe,
+                    "install",
+                    "-y",
+                    "--force-reinstall",
+                    "--prefix",
+                    QIIME2_ENV_PATH,
+                    "-c",
+                    "conda-forge",
+                    "scikit-bio=0.6.2",
+                ],
                 None,
                 ":wrench: Restoring `scikit-bio=0.6.2` compatibility for `q2-phylogeny`...",
-                "Failed to restore `scikit-bio=0.6.2`.",
-                ":wrench: Restored `scikit-bio=0.6.2`.",
+                "Mamba `--force-reinstall` of `scikit-bio=0.6.2` did not complete; falling back to wheel.",
+                ":wrench: Restored `scikit-bio=0.6.2` via Mamba.",
+                fatal=False,
+            )
+            chk2 = Popen(
+                [
+                    py_exe,
+                    "-c",
+                    "import inspect, skbio; assert 'reset' in inspect.signature(skbio.TreeNode.root_at_midpoint).parameters",
+                ],
+                stdout=PIPE,
+                stderr=PIPE,
+            )
+            chk2.communicate()
+            if chk2.returncode != 0 and os.path.exists(pip_exe):
+                run_and_check(
+                    [pip_exe, "install", "--no-deps", "--force-reinstall", "scikit-bio==0.6.2"],
+                    None,
+                    ":wrench: Force-reinstalling `scikit-bio==0.6.2` wheel...",
+                    "Failed to force-reinstall `scikit-bio==0.6.2`.",
+                    ":wrench: Force-reinstalled `scikit-bio==0.6.2`.",
+                )
+            run_and_check(
+                [
+                    py_exe,
+                    "-c",
+                    "import inspect, skbio; assert 'reset' in inspect.signature(skbio.TreeNode.root_at_midpoint).parameters; print('verified skbio', skbio.__version__)",
+                ],
+                "verified skbio",
+                ":mag: Verifying `TreeNode.root_at_midpoint(reset=...)` signature...",
+                "`scikit-bio` signature verification failed.",
+                ":white_check_mark: `scikit-bio` `0.6.2` signature verified!",
             )
             Popen([qiime_bin, "dev", "refresh-cache"], stdout=PIPE, stderr=PIPE).communicate()
 
