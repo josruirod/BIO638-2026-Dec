@@ -7,13 +7,14 @@
 ---
 
 ## Study Design & SUSHI Task
-- **Clinical Cohort:** 8 women with Bacterial Vaginosis (BV) sampled **before** (`referenceGroup = before`) and **after** (`sampleGroup = after`) oral **metronidazole** antibiotic treatment:
-  - `Metatranscriptomics_VaginalMicrobiome_response` ($n = 4$ women clinically **cured** after therapy)
-  - `Metatranscriptomics_VaginalMicrobiome_noresponse` ($n = 4$ women with **persistent BV / non-response**)
-- **Task:** In SUSHI, open **both** datasets and run **`PostSamsa2AnalysisApp`** with:
-  - `Grouping`: **`Medication`**
+- **Assigned Course SUSHI Project (`https://fgcz-course1.bfabric.org/`):** `currle`=`8001`, `karindadelacruz`=`8002`, `kleinknecht`=`8003`, `pirminmue`=`8004`, `eriped`=`8005`, `ksrisa`=`8006`.
+- **Clinical Cohort:** 8 women with Bacterial Vaginosis (BV) sampled **before** (`refGroup = before`) and **after** (`sampleGroup = after`) oral **metronidazole** antibiotic treatment:
+  - **`Samsa2_VaginalMicrobiome_response`** *(pre-computed `Samsa2App` annotation child dataset of `Metatranscriptomics_VaginalMicrobiome_response`, $n = 4$ women clinically **cured** after therapy)*
+  - **`Samsa2_VaginalMicrobiome_noresponse`** *(pre-computed `Samsa2App` annotation child dataset of `Metatranscriptomics_VaginalMicrobiome_noresponse`, $n = 4$ women with **persistent BV / non-response**)*
+- **Task:** In your assigned Course SUSHI project (`8001`–`8006`), open **both** `Samsa2_VaginalMicrobiome_response` and `Samsa2_VaginalMicrobiome_noresponse` under **DataSets** and launch **`PostSamsa2AnalysisApp`** with:
+  - `grouping`: **`Medication`**
   - `sampleGroup`: **`after`**
-  - `referenceGroup`: **`before`**
+  - `refGroup`: **`before`**
 
 ---
 

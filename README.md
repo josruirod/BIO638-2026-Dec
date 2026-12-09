@@ -36,13 +36,28 @@ Welcome to the **December 2026** edition of **BIO638** at the **Functional Genom
 
 ---
 
+### Student Course SUSHI & Compute Node Assignments (`p44069`)
+
+Each participant has a dedicated **Course SUSHI Tutorial Project** (`https://fgcz-course1.bfabric.org/`, used in Practicals 1, 4A & 5 — no password required; select your project number in the top-right box) and a dedicated **FGCZ Compute Node** (used via SSH in Practical 3):
+
+| B-Fabric Username | Course SUSHI Project (`fgcz-course1.bfabric.org`) | Compute Node (Practical 3) | Scratch Working Directory |
+| :--- | :---: | :---: | :--- |
+| **`currle`** | **`8001`** | `fgcz-h-901` | `/scratch/p44069/currle/WD` |
+| **`karindadelacruz`** | **`8002`** | `fgcz-h-902` | `/scratch/p44069/karindadelacruz/WD` |
+| **`kleinknecht`** | **`8003`** | `fgcz-h-903` | `/scratch/p44069/kleinknecht/WD` |
+| **`pirminmue`** | **`8004`** | `fgcz-h-904` | `/scratch/p44069/pirminmue/WD` |
+| **`eriped`** | **`8005`** | `fgcz-h-905` | `/scratch/p44069/eriped/WD` |
+| **`ksrisa`** | **`8006`** | `fgcz-h-906` | `/scratch/p44069/ksrisa/WD` |
+
+---
+
 ## Day 3 (Dry-Lab Day 1): Sequence QC & 16S rRNA Amplicon Analysis
 
 ### Practical 1: SUSHI & Raw Read Quality Control (`FastQC` / `MultiQC`)
 1. Open the FGCZ course SUSHI instance: **[https://fgcz-course1.bfabric.org/](https://fgcz-course1.bfabric.org/)**
    ![SUSHI entry page](pictures/sushi_entry_page.png)
-2. In the top-right **Project** box, select your assigned tutorial project number (`8001`–`8008`, announced in class).
-3. Follow **[Practical 1 — FastQC Slides](lectures/practicals/Practical_1_FastQC.pdf)** ([Worksheet](worksheets/Practical_1_FastQC_Worksheet.md)).
+2. In the top-right **Project** box, enter or select **your assigned Course SUSHI Project** (`8001`–`8006`, see assignment table above) and click **DataSets**.
+3. Open `p44069_Dec2026` (our December 2026 course wet-lab Illumina NextSeq 2000 16S amplicon run) or `16S_EarthMicrobiome`, and follow **[Practical 1 — FastQC Slides](lectures/practicals/Practical_1_FastQC.pdf)** ([Worksheet](worksheets/Practical_1_FastQC_Worksheet.md)) to launch **`FastqcApp`** (`showNativeReports = true`).
    - **Discussion questions:** Do read counts and duplication rates vary across samples? Is adapter contamination or 3' quality drop-off detected?
 
 ---
@@ -120,7 +135,7 @@ Once connected to your assigned compute node and scratch folder, your prompt wil
 
 ### Practical 4: Assembly-Free Taxonomic Profiling (`Kraken2` & `exploreMetaTax`)
 - Slides: **[Practical 4 — Kraken2](lectures/practicals/Practical_4_Kraken.pdf)** ([Worksheet](worksheets/Practical_4_Kraken2_Worksheet.md))
-- Part A (SUSHI): Run `Kraken2` + `Krona` on the Metagenome-Atlas mock/test reads (2 species expected in `sample1`, 3 species in `sample2`).
+- Part A (Course SUSHI, Project `8001`–`8006`): Open **`MetaAtlas_data`** and launch **`KrakenApp`** (`paired = true`, `krakenDBOpt = minikraken_8GB_20200312` or `Standard-8`) to generate `Kraken2` reports + `Krona` charts on the Metagenome-Atlas mock/test reads (2 species expected in `sample1`, 3 species in `sample2`).
 
 <details>
   <summary><strong>Click to check expected species in Sample 1 & Sample 2</strong></summary>
@@ -146,7 +161,7 @@ How can incomplete host filtering, contaminated reference genomes, and supervise
 
 ### Practical 5: Metatranscriptomics (`SAMSA2` Bacterial Vaginosis Case Study)
 - Slides: **[Practical 5 — SAMSA2](lectures/practicals/Practical_5_Samsa2.pdf)** ([Worksheet](worksheets/Practical_5_SAMSA2_Worksheet.md))
-- Run `PostSamsa2AnalysisApp` on SUSHI and discuss the biological questions below:
+- In your assigned Course SUSHI project (`8001`–`8006`), open **`Samsa2_VaginalMicrobiome_response`** and **`Samsa2_VaginalMicrobiome_noresponse`**, run **`PostSamsa2AnalysisApp`** (`grouping = Medication`, `sampleGroup = after`, `refGroup = before`), and discuss the biological questions below:
   1. Is species and functional diversity (richness & evenness) higher before or after metronidazole therapy, and do responders and non-responders show the same trajectory?
   2. Which species dominate before vs. after treatment, and can baseline (`t1`) composition help explain treatment failure?
   3. How do species-specific transcript `log2FoldChange` shifts compare with 16S rRNA amplicon profiles—and why do DNA amplicon and RNA transcriptomic views differ?

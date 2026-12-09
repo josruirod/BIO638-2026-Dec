@@ -5,13 +5,19 @@
 
 ---
 
+## Assigned Course SUSHI Projects (`https://fgcz-course1.bfabric.org/`)
+
+| B-Fabric Username | `currle` | `karindadelacruz` | `kleinknecht` | `pirminmue` | `eriped` | `ksrisa` |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **SUSHI Project ID** | **`8001`** | **`8002`** | **`8003`** | **`8004`** | **`8005`** | **`8006`** |
+
 ## Step-by-Step Tasks
-1. Log in to **[https://fgcz-course1.bfabric.org/](https://fgcz-course1.bfabric.org/)** and enter your assigned tutorial **Project ID** (`8001`–`8008`) in the top-right box.
-2. Click **DataSets**, open the course dataset discussed in class, scroll down to **Quality Control**, and launch **`FastqcApp`**.
+1. Open **[https://fgcz-course1.bfabric.org/](https://fgcz-course1.bfabric.org/)** and enter your assigned **Project ID** (`8001`–`8006`) in the top-right box.
+2. Click **DataSets**, open the course dataset discussed in class (`p44069_Dec2026` — your Dec 2026 wet-lab Illumina NextSeq 2000 16S run — or `16S_EarthMicrobiome`), scroll down to **QC**, and launch **`FastqcApp`**.
 3. Verify parameters before clicking **Next / Submit**:
-   - `paired`: check whether the dataset has `R1` + `R2` (`true`) or single-end (`false`)
+   - `paired`: **`true`** for `p44069_Dec2026` (`R1` + `R2`) or **`false`** for `16S_EarthMicrobiome` (single-end)
    - `showNativeReports`: **`true`** *(generates per-sample FastQC HTML reports alongside MultiQC)*
-   - Resources: `CORES = 4`, `RAM = 15 GB`, `SCRATCH = 10 GB`
+   - Resources: `cores = 4`, `ram = 15`, `scratch = 10`, `partition = course`
 4. Monitor job completion under the **Jobs** tab, then inspect both the aggregated **`MultiQC`** report and individual **`FastQC`** HTML reports.
 
 ---

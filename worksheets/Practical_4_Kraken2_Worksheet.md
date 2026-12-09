@@ -7,11 +7,11 @@
 ---
 
 ## Part A: Running `Kraken2` on SUSHI (`MetaAtlas_data` Mock Samples)
-1. In SUSHI, open `MetaAtlas_data` (the exact same 2 paired-end samples you assembled in Practical 3 Part 1!).
-2. Launch **`Kraken2App`** with:
+1. In Course SUSHI (**[https://fgcz-course1.bfabric.org/](https://fgcz-course1.bfabric.org/)**, using your assigned Project ID: `currle`=`8001`, `karindadelacruz`=`8002`, `kleinknecht`=`8003`, `pirminmue`=`8004`, `eriped`=`8005`, `ksrisa`=`8006`), click **DataSets** and open **`MetaAtlas_data`** (the exact same 2 paired-end samples you assembled in Practical 3 Part 1!).
+2. Under **Metagenomics**, launch **`KrakenApp`** with:
    - `paired`: **`true`**
-   - `krakenDBopt`: **`minikraken`**
-   - `RAM = 10`, `CORES = 8`, `SCRATCH = 30`
+   - `krakenDBOpt`: **`minikraken_8GB_20200312`** *(or `Standard-8 (8.0 GB)`)*
+   - `ram = 15`, `cores = 8` *(or `4`)*, `scratch = 30`, `partition = course`
 3. Inspect the resulting Kraken2 tables and interactive **Krona** charts:
    - **Q1:** Which **2 dominant species** do you detect in `sample1`, and which **3 dominant species** in `sample2`? Do they match the MAGs recovered by Metagenome-Atlas?
      - `sample1`: `________________________________________________________`
