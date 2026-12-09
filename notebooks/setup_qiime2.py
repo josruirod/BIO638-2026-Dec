@@ -2,8 +2,8 @@
 """Set up QIIME 2 (Amplicon distribution) on Google Colaboratory.
 
 Updated for BIO638 (FGCZ / UZH / ETHZ) — December 2026 edition.
-Defaults to QIIME 2 2026.1 (Python 3.10, scikit-learn 1.4.2) with automatic
-fallback support for 2025.4 / 2024.10 / 2024.2.
+Defaults to QIIME 2 2026.1 (Python 3.10, scikit-learn 1.4.2, scikit-bio 0.6.2)
+with automatic fallback support for 2025.4 / 2024.10 / 2024.2.
 
 Do not run this script on a local workstation, especially not as root!
 """
@@ -38,7 +38,7 @@ MINIFORGE_URL = (
 )
 MINIFORGE_SCRIPT = "/tmp/Miniforge3-Linux-x86_64.sh"
 
-# Default to QIIME 2 2026.1 (uses Python 3.10 & scikit-learn 1.4.2)
+# Default to QIIME 2 2026.1 (uses Python 3.10, scikit-learn 1.4.2, scikit-bio 0.6.2)
 version = sys.argv[1] if len(sys.argv) == 2 else "2026.1"
 q2_tuple = tuple(int(v) for v in version.split("."))
 
@@ -82,7 +82,17 @@ def cleanup():
 
 def run_and_check(args, success_check_text, message, failure_message, success_message, fatal=True):
     con.log(f"[bold cyan]{message}[/bold cyan]")
-    proc = Popen(args, env=os.environ.copy(), stdout=PIPE, stderr=PIPE, text=True)
+    condarc_path = os.path.join(PREFIX, ".condarc")
+    if os.path.isdir(PREFIX) and not os.path.exists(condarc_path):
+        with open(condarc_path, "w", encoding="utf-8") as rc_f:
+            rc_f.write("channel_priority: flexible\n")
+    child_env = os.environ.copy()
+    # QIIME 2 mixes conda-forge, bioconda, and packages.qiime2.org (e.g. deblur -> sortmerna==2.0),
+    # which requires flexible channel priority under Miniforge / Mamba 2.x.
+    child_env["CONDARC"] = condarc_path
+    child_env["CONDA_CHANNEL_PRIORITY"] = "flexible"
+    child_env["MAMBA_NO_BANNER"] = "1"
+    proc = Popen(args, env=child_env, stdout=PIPE, stderr=PIPE, text=True)
     stdout, stderr = proc.communicate()
     combined = stdout + stderr
     if proc.returncode == 0 and (success_check_text is None or success_check_text in combined):
@@ -127,6 +137,10 @@ if __name__ == "__main__":
     else:
         con.log(f":snake: Miniforge3 already present at `{PREFIX}`.")
 
+    mamba_exe = os.path.join(PREFIX, "bin", "mamba")
+    if not os.path.exists(mamba_exe):
+        mamba_exe = os.path.join(PREFIX, "bin", "conda")
+
     if not has_qiime:
         downloaded = False
         for candidate_url in resolve_yaml_urls(version, q2_tuple):
@@ -147,10 +161,6 @@ if __name__ == "__main__":
         if os.path.exists(QIIME2_ENV_PATH):
             shutil.rmtree(QIIME2_ENV_PATH)
 
-        mamba_exe = os.path.join(PREFIX, "bin", "mamba")
-        if not os.path.exists(mamba_exe):
-            mamba_exe = os.path.join(PREFIX, "bin", "conda")
-
         run_and_check(
             [mamba_exe, "env", "create", "-y", "--prefix", QIIME2_ENV_PATH, "--file", YAML_FILENAME],
             None,
@@ -158,20 +168,37 @@ if __name__ == "__main__":
             "Could not create QIIME 2 Conda environment.",
             f":mag: QIIME 2 environment created at `{QIIME2_ENV_PATH}`.",
         )
-
-        # Optional Empress tree viewer plugin (non-fatal if version pins conflict)
-        pip_exe = os.path.join(QIIME2_ENV_PATH, "bin", "pip")
-        if os.path.exists(pip_exe):
-            run_and_check(
-                [pip_exe, "install", "-q", "empress"],
-                None,
-                ":evergreen_tree: Installing optional Empress plugin...",
-                "Skipping optional Empress plugin due to dependency conflict.",
-                ":evergreen_tree: Empress installed.",
-                fatal=False,
-            )
+        # NOTE: Do NOT `pip install empress` into QIIME 2 >= 2025.10 — PyPI empress (1.2.0)
+        # triggers pip resolution against iow 1.0.5's `scikit-bio < 0.6.0` metadata and
+        # downgrades scikit-bio from 0.6.2 to 0.5.9, breaking q2-phylogeny midpoint_root(reset=True).
     else:
         con.log(f":mag: QIIME 2 already installed at `{QIIME2_ENV_PATH}`.")
+
+    # Self-heal if an older session installed empress and downgraded scikit-bio (<0.6.2)
+    if q2_tuple >= (2025, 10):
+        py_exe = os.path.join(QIIME2_ENV_PATH, "bin", "python")
+        chk = Popen(
+            [
+                py_exe,
+                "-c",
+                "import inspect, skbio; assert 'reset' in inspect.signature(skbio.TreeNode.root_at_midpoint).parameters",
+            ],
+            stdout=PIPE,
+            stderr=PIPE,
+        )
+        chk.communicate()
+        if chk.returncode != 0:
+            pip_exe = os.path.join(QIIME2_ENV_PATH, "bin", "pip")
+            if os.path.exists(pip_exe):
+                Popen([pip_exe, "uninstall", "-y", "empress"], stdout=PIPE, stderr=PIPE).communicate()
+            run_and_check(
+                [mamba_exe, "install", "-y", "--prefix", QIIME2_ENV_PATH, "-c", "conda-forge", "scikit-bio=0.6.2"],
+                None,
+                ":wrench: Restoring `scikit-bio=0.6.2` compatibility for `q2-phylogeny`...",
+                "Failed to restore `scikit-bio=0.6.2`.",
+                ":wrench: Restored `scikit-bio=0.6.2`.",
+            )
+            Popen([qiime_bin, "dev", "refresh-cache"], stdout=PIPE, stderr=PIPE).communicate()
 
     qiime2_bin_dir = os.path.join(QIIME2_ENV_PATH, "bin")
     os.environ["R_HOME"] = os.path.join(QIIME2_ENV_PATH, "lib", "R")
