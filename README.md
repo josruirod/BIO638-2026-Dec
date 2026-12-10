@@ -153,8 +153,8 @@ Once connected to your assigned compute node and scratch folder, your prompt wil
 How can incomplete host filtering, contaminated reference genomes, and supervised batch normalization create an illusory "pan-cancer microbiome"? We examine real sequencing reads and count matrices from **Poore et al. (*Nature* 2020, retracted June 2024)** and **Gihawi, Ge, Lu, ..., Pertea & Salzberg (*mBio* 2023)**:
 
 - **Slides:** **[Practical 4b — Cancer Microbiome Case Study Slides](lectures/practicals/Practical_4b_Cancer_Microbiome_Case_Study.pdf)** | **Worksheet:** **[Practical 4b Worksheet](worksheets/Practical_4b_Cancer_Microbiome_Case_Study_Worksheet.md)**
-- **Part 1 (15 min — Plasma `cfDNA` Minimizer Analysis in `exploreMetaTax`):** Download the 18 Kraken2 8-column reports in **[`lectures/practicals/k2_cancer_microbiome/`](lectures/practicals/k2_cancer_microbiome/)** (6 real Poore et al. `"hg19-filtered"` plasma cfDNA samples classified against `00_unscreened` vs. `00_t2t_clean` & `02_t2t_clean` with Human `T2T-CHM13v2.0`) and inspect them in **[exploreMetaTax](https://shiny-public.fgcz.uzh.ch/app/exploreMetaTax)**.
-- **Part 2 (20 min — Matched TCGA Tumor & `Voom-SNM` Case Study in Colab):**  
+- **Part 1 (Plasma `cfDNA` Minimizer Analysis in `exploreMetaTax`):** Download the 18 Kraken2 8-column reports in **[`lectures/practicals/k2_cancer_microbiome/`](lectures/practicals/k2_cancer_microbiome/)** (6 real Poore et al. `"hg19-filtered"` plasma cfDNA samples classified against `00_unscreened` vs. `00_t2t_clean` & `02_t2t_clean` with Human `T2T-CHM13v2.0`) and inspect them in **[exploreMetaTax](https://shiny-public.fgcz.uzh.ch/app/exploreMetaTax)**.
+- **Part 2 (Optional — Matched TCGA Tumor & `Voom-SNM` Case Study in Colab):**  
   [![Open Cancer Microbiome Case Study in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/josruirod/BIO638-2026-Dec/blob/main/notebooks/04b_Cancer_Microbiome_Case_Study.ipynb)
 
 ---
